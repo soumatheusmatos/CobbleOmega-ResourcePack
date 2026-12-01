@@ -1,13 +1,13 @@
 # Monta o resource pack do servidor a partir da pasta pack/ e mostra o SHA-1 que vai no server.properties.
 # uso:
 #   python build.py                 -> gera dist/CobbleOmega-ResourcePack.zip e mostra o sha1
-#   python build.py --servidor URL  -> também atualiza resource-pack e resource-pack-sha1 do servidor (com backup)
+#   python build.py --servidor URL  -> também troca link e sha1 no proxy (plugin CobblePack do Velocity, com backup)
 import hashlib, os, sys, zipfile, shutil, datetime
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(HERE, 'pack')
 OUT = os.path.join(HERE, 'dist', 'CobbleOmega-ResourcePack.zip')
-SERVER = r'C:\Users\grimm\OneDrive\Desktop\CobbleOmega\server.properties'
+PROXY = r'C:\Users\grimm\OneDrive\Desktop\CobbleOmega-Velocity-Test\plugins\cobblepack\config.properties'
 FIXED = (2026, 1, 1, 0, 0, 0)  # data fixa: o mesmo conteúdo sempre dá o mesmo hash
 
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
@@ -34,16 +34,16 @@ print('tamanho:', round(os.path.getsize(OUT) / 1e6, 1), 'MB,', len(files), 'arqu
 print('sha1:', sha1)
 
 if '--servidor' in sys.argv:
+    # A pack é mandada pelo proxy (plugin CobblePack no Velocity), na entrada da rede. A config é relida a cada
+    # entrada, então não precisa reiniciar nada.
     url = sys.argv[sys.argv.index('--servidor') + 1]
-    lines = open(SERVER, encoding='utf-8').read().splitlines()
-    shutil.copy(SERVER, SERVER + '.bak-pack-' + datetime.datetime.now().strftime('%Y%m%d-%H%M%S'))
-    esc = url.replace(':', '\\:').replace('=', '\\=')
+    shutil.copy(PROXY, PROXY + '.bak-pack-' + datetime.datetime.now().strftime('%Y%m%d-%H%M%S'))
     out = []
-    for l in lines:
-        if l.startswith('resource-pack='):
-            l = 'resource-pack=' + esc
-        elif l.startswith('resource-pack-sha1='):
-            l = 'resource-pack-sha1=' + sha1
+    for l in open(PROXY, encoding='utf-8').read().splitlines():
+        if l.startswith('url='):
+            l = 'url=' + url
+        elif l.startswith('sha1='):
+            l = 'sha1=' + sha1
         out.append(l)
-    open(SERVER, 'w', encoding='utf-8', newline='\n').write('\n'.join(out) + '\n')
-    print('server.properties atualizado (backup feito).')
+    open(PROXY, 'w', encoding='utf-8', newline='\n').write('\n'.join(out) + '\n')
+    print('proxy atualizado (CobblePack, backup feito). Vale para quem entrar a partir de agora.')
