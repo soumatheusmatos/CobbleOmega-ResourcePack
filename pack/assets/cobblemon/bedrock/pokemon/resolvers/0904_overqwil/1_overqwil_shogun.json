@@ -1,0 +1,17 @@
+{
+  "species": "cobblemon:overqwil",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": ["shogun"],
+      "poser": "cobblemon:overqwil",
+      "model": "cobblemon:overqwil_shogun.geo",
+      "texture": "cobblemon:textures/pokemon/0904_overqwil/overqwil_shogun.png",
+      "layers": []
+    },
+    {
+      "aspects": ["shogun","shiny"],
+      "texture": "cobblemon:textures/pokemon/0904_overqwil/overqwil_shogun_shiny.png"
+    }
+  ]
+}

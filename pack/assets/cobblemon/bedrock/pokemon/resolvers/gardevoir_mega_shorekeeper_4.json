@@ -1,0 +1,38 @@
+{
+  "species": "cobblemon:gardevoir",
+  "order": 4,
+  "variations": [
+    {
+      "aspects": [
+        "wuwa",
+        "mega"
+      ],
+      "poser": "cobblemon:shorekeeper_gardevoir_mega",
+      "model": "cobblemon:shorekeeper_gardevoir_mega.geo",
+      "texture": "cobblemon:textures/pokemon/shorekeeper_gardevoir/shorekeeper_gardevoir.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "wuwa",
+        "mega"
+      ],
+      "poser": "cobblemon:shorekeeper_gardevoir_mega",
+      "model": "cobblemon:shorekeeper_gardevoir_mega.geo",
+      "texture": "cobblemon:textures/pokemon/shorekeeper_gardevoir/shorekeeper_gardevoir_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "wuwa"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/shorekeeper_gardevoir/shorekeeper_gardevoir_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

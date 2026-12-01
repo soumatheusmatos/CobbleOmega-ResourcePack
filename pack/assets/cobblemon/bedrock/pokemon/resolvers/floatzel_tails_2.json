@@ -1,0 +1,34 @@
+{
+  "species": "cobblemon:floatzel",
+  "order": 2,
+  "variations": [
+    {
+      "aspects": [
+        "sonic"
+      ],
+      "poser": "cobblemon:tails_floatzel",
+      "model": "cobblemon:tails_floatzel.geo",
+      "texture": "cobblemon:textures/pokemon/tails_floatzel/tails_floatzel.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "sonic,shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/tails_floatzel/tails_floatzel_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "sonic"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/tails_floatzel/tails_floatzel_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

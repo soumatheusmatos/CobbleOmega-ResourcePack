@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:wailord",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "op"
+      ],
+      "poser": "cobblemon:sunny_wailord",
+      "model": "cobblemon:sunny_wailord.geo",
+      "texture": "cobblemon:textures/pokemon/sunny_wailord/sunny_wailord.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "op"
+      ],
+      "texture": "cobblemon:textures/pokemon/sunny_wailord/sunny_wailord_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "op"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/sunny_wailord/sunny_wailord_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

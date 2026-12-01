@@ -1,0 +1,37 @@
+{
+  "species": "cobblemon:revavroom",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "cars"
+      ],
+      "poser": "cobblemon:revavroom",
+      "model": "cobblemon:lc_revavroom.geo",
+      "texture": "cobblemon:textures/pokemon/lc_revavroom/lc_revavroom.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "cars"
+      ],
+      "poser": "cobblemon:revavroom",
+      "model": "cobblemon:lc_revavroom.geo",
+      "texture": "cobblemon:textures/pokemon/lc_revavroom/lc_revavroom_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "cars"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/lc_revavroom/lc_revavroom_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

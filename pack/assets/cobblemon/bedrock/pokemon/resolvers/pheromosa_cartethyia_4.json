@@ -1,0 +1,36 @@
+{
+  "species": "cobblemon:pheromosa",
+  "order": 4,
+  "variations": [
+    {
+      "aspects": [
+        "wuwa"
+      ],
+      "poser": "cobblemon:cartethyia_pheromosa",
+      "model": "cobblemon:cartethyia_pheromosa.geo",
+      "texture": "cobblemon:textures/pokemon/cartethyia_pheromosa/cartethyia_pheromosa.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "cartethyia"
+      ],
+      "poser": "cobblemon:cartethyia_pheromosa",
+      "texture": "cobblemon:textures/pokemon/cartethyia_pheromosa/cartethyia_pheromosa_shiny.png",
+      "model": "cobblemon:cartethyia_pheromosa.geo"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "wuwa"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/cartethyia_pheromosa/cartethyia_pheromosa_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

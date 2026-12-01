@@ -1,0 +1,9 @@
+{
+  "pokemon": ["tsareena","lucario","hitmonlee","lopunny","gardevior","ursaluna"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:yellow_banner",
+      "aspects": ["exp33"]
+    }
+  ]
+}

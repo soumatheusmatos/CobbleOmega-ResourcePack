@@ -1,0 +1,37 @@
+{
+  "species": "cobblemon:blaziken",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [
+        "male",
+        "persona"
+      ],
+      "poser": "cobblemon:orpheus_blaziken",
+      "model": "cobblemon:orpheus_blaziken_male.geo",
+      "texture": "cobblemon:textures/pokemon/0257_blaziken/orpheus_blaziken_male.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "male",
+        "persona"
+      ],
+      "texture": "cobblemon:textures/pokemon/0257_blaziken/orpheus_blaziken_male_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "persona"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0257_blaziken/orpheus_blaziken_male_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

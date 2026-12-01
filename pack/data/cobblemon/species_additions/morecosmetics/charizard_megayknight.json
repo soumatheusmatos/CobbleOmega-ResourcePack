@@ -1,0 +1,9 @@
+{
+  "target": "cobblemon:charizard",
+  "forms": [
+    {
+      "name": "dexKnightMegaY",
+      "aspects": [ "dexknightmegay" ]
+    }
+  ]
+}

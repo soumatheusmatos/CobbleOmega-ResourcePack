@@ -1,0 +1,9 @@
+{
+  "pokemon": ["gabite"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:redstone",
+      "aspects": ["neoguardian"]
+    }
+  ]
+}

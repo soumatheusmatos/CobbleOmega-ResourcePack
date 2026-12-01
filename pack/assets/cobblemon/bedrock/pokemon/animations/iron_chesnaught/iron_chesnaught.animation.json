@@ -1,0 +1,186 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.iron_chesnaught.ground_idle": {
+			"loop": true,
+			"animation_length": 90.9583,
+			"bones": {
+				"tail": {
+					"rotation": [-30, 0, 0]
+				},
+				"tail2": {
+					"rotation": [30, 0, 0]
+				},
+				"arm_right": {
+					"rotation": [-33.75993, -28.53272, -17.60747]
+				},
+				"arm_right2": {
+					"rotation": [-19.05872, -67.51936, -44.34147]
+				},
+				"finger_right": {
+					"rotation": [0, 0, -25]
+				},
+				"finger_right2": {
+					"rotation": [0, 0, -22.5]
+				},
+				"hand_left": {
+					"rotation": [0, 17.5, 0]
+				},
+				"hand_right": {
+					"rotation": [0, -17.5, 0]
+				},
+				"leg_left": {
+					"rotation": [-5, -20, 0]
+				},
+				"leg_right": {
+					"rotation": [-5, 20, 0]
+				},
+				"finger_right3": {
+					"rotation": [0, 0, -27.5]
+				},
+				"torso": {
+					"rotation": [-15, 0, 0]
+				},
+				"finger_right4": {
+					"rotation": [0, 0, -22.5]
+				},
+				"finger_right5": {
+					"rotation": [25, 0, 0]
+				},
+				"finger_right6": {
+					"rotation": [22.5, 0, 0]
+				},
+				"tail3": {
+					"rotation": [12.5, 0, 0]
+				},
+				"tail4": {
+					"rotation": [22.5, 0, 0]
+				},
+				"shell": {
+					"rotation": [-12.5, 0, 0]
+				},
+				"arm_left": {
+					"rotation": [-27.96449, 25.93599, 29.16175]
+				},
+				"arm_left2": {
+					"rotation": [-27.5, 57.5, 0]
+				},
+				"finger_left": {
+					"rotation": [0, 0, 37.5]
+				},
+				"finger_left2": {
+					"rotation": [0, 0, 22.5]
+				},
+				"finger_left3": {
+					"rotation": [0, 0, 40]
+				},
+				"finger_left4": {
+					"rotation": [0, 0, 22.5]
+				},
+				"finger_left5": {
+					"rotation": [32.5, 0, 0]
+				},
+				"finger_left6": {
+					"rotation": [22.5, 0, 0]
+				},
+				"head": {
+					"rotation": [17.5, 0, 0],
+					"position": [0, -0.3, 0.3]
+				},
+				"leg_right2": {
+					"rotation": [5, 0, 0]
+				},
+				"leg_left2": {
+					"rotation": [5, 0, 0]
+				}
+			}
+		},
+		"animation.iron_chesnaught.blink": {
+			"animation_length": 0.1667,
+			"bones": {
+				"eyelid_left": {
+					"position": {
+						"0.0": [0.1, 0, -0.15],
+						"0.125": [0.1, 0, -0.1],
+						"0.1667": [0, 0, 0]
+					}
+				},
+				"eyelid_right": {
+					"position": {
+						"0.0": [-0.1, 0, -0.15],
+						"0.125": [-0.1, 0, -0.1],
+						"0.1667": [0, 0, 0]
+					}
+				}
+			}
+		},
+		"animation.iron_chesnaught.cry": {
+			"animation_length": 1.5,
+			"bones": {
+				"neck": {
+					"rotation": {
+						"0.0": {
+							"post": [0, 0, 0],
+							"lerp_mode": "catmullrom"
+						},
+						"0.25": {
+							"post": [10, 0, 0],
+							"lerp_mode": "catmullrom"
+						},
+						"1.25": {
+							"post": [10, 0, 0],
+							"lerp_mode": "catmullrom"
+						},
+						"1.5": {
+							"post": [0, 0, 0],
+							"lerp_mode": "catmullrom"
+						}
+					}
+				},
+				"head": {
+					"rotation": {
+						"0.0": {
+							"post": [0, 0, 0],
+							"lerp_mode": "catmullrom"
+						},
+						"0.25": {
+							"post": [-15, 0, 0],
+							"lerp_mode": "catmullrom"
+						},
+						"1.25": {
+							"post": [-15, 0, 0],
+							"lerp_mode": "catmullrom"
+						},
+						"1.5": {
+							"post": [0, 0, 0],
+							"lerp_mode": "catmullrom"
+						}
+					}
+				},
+				"mouth_open": {
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.0833": [0, 0, 0],
+						"0.1667": [0, 0, -0.1],
+						"1.3333": [0, 0, -0.1],
+						"1.4167": [0, 0, 0]
+					}
+				},
+				"mouth_closed": {
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.0833": [0, 0, 0],
+						"0.1667": [0, 0, 0.1],
+						"1.3333": [0, 0, 0.1],
+						"1.4167": [0, 0, 0]
+					}
+				}
+			},
+			"sound_effects": {
+				"0.0833": {
+					"effect": "pokemon.chesnaught.cry"
+				}
+			}
+		}
+	}
+}

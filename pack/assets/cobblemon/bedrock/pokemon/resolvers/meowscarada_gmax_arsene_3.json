@@ -1,0 +1,37 @@
+{
+  "species": "cobblemon:meowscarada",
+  "order": 4,
+  "variations": [
+    {
+      "aspects": [
+        "gmax",
+        "persona"
+      ],
+      "poser": "cobblemon:arsene_meowscarada_gmax",
+      "model": "cobblemon:arsene_meowscarada_gmax.geo",
+      "texture": "cobblemon:textures/pokemon/arsene_meowscarada/arsene_meowscarada_gmax.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "gmax",
+        "persona"
+      ],
+      "texture": "cobblemon:textures/pokemon/arsene_meowscarada/arsene_meowscarada_gmax_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "persona"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/arsene_meowscarada/arsene_meowscarada_gmax_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

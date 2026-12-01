@@ -1,0 +1,6 @@
+{
+  "keys": [ "eggman" ],
+  "type": "flag",
+  "isAspect": true,
+  "default": false
+}

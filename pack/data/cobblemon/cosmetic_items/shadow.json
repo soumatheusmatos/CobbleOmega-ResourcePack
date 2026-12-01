@@ -1,0 +1,9 @@
+{
+  "pokemon": ["zoroark"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:black_wool",
+      "aspects": ["sonic"]
+    }
+  ]
+}

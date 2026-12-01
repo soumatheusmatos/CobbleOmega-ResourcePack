@@ -1,0 +1,9 @@
+{
+  "pokemon": ["skarmory"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:heavy_ball",
+      "aspects": ["samurai_style"]
+    }
+  ]
+}

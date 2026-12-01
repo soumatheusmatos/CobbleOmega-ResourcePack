@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:golduck",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["summer"],
+      "model": "cobblemon:golduck_summer.geo",
+      "texture": "cobblemon:textures/pokemon/0055_golduck/golduck_summer.png"
+    },
+    {
+      "aspects": ["shiny", "summer"],
+      "texture": "cobblemon:textures/pokemon/0055_golduck/golduck_summer_shiny.png"
+    }
+  ]
+}

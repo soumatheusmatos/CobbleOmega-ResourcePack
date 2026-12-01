@@ -1,0 +1,65 @@
+{
+  "species": "cobblemon:greninja",
+  "order": 2,
+  "variations": [
+    {
+      "aspects": [
+        "dc"
+      ],
+      "poser": "cobblemon:batman_greninja",
+      "model": "cobblemon:batman_greninja.geo",
+      "texture": "cobblemon:textures/pokemon/batman_greninja/batman_greninja.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "dc"
+      ],
+      "texture": "cobblemon:textures/pokemon/batman_greninja/batman_greninja_shiny.png"
+    },
+    {
+      "aspects": [
+        "ash",
+        "dc"
+      ],
+      "poser": "cobblemon:batman_ashgreninja",
+      "model": "cobblemon:batman_ashgreninja.geo",
+      "texture": "cobblemon:textures/pokemon/batman_greninja/batman_ashgreninja.png",
+      "layers": [
+        {
+          "name": "backshuriken",
+          "texture": {
+            "frames": [
+              "cobblemon:textures/pokemon/batman_greninja/water_shuriken.png"
+            ],
+            "fps": 10,
+            "loop": true
+          },
+          "emissive": false,
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "ash",
+        "dc",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/batman_greninja/batman_ashgreninja_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "dc"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/batman_greninja/batman_greninja_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "entryId": "cobblemon:togetic",
+  "forms": [
+    {
+      "displayForm": "Easter",
+      "unlockForms": ["Easter"]
+    }
+  ]
+}

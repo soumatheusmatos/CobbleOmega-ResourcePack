@@ -1,0 +1,17 @@
+{
+  "species": "cobblemon:klefki",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["dream"],
+      "poser": "cobblemon:klefki_dreamcatcher",
+      "model": "cobblemon:klefki_dreamcatcher.geo",
+      "texture": "cobblemon:textures/pokemon/0707_klefki/klefki_dream.png",
+      "layers": []
+    },
+    {
+      "aspects": ["dream","shiny"],
+      "texture": "cobblemon:textures/pokemon/0707_klefki/klefki_shiny_dream.png"
+    }
+  ]
+}

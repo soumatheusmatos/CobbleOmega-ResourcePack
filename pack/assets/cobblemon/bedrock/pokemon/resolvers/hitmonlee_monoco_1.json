@@ -1,0 +1,34 @@
+{
+  "species": "cobblemon:hitmonlee",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "exp33"
+      ],
+      "poser": "cobblemon:monoco_hitmonlee",
+      "model": "cobblemon:monoco_hitmonlee.geo",
+      "texture": "cobblemon:textures/pokemon/monoco_hitmonlee/monoco_hitmonlee.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "exp33"
+      ],
+      "texture": "cobblemon:textures/pokemon/monoco_hitmonlee/monoco_hitmonlee_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "exp33"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/monoco_hitmonlee/monoco_hitmonlee_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

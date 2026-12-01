@@ -1,0 +1,37 @@
+{
+  "species": "cobblemon:primarina",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "gi"
+      ],
+      "poser": "cobblemon:furina_primarina",
+      "model": "cobblemon:furina_primarina.geo",
+      "texture": "cobblemon:textures/pokemon/furina_primarina/furina_primarina.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "gi",
+        "shiny"
+      ],
+      "poser": "cobblemon:furina_primarina",
+      "model": "cobblemon:furina_primarina.geo",
+      "texture": "cobblemon:textures/pokemon/furina_primarina/furina_primarina_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "gi"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/furina_primarina/furina_primarina_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,843 @@
+{
+  "bridge": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/bridge",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.bridge"
+  },
+  "cave1": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/cave1",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.cave1"
+  },
+  "cave2": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/cave2",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.cave2"
+  },
+  "celestialpath": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/celestialpath",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.celestialpath"
+  },
+  "center": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/center",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.center"
+  },
+  "champbattle": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/champbattle",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.champbattle"
+  },
+  "champcamp": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/champcamp",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.champcamp"
+  },
+  "champtalk": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/champtalk",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.champtalk"
+  },
+  "cyrus": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/cyrus",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.cyrus"
+  },
+  "deephq": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/deephq",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.deephq"
+  },
+  "deoxys": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/deoxys",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.deoxys"
+  },
+  "dialga": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/dialga",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.dialga"
+  },
+  "e4battle": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/e4battle",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.e4battle"
+  },
+  "e4s": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/e4s",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.e4s"
+  },
+  "e4talk": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/e4talk",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.e4talk"
+  },
+  "forest": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/forest",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.forest"
+  },
+  "frostbyte": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/frostbyte",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.frostbyte"
+  },
+  "frostridge": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/frostridge",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.frostridge"
+  },
+  "gym": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/gym",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.gym"
+  },
+  "hq": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/hq",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.hq"
+  },
+  "intro": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/intro",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.intro"
+  },
+  "islands": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/islands",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.islands"
+  },
+  "itemget": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/itemget"
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.itemget"
+  },
+  "lab": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/lab",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.lab"
+  },
+  "league": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/league",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.league"
+  },
+  "legendary": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/legendary",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.legendary"
+  },
+  "lighthouse": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/lighthouse",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.lighthouse"
+  },
+  "mart": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/mart",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.mart"
+  },
+  "riftbendpath": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/riftbendpath",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.riftbendpath"
+  },
+  "route10": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/route10",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.route10"
+  },
+  "route11": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/route11",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.route11"
+  },
+  "route12": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/route12",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.route12"
+  },
+  "route1": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/route1m",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.route1"
+  },
+  "route2": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/route2",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.route2"
+  },
+  "route3": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/route3",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.route3"
+  },
+  "route4": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/route4",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.route4"
+  },
+  "route5": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/route5",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.route5"
+  },
+  "route6": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/route6",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.route6"
+  },
+  "route7": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/route7",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.route7"
+  },
+  "route8": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/route8",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.route8"
+  },
+  "route9": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/route9",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.route9"
+  },
+  "routes": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/routes",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.routes"
+  },
+  "safari": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/safari",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.safari"
+  },
+  "schmegma": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/schmegma",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.schmegma"
+  },
+  "spearpillar": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/spearpillar",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.spearpillar"
+  },
+  "tmget": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/tmget"
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.tmget"
+  },
+  "town10": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/town10",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.town10"
+  },
+  "town11": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/town11",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.town11"
+  },
+  "town2": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/town2",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.town2"
+  },
+  "town3": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/town3",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.town3"
+  },
+  "town4": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/town4",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.town4"
+  },
+  "town5": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/town5",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.town5"
+  },
+  "town6": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/town6",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.town6"
+  },
+  "town7": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/town7",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.town7"
+  },
+  "town8": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/town8",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.town8"
+  },
+  "town9": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/town9",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.town9"
+  },
+  "trio": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/trio",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.trio"
+  },
+  "twinleaftown": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/twinleaf",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.twinleaftown"
+  },
+  "vroad": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/vroad",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.vroad"
+  },
+  "legendary_theme": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/legendary",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.legendary"
+  },
+  "safari_theme": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/safari",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.safari"
+  },
+  "gym_theme": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/gym",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.gym"
+  },
+  "voice.bridgit.1": {
+    "sounds": [
+      {
+        "name": "cobbleomega:voice/bridgit_1"
+      }
+    ]
+  },
+  "voice.bridgit.2": {
+    "sounds": [
+      {
+        "name": "cobbleomega:voice/bridgit_2"
+      }
+    ]
+  },
+  "voice.bridgit.3": {
+    "sounds": [
+      {
+        "name": "cobbleomega:voice/bridgit_3"
+      }
+    ]
+  },
+  "voice.bridgit.4": {
+    "sounds": [
+      {
+        "name": "cobbleomega:voice/bridgit_4"
+      }
+    ]
+  },
+  "voice.bridgit.5": {
+    "sounds": [
+      {
+        "name": "cobbleomega:voice/bridgit_5"
+      }
+    ]
+  },
+  "voice.bridgit.6": {
+    "sounds": [
+      {
+        "name": "cobbleomega:voice/bridgit_6"
+      }
+    ]
+  },
+  "voice.bridgit.7": {
+    "sounds": [
+      {
+        "name": "cobbleomega:voice/bridgit_7"
+      }
+    ]
+  },
+  "voice.bridgit.8": {
+    "sounds": [
+      {
+        "name": "cobbleomega:voice/bridgit_8"
+      }
+    ]
+  },
+  "first_light": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/first_light",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.first_light"
+  },
+  "ambervale": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/ambervale",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.ambervale"
+  },
+  "home_before_night": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/home_before_night",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.home_before_night"
+  },
+  "lantern_row": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/lantern_row",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.lantern_row"
+  },
+  "stillwater_reverie": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/stillwater_reverie",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.stillwater_reverie"
+  },
+  "glasswater_trail": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/glasswater_trail",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.glasswater_trail"
+  },
+  "mosslight_hollow": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/mosslight_hollow",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.mosslight_hollow"
+  },
+  "first_clash": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/first_clash",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.first_clash"
+  },
+  "triomphe_des_monstres": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/triomphe_des_monstres",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.triomphe_des_monstres"
+  },
+  "voice.maintenance_1h": {
+    "sounds": [
+      {
+        "name": "cobbleomega:voice/maintenance_1h"
+      }
+    ]
+  },
+  "voice.maintenance_30m": {
+    "sounds": [
+      {
+        "name": "cobbleomega:voice/maintenance_30m"
+      }
+    ]
+  },
+  "voice.maintenance_10m": {
+    "sounds": [
+      {
+        "name": "cobbleomega:voice/maintenance_10m"
+      }
+    ]
+  },
+  "voice.maintenance_start": {
+    "sounds": [
+      {
+        "name": "cobbleomega:voice/maintenance_start"
+      }
+    ]
+  },
+  "voice.legendary_spawn": {
+    "sounds": [
+      {
+        "name": "cobbleomega:voice/legendary_spawn"
+      }
+    ]
+  },
+  "voice.mythical_spawn": {
+    "sounds": [
+      {
+        "name": "cobbleomega:voice/mythical_spawn"
+      }
+    ]
+  },
+  "spawn_morning": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/spawn_morning",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.spawn_morning"
+  },
+  "spawn_day": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/spawn_day",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.spawn_day"
+  },
+  "spawn_dusk": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/spawn_dusk",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.spawn_dusk"
+  },
+  "eternamax": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/eternamax",
+        "stream": true
+      }
+    ],
+    "subtitle": "subtitles.cobbleomega.music.eternamax"
+  },
+  "voice.welcome": {
+    "sounds": [
+      {
+        "name": "cobbleomega:voice/welcome"
+      }
+    ]
+  },
+  "lobby_communal_workshop": {
+    "subtitle": "subtitles.cobbleomega.music.lobby_communal_workshop",
+    "sounds": [
+      {
+        "stream": true,
+        "name": "cobbleomega:music/lobby/communal_workshop"
+      }
+    ]
+  },
+  "lobby_lilt": {
+    "subtitle": "subtitles.cobbleomega.music.lobby_lilt",
+    "sounds": [
+      {
+        "stream": true,
+        "name": "cobbleomega:music/lobby/lobby_lilt"
+      }
+    ]
+  },
+  "lobby_preparing_a_small_gift": {
+    "subtitle": "subtitles.cobbleomega.music.lobby_preparing_a_small_gift",
+    "sounds": [
+      {
+        "stream": true,
+        "name": "cobbleomega:music/lobby/preparing_a_small_gift"
+      }
+    ]
+  },
+  "lobby_six_note_waltz": {
+    "subtitle": "subtitles.cobbleomega.music.lobby_six_note_waltz",
+    "sounds": [
+      {
+        "stream": true,
+        "name": "cobbleomega:music/lobby/six_note_waltz"
+      }
+    ]
+  },
+  "lobby_waiting_room_curiosity": {
+    "subtitle": "subtitles.cobbleomega.music.lobby_waiting_room_curiosity",
+    "sounds": [
+      {
+        "stream": true,
+        "name": "cobbleomega:music/lobby/waiting_room_curiosity"
+      }
+    ]
+  },
+  "lobby_patient_flow": {
+    "subtitle": "subtitles.cobbleomega.music.lobby_patient_flow",
+    "sounds": [
+      {
+        "stream": true,
+        "name": "cobbleomega:music/lobby/patient_flow"
+      }
+    ]
+  },
+  "lobby_warm_electric_piano": {
+    "subtitle": "subtitles.cobbleomega.music.lobby_warm_electric_piano",
+    "sounds": [
+      {
+        "stream": true,
+        "name": "cobbleomega:music/lobby/warm_electric_piano"
+      }
+    ]
+  }
+}

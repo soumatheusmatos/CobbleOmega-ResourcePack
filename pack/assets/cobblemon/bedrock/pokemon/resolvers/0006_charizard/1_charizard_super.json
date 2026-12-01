@@ -1,0 +1,41 @@
+{
+  "species": "cobblemon:charizard",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["super"],
+      "model": "cobblemon:charizard_super.geo",
+      "texture": "cobblemon:textures/pokemon/0006_charizard/charizard_super.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0006_charizard/charizard_super_emissive.png",
+          "translucent": true
+        },
+        {
+          "name": "transparency",
+          "texture": "cobblemon:textures/pokemon/0006_charizard/charizard_super_transparency.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": ["shiny", "super"],
+      "texture": "cobblemon:textures/pokemon/0006_charizard/charizard_super_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0006_charizard/charizard_super_emissive.png",
+          "translucent": true
+        },
+        {
+          "name": "transparency",
+          "texture": "cobblemon:textures/pokemon/0006_charizard/charizard_super_transparency.png",
+          "translucent": true
+        }
+      ]
+    }
+  ]
+}

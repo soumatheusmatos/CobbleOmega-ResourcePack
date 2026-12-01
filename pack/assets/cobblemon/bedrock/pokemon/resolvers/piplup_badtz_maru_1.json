@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:piplup",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "sanrio"
+      ],
+      "poser": "cobblemon:badtz_maru_piplup",
+      "model": "cobblemon:badtz_maru_piplup.geo",
+      "texture": "cobblemon:textures/pokemon/badtz_maru_piplup/badtz_maru_piplup.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "sanrio"
+      ],
+      "texture": "cobblemon:textures/pokemon/badtz_maru_piplup/badtz_maru_piplup_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "sanrio"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/badtz_maru_piplup/badtz_maru_piplup_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

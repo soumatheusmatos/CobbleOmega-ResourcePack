@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:lucario",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["summer"],
+      "model": "cobblemon:lucario_lifeguard.geo",
+      "texture": "cobblemon:textures/pokemon/0448_lucario/lucario_lifeguard.png"
+    },
+    {
+      "aspects": ["shiny", "summer"],
+      "texture": "cobblemon:textures/pokemon/0448_lucario/lucario_lifeguard_shiny.png"
+    }
+  ]
+}

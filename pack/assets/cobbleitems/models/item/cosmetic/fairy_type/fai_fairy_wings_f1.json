@@ -1,0 +1,104 @@
+{
+ "credit": "cobbleomega - CobbleItems",
+ "texture_size": [
+  128,
+  128
+ ],
+ "textures": {
+  "0": "cobbleitems:item/cosmetic/fairy_type/fai_fairy_wings_f1",
+  "particle": "cobbleitems:item/cosmetic/fairy_type/fai_fairy_wings_f1"
+ },
+ "elements": [
+  {
+   "from": [
+    -4.241,
+    -0.054,
+    10.094
+   ],
+   "to": [
+    7.034,
+    12.832,
+    10.094
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.0,
+      0.0,
+      5.25,
+      6.0
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      5.25,
+      0.0,
+      10.5,
+      6.0
+     ],
+     "texture": "#0"
+    }
+   },
+   "rotation": {
+    "angle": -45.0,
+    "axis": "z",
+    "origin": [
+     7.034,
+     12.832,
+     10.094
+    ]
+   }
+  },
+  {
+   "from": [
+    8.966,
+    -0.054,
+    10.094
+   ],
+   "to": [
+    20.241,
+    12.832,
+    10.094
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      10.5,
+      0.0,
+      15.75,
+      6.0
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      0.0,
+      6.0,
+      5.25,
+      12.0
+     ],
+     "texture": "#0"
+    }
+   },
+   "rotation": {
+    "angle": 45.0,
+    "axis": "z",
+    "origin": [
+     8.966,
+     12.832,
+     10.094
+    ]
+   }
+  }
+ ],
+ "display": {
+  "fixed": {
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+    "head": "head",
+"portraitScale": 1.5,
+    "portraitTranslation": [ -0.2, 2.25, 0 ],
+    "profileScale": 0.5,
+    "profileTranslation": [ 0.1, 1.1, 0 ],
+    "rootBone": "vergil_greninja",
+  "animations": {
+    "cry": "q.bedrock_stateful('vergil_greninja', 'cry')",
+	"faint": "q.bedrock_primary('vergil_greninja', 'faint', q.curve('one'))",
+  "special": "q.bedrock_primary('vergil_greninja', 'storm', q.curve('symmetrical_wide'))",
+  "physical": "q.bedrock_primary('vergil_greninja', 'storm', q.curve('symmetrical_wide'))"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": ["STAND", "WALK"],
+      "isBattle": true,
+      "animations": [
+        "q.look('head')",
+		"q.bedrock('vergil_greninja', 'battle_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('vergil_greninja', 'blink')"
+      ]
+    },
+    "standing": {
+      "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
+      "isBattle": false,
+      "animations": [
+        "q.look('head')",
+		"q.bedrock('vergil_greninja', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('vergil_greninja', 'blink')"
+      ]
+    },
+    "walking": {
+      "poseTypes": ["WALK"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('vergil_greninja', 'ground_walk')"
+      ]
+    },
+    "float": {
+      "poseTypes": ["FLOAT"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('vergil_greninja', 'water_idle')"
+      ]
+    },
+    "swim": {
+      "poseTypes": ["SWIM"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('vergil_greninja', 'water_swim')"
+      ]
+    },
+	"sleep": {
+      "poseTypes": ["SLEEP"],
+      "animations": ["q.bedrock('vergil_greninja', 'sleep')"]
+    }
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "species": "cobblemon:indeedee",
+  "order": 2,
+  "variations": [
+    {
+      "aspects": [
+        "male",
+        "sxf"
+      ],
+      "poser": "cobblemon:anya_indeedee_f",
+      "model": "cobblemon:anya_indeedee_f.geo",
+      "texture": "cobblemon:textures/pokemon/anya_indeedee/anya_indeedee_f.png"
+    },
+    {
+      "aspects": [
+        "male",
+        "shiny",
+        "sxf"
+      ],
+      "texture": "cobblemon:textures/pokemon/anya_indeedee/anya_indeedee_f_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "sxf"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/anya_indeedee/anya_indeedee_f_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

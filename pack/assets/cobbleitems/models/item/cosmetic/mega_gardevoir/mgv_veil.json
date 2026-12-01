@@ -1,0 +1,63 @@
+{
+ "credit": "cobbleomega - CobbleItems",
+ "texture_size": [
+  64,
+  64
+ ],
+ "textures": {
+  "0": "cobbleitems:item/cosmetic/mega_gardevoir/mgv_veil",
+  "particle": "cobbleitems:item/cosmetic/mega_gardevoir/mgv_veil"
+ },
+ "elements": [
+  {
+   "from": [
+    3.5,
+    6.0,
+    12.6
+   ],
+   "to": [
+    12.5,
+    16.5,
+    12.6
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.0,
+      0.0,
+      6.75,
+      8.0
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      6.75,
+      0.0,
+      13.5,
+      8.0
+     ],
+     "texture": "#0"
+    }
+   },
+   "rotation": {
+    "angle": -22.5,
+    "axis": "x",
+    "origin": [
+     8.0,
+     16.5,
+     12.6
+    ]
+   }
+  }
+ ],
+ "display": {
+  "fixed": {
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  }
+ }
+}

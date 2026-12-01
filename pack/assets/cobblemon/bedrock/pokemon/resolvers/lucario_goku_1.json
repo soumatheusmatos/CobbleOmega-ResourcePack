@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:lucario",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "dbz"
+      ],
+      "poser": "cobblemon:goku_lucario",
+      "model": "cobblemon:goku_lucario.geo",
+      "texture": "cobblemon:textures/pokemon/goku_lucario/goku_lucario.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "dbz"
+      ],
+      "texture": "cobblemon:textures/pokemon/goku_lucario/goku_lucario_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "dbz"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/goku_lucario/goku_lucario_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

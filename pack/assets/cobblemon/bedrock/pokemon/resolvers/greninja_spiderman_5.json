@@ -1,0 +1,36 @@
+{
+  "species": "cobblemon:greninja",
+  "order": 5,
+  "variations": [
+    {
+      "aspects": [
+        "mega",
+        "marvel"
+      ],
+      "model": "cobblemon:spiderman_greninja_mega.geo",
+      "poser": "cobblemon:spiderman_greninja_mega",
+      "texture": "cobblemon:textures/pokemon/spiderman_greninja/spiderman_greninja_mega.png"
+    },
+    {
+      "aspects": [
+        "mega",
+        "shiny",
+        "marvel"
+      ],
+      "texture": "cobblemon:textures/pokemon/spiderman_greninja/spiderman_greninja_mega_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "marvel"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/spiderman_greninja/spiderman_greninja_mega_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

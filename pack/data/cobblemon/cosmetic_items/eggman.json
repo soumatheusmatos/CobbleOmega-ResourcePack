@@ -1,0 +1,9 @@
+{
+  "pokemon": ["metagross"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:electirizer",
+      "aspects": ["eggman"]
+    }
+  ]
+}

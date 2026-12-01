@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:jigglypuff",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["summer"],
+      "model": "cobblemon:jigglypuff_summer.geo",
+      "texture": "cobblemon:textures/pokemon/0039_jigglypuff/jigglypuff_summer.png"
+    },
+    {
+      "aspects": ["shiny", "summer"],
+      "texture": "cobblemon:textures/pokemon/0039_jigglypuff/jigglypuff_summer_shiny.png"
+    }
+  ]
+}

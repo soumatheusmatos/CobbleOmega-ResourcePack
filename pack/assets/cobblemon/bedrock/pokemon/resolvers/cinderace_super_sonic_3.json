@@ -1,0 +1,85 @@
+{
+  "species": "cobblemon:cinderace",
+  "order": 3,
+  "variations": [
+    {
+      "aspects": [
+        "gmax",
+        "sonic"
+      ],
+      "poser": "cobblemon:super_sonic_cinderace",
+      "model": "cobblemon:super_sonic_cinderace.geo",
+      "texture": "cobblemon:textures/pokemon/sonic_cinderace/super_sonic_cinderace.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/sonic_cinderace/super_sonic_cinderace.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "gmax",
+        "shiny",
+        "sonic"
+      ],
+      "poser": "cobblemon:super_sonic_cinderace",
+      "model": "cobblemon:super_sonic_cinderace.geo",
+      "texture": "cobblemon:textures/pokemon/sonic_cinderace/super_sonic_cinderace_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/sonic_cinderace/super_sonic_cinderace_shiny.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "gmax",
+        "sonicexe"
+      ],
+      "poser": "cobblemon:super_sonic_cinderace",
+      "model": "cobblemon:super_sonic_cinderace.geo",
+      "texture": "cobblemon:textures/pokemon/sonic_cinderace/super_sonic_cinderace_exe.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/sonic_cinderace/super_sonic_cinderace_exe.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "gmax",
+        "shiny",
+        "sonicexe"
+      ],
+      "poser": "cobblemon:super_sonic_cinderace",
+      "model": "cobblemon:super_sonic_cinderace.geo",
+      "texture": "cobblemon:textures/pokemon/sonic_cinderace/super_sonic_cinderace_exe_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/sonic_cinderace/super_sonic_cinderace_exe_shiny.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "sonic"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/sonic_cinderace/super_sonic_cinderace_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

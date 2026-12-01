@@ -1,0 +1,9 @@
+{
+  "pokemon": ["obstagoon"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:throat_spray",
+      "aspects": ["piers_style"]
+    }
+  ]
+}

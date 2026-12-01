@@ -1,0 +1,39 @@
+{
+  "species": "cobblemon:lopunny",
+  "order": 3,
+  "variations": [
+    {
+      "aspects": [
+        "mega",
+        "sxf"
+      ],
+      "model": "cobblemon:yor_lopunny_mega.geo",
+      "poser": "cobblemon:yor_lopunny_mega",
+      "texture": "cobblemon:textures/pokemon/yor_lopunny/yor_lopunny_mega.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "mega",
+        "shiny",
+        "sxf"
+      ],
+      "model": "cobblemon:yor_lopunny_mega.geo",
+      "texture": "cobblemon:textures/pokemon/yor_lopunny/yor_lopunny_mega_shiny.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "sxf"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/yor_lopunny/yor_lopunny_mega_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

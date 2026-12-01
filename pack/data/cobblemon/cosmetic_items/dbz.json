@@ -1,0 +1,9 @@
+{
+  "pokemon": ["lucario"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:iron_ball",
+      "aspects": ["dbz"]
+    }
+  ]
+}

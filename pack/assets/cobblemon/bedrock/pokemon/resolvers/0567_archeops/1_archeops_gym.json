@@ -1,0 +1,18 @@
+{
+  "species": "cobblemon:archeops",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["fossil"],
+      "model": "cobblemon:archeops_gym.geo",
+      "poser": "cobblemon:archeops",
+      "texture": "cobblemon:textures/pokemon/0567_archeops/archeops_gym.png",
+      "layers": []
+    },
+        {
+      "aspects": ["fossil","shiny"],
+      "texture": "cobblemon:textures/pokemon/0567_archeops/archeops_gym_shiny.png",
+      "layers": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "species": "cobblemon:sneasler",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": ["slayer"],
+      "poser": "cobblemon:sneasler_slayer",
+      "model": "cobblemon:sneasler_slayer.geo",
+      "texture": "cobblemon:textures/pokemon/0903_sneasler/sneasler_slayer.png",
+      "layers": []
+    },
+    {
+      "aspects": ["slayer","shiny"],
+      "texture": "cobblemon:textures/pokemon/0903_sneasler/sneasler_shiny_slayer.png"
+    }
+  ]
+}

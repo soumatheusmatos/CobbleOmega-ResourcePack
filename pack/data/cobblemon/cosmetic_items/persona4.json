@@ -1,0 +1,9 @@
+{
+  "pokemon": ["gallade"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:wise_glasses",
+      "aspects": ["persona"]
+    }
+  ]
+}

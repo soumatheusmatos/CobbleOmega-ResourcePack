@@ -1,0 +1,29 @@
+{
+  "pokemon": ["infernape"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:wooden_pickaxe",
+      "aspects": ["explorer"]
+    },
+    {
+      "consumedItem": "minecraft:stone_pickaxe",
+      "aspects": ["explorer"]
+    },
+    {
+      "consumedItem": "minecraft:iron_pickaxe",
+      "aspects": ["explorer"]
+    },
+    {
+      "consumedItem": "minecraft:diamond_pickaxe",
+      "aspects": ["explorer"]
+    },
+    {
+      "consumedItem": "minecraft:golden_pickaxe",
+      "aspects": ["explorer"]
+    },
+    {
+      "consumedItem": "minecraft:netherite_pickaxe",
+      "aspects": ["explorer"]
+    }
+  ]
+}

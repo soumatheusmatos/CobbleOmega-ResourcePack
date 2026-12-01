@@ -1,0 +1,6 @@
+{
+  "keys": [ "medival" ],
+  "type": "flag",
+  "isAspect": true,
+  "default": false
+}

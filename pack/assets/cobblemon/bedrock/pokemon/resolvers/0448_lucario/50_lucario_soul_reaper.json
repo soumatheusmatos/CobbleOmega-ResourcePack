@@ -1,0 +1,33 @@
+{
+  "species": "cobblemon:lucario",
+  "order": 50,
+  "variations": [
+    {
+      "aspects": [
+        "soul_reaper"
+      ],
+      "model": "cobblemon:lucario_soul_reaper.geo",
+      "texture": "cobblemon:textures/pokemon/0448_lucario/lucario_soul_reaper.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "soul_reaper"
+      ],
+      "texture": "cobblemon:textures/pokemon/0448_lucario/lucario_soul_reaper_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "soul_reaper"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0448_lucario/lucario_soul_reaper_layer_alpha_eyes_alpha_eyes.png"
+        }
+      ]
+    }
+  ]
+}

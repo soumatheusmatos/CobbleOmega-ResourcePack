@@ -1,0 +1,9 @@
+{
+  "pokemon": ["lugia"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:light_blue_wool",
+      "aspects": ["sygna"]
+    }
+  ]
+}

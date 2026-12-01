@@ -1,0 +1,22 @@
+{
+  "pokemon": [
+    "eevee",
+    "espeon",
+    "flareon",
+    "gengar",
+    "glaceon",
+    "jigglypuff",
+    "jolteon",
+    "leafeon",
+    "lopunny",
+    "mimikyu",
+    "pikachu",
+    "snorlax",
+    "sylveon",
+    "umbreon",
+    "vaporeon"
+  ],
+  "features": [
+    "maid_cafe"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "species": "cobblemon:rillaboom",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["summer"],
+      "model": "cobblemon:rillaboom_gym.geo",
+      "poser": "cobblemon:rillaboom",
+      "texture": "cobblemon:textures/pokemon/0812_rillaboom/rillaboom_gym.png",
+      "layers": []
+    },
+        {
+      "aspects": ["summer","shiny"],
+      "texture": "cobblemon:textures/pokemon/0812_rillaboom/rillaboom_gym_shiny.png",
+      "layers": []
+    }
+  ]
+}

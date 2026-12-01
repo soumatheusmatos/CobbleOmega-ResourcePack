@@ -1,0 +1,39 @@
+{
+  "portraitScale": 1.9,
+  "portraitTranslation": [0.0, 1.0, 0.0],
+  "profileScale": 1,
+  "profileTranslation": [0.0, 0.5, 0.0],
+  "rootBone": "monoco_hitmonlee",
+  "animations": {
+    "cry": "q.bedrock_stateful('monoco_hitmonlee', 'cry')"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseName": "battle-standing",
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "animations": ["q.look('head')", "q.bedrock('monoco_hitmonlee', 'battle_idle')"],
+      "quirks": ["q.bedrock_quirk('monoco_hitmonlee', 'blink')"]
+    },
+	"standing": {
+      "poseTypes": ["STAND", "NONE", "FLOAT", "PORTRAIT", "PROFILE"],
+      "isBattle": false,
+      "animations": ["q.look('head')", "q.bedrock('monoco_hitmonlee', 'ground_idle')"],
+      "quirks": ["q.bedrock_quirk('monoco_hitmonlee', 'blink')"]
+    },
+    "walking": {
+      "poseTypes": ["WALK", "SWIM"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('monoco_hitmonlee', 'ground_walk')"
+      ],
+      "quirks": ["q.bedrock_quirk('monoco_hitmonlee', 'blink')"]
+    },
+	"sleeping": {
+      "poseTypes": ["SLEEP"],
+      "animations": [
+        "q.bedrock('monoco_hitmonlee', 'sleep')"
+      ]
+    }
+  }
+}

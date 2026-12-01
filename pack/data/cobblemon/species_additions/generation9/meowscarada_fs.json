@@ -1,0 +1,19 @@
+{
+  "target": "meowscarada",
+  "forms":[
+    {
+      "name": "Gmax",
+      "primaryType": "grass",
+      "secondaryType": "Dark",
+      "maleRatio": 0.875,
+      "height": 240,
+      "weight": 0,
+      "pokedex": ["cobblemon.species.meowscarada-gmax.desc"],
+      "labels": ["gen9","gmax"],
+      "aspects": ["gmax"],
+      "evolutions": [],
+      "battleOnly": true,
+      "dynamaxBlocked": true
+    }
+  ]
+}

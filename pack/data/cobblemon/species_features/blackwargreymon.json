@@ -1,0 +1,8 @@
+{
+  "keys": [
+    "blackwargreymon"
+  ],
+  "type": "flag",
+  "isAspect": true,
+  "default": false
+}

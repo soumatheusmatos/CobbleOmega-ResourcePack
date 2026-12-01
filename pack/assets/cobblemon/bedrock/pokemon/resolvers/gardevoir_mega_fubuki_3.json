@@ -1,0 +1,39 @@
+{
+  "species": "cobblemon:gardevoir",
+  "order": 3,
+  "variations": [
+    {
+      "aspects": [
+        "mega",
+        "opm"
+      ],
+      "poser": "cobblemon:fubuki_gardevoir",
+      "model": "cobblemon:fubuki_gardevoir_mega.geo",
+      "texture": "cobblemon:textures/pokemon/fubuki_gardevoir/fubuki_gardevoir_mega.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "mega",
+        "shiny",
+        "opm"
+      ],
+      "poser": "cobblemon:fubuki_gardevoir",
+      "model": "cobblemon:fubuki_gardevoir_mega.geo",
+      "texture": "cobblemon:textures/pokemon/fubuki_gardevoir/fubuki_gardevoir_mega_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "opm"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/fubuki_gardevoir/fubuki_gardevoir_mega_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

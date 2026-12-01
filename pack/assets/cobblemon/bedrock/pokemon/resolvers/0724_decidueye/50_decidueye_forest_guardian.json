@@ -1,0 +1,47 @@
+{
+  "species": "cobblemon:decidueye",
+  "order": 50,
+  "variations": [
+    {
+      "aspects": [
+        "forest_guardian"
+      ],
+      "model": "cobblemon:decidueye_forest_guardian.geo",
+      "texture": "cobblemon:textures/pokemon/0724_decidueye/decidueye_forest_guardian.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "forest_guardian"
+      ],
+      "texture": "cobblemon:textures/pokemon/0724_decidueye/decidueye_forest_guardian_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "forest_guardian"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0724_decidueye/decidueye_forest_guardian_layer_alpha_eyes_alpha_eyes.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "forest_guardian",
+        "hisuian"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0724_decidueye/decidueye_forest_guardian_layer_alpha_eyes_hisuian_alpha_eyes.png"
+        }
+      ]
+    }
+  ]
+}

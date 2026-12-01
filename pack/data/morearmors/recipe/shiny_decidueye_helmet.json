@@ -1,0 +1,20 @@
+{
+  "type": "cobblemonarmory:armory_smithing",
+  "template": { "item": "cobblemonarmory:cobblemon_smithing_upgrade" },
+
+  "base": {
+    "item": "cobblemonarmory:dp_helmet",
+    "armor_set_id": "morearmors:decidueye",
+    "custom_model_data": 7241
+  },
+
+  "addition": {
+    "item": "cobblemon:shiny_stone"
+  },
+
+  "result": {
+    "item": "cobblemonarmory:dp_helmet",
+    "armor_set_id": "morearmors:shiny_decidueye",
+    "custom_model_data": 7245
+  }
+}

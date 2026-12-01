@@ -1,0 +1,39 @@
+{
+  "species": "cobblemon:urshifu",
+  "order": 8,
+  "variations": [
+    {
+      "aspects": [
+        "gmax",
+        "jojo"
+      ],
+      "poser": "cobblemon:star_platinum_urshifu",
+      "model": "cobblemon:star_platinum_urshifu.geo",
+      "texture": "cobblemon:textures/pokemon/star_platinum_urshifu/star_platinum_the_world_urshifu_gmax.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "gmax",
+        "shiny",
+        "jojo"
+      ],
+      "poser": "cobblemon:star_platinum_urshifu",
+      "model": "cobblemon:star_platinum_urshifu.geo",
+      "texture": "cobblemon:textures/pokemon/star_platinum_urshifu/star_platinum_overheaven_urshifu.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "jojo"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/star_platinum_urshifu/star_platinum_the_world_urshifu_gmax_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

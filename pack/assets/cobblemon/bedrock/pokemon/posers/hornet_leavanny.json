@@ -1,0 +1,28 @@
+{
+  "portraitScale": 1.5,
+  "portraitTranslation": [0,2, 0],
+  "profileScale": 0.6,
+  "profileTranslation": [0, 1, 0],
+  "rootBone": "hornet_leavanny",
+  "animations": {
+    "physical": "q.bedrock_primary('hornet_leavanny', 'physical', q.curve('symmetrical'))",
+    "special": "q.bedrock_primary('hornet_leavanny', 'physical', q.curve('symmetrical'))"
+  },
+  "poses": {
+    "standing": {
+      "poseTypes": ["STAND", "FLOAT", "NONE", "PORTRAIT", "PROFILE"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('hornet_leavanny', 'ground_idle')"
+      ]
+    },
+    "walking": {
+      "poseTypes": ["WALK", "SWIM"],
+      "isBattle": false,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('hornet_leavanny', 'ground_walk')"
+      ]
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "portraitScale": 2.06,
+  "portraitTranslation": [ -0.15,2.1,0.0],
+  "profileScale": 0.4,
+  "profileTranslation": [ 0, 1, 0],
+  "rootBone": "iron_chesnaught",
+  "animations": {
+    "cry": "q.bedrock_stateful('iron_chesnaught', 'cry')"
+  },
+  "poses": {
+    "standing": {
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "FLOAT",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "isBattle": true,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('iron_chesnaught', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('blaziken', 'blink')"
+      ]
+    },
+    "walking": {
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('iron_chesnaught', 'ground_idle')",
+        "q.biped_walk(1, 1, 'leg_left', 'leg_right')",
+        "q.bimanual_swing(1, 1, 'arm_left', 'arm_right')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('iron_chesnaught', 'blink')"
+      ]
+    }
+  }
+}

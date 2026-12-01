@@ -1,0 +1,9 @@
+{
+  "entryId": "cobblemon:throh",
+  "forms": [
+    {
+      "displayForm": "Festival",
+      "unlockForms": ["Festival"]
+    }
+  ]
+}

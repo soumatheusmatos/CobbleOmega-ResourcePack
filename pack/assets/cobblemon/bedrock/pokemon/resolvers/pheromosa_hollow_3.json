@@ -1,0 +1,52 @@
+{
+  "species": "cobblemon:pheromosa",
+  "order": 4,
+  "variations": [
+    {
+      "aspects": [
+        "hollow"
+      ],
+      "poser": "cobblemon:hollow_pheromosa",
+      "model": "cobblemon:hollow_pheromosa.geo",
+      "texture": "cobblemon:textures/pokemon/hollow_pheromosa/hollow_pheromosa.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/hollow_pheromosa/hollow_pheromosa_emissive.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "hollow"
+      ],
+      "poser": "cobblemon:hollow_pheromosa",
+      "texture": "cobblemon:textures/pokemon/hollow_pheromosa/hollow_pheromosa_shiny.png",
+      "model": "cobblemon:hollow_pheromosa.geo",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/hollow_pheromosa/hollow_pheromosa_shiny_emissive.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "hollow"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/hollow_pheromosa/hollow_pheromosa_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

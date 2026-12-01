@@ -1,0 +1,9 @@
+{
+  "pokemon": ["infernape"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:gold_ingot",
+      "aspects": ["wukong"]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "species": "cobblemon:blacephalon",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "op"
+      ],
+      "poser": "cobblemon:brook_blacephalon",
+      "model": "cobblemon:brook_blacephalon.geo",
+      "texture": "cobblemon:textures/pokemon/brook_blacephalon/brook_blacephalon.png",
+      "layers": [
+        {
+          "name": "glow",
+          "texture": "cobblemon:textures/pokemon/brook_blacephalon/brook_blacephalon_emissive.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "op"
+      ],
+      "texture": "cobblemon:textures/pokemon/brook_blacephalon/brook_blacephalon_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "op"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/brook_blacephalon/brook_blacephalon_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

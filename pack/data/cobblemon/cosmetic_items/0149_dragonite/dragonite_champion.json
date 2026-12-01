@@ -1,0 +1,9 @@
+{
+  "pokemon": ["dragonite"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:punching_glove",
+      "aspects": ["champion"]
+    }
+  ]
+}

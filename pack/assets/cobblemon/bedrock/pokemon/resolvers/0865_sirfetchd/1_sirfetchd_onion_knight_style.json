@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:sirfetchd",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["onion_knight_style"],
+      "model": "cobblemon:onion_knight_sirfetchd.geo",
+      "texture": "cobblemon:textures/pokemon/0865_sirfetchd/onion_knight_sirfetchd.png"
+    },
+    {
+      "aspects": ["shiny", "onion_knight_style"],
+      "texture": "cobblemon:textures/pokemon/0865_sirfetchd/onion_knight_sirfetchd_shiny.png"
+    }
+  ]
+}

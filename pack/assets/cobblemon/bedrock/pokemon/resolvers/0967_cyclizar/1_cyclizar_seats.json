@@ -1,0 +1,39 @@
+{
+  "species": "cobblemon:cyclizar",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": ["baby"],
+      "poser": "cobblemon:cyclizar",
+      "model": "cobblemon:cyclizar_baby.geo",
+      "texture": "cobblemon:textures/pokemon/0967_cyclizar/cyclizar_baby.png",
+      "layers": []
+    },
+    {
+      "aspects": ["baby","shiny"],
+      "texture": "cobblemon:textures/pokemon/0967_cyclizar/cyclizar_baby_shiny.png"
+    },
+    {
+      "aspects": ["hotrod"],
+      "poser": "cobblemon:cyclizar",
+      "model": "cobblemon:cyclizar_hotrod.geo",
+      "texture": "cobblemon:textures/pokemon/0967_cyclizar/cyclizar_hotrod.png",
+      "layers": []
+    },
+    {
+      "aspects": ["hotrod","shiny"],
+      "texture": "cobblemon:textures/pokemon/0967_cyclizar/cyclizar_hotrod_shiny.png"
+    },
+    {
+      "aspects": ["yoshi"],
+      "poser": "cobblemon:cyclizar",
+      "model": "cobblemon:cyclizar_yoshi.geo",
+      "texture": "cobblemon:textures/pokemon/0967_cyclizar/cyclizar_yoshi.png",
+      "layers": []
+    },
+    {
+      "aspects": ["yoshi","shiny"],
+      "texture": "cobblemon:textures/pokemon/0967_cyclizar/cyclizar_yoshi_shiny.png"
+    }
+  ]
+}

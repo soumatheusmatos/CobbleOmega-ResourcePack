@@ -1,0 +1,13 @@
+{
+  "pokemon": [
+    "volcarona"
+  ],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:flame_orb",
+      "aspects": [
+        "egypt"
+      ]
+    }
+  ]
+}

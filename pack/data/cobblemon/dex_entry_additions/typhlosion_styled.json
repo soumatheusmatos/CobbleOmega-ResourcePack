@@ -1,0 +1,9 @@
+{
+  "entryId": "cobblemon:typhlosion",
+  "forms": [
+    {
+      "displayForm": "Chef",
+      "unlockForms": ["Chef"]
+    }
+  ]
+}

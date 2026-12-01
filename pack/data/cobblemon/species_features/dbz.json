@@ -1,0 +1,6 @@
+{
+  "keys": [ "dbz" ],
+  "type": "flag",
+  "isAspect": true,
+  "default": false
+}

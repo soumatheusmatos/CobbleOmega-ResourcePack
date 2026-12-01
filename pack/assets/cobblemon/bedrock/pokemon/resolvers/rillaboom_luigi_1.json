@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:rillaboom",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "mario"
+      ],
+      "poser": "cobblemon:rillaboom",
+      "model": "cobblemon:luigi_rillaboom.geo",
+      "texture": "cobblemon:textures/pokemon/luigi_rillaboom/luigi_rillaboom.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "mario"
+      ],
+      "texture": "cobblemon:textures/pokemon/luigi_rillaboom/luigi_rillaboom_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "mario"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/luigi_rillaboom/luigi_rillaboom_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

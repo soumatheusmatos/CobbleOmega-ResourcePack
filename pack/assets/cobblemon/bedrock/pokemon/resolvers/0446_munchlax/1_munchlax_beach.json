@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:munchlax",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["beach"],
+      "model": "cobblemon:munchlax_beach.geo",
+      "texture": "cobblemon:textures/pokemon/0446_munchlax/munchlax_beach.png"
+    },
+    {
+      "aspects": ["shiny", "beach"],
+      "texture": "cobblemon:textures/pokemon/0446_munchlax/munchlax_beach_shiny.png"
+    }
+  ]
+}

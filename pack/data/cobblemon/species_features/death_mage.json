@@ -1,0 +1,8 @@
+{
+  "keys": [
+    "death_mage"
+  ],
+  "type": "flag",
+  "isAspect": true,
+  "default": false
+}

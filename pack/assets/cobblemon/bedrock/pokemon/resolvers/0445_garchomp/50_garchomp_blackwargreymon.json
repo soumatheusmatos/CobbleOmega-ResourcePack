@@ -1,0 +1,33 @@
+{
+  "species": "cobblemon:garchomp",
+  "order": 50,
+  "variations": [
+    {
+      "aspects": [
+        "blackwargreymon"
+      ],
+      "model": "cobblemon:garchomp_blackwargreymon.geo",
+      "texture": "cobblemon:textures/pokemon/0445_garchomp/garchomp_blackwargreymon.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "blackwargreymon"
+      ],
+      "texture": "cobblemon:textures/pokemon/0445_garchomp/garchomp_blackwargreymon_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "blackwargreymon"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0445_garchomp/garchomp_blackwargreymon_layer_alpha_eyes_alpha_eyes.png"
+        }
+      ]
+    }
+  ]
+}

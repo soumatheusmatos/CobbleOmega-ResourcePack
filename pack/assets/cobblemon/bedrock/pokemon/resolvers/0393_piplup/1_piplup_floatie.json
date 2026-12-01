@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:piplup",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["floatie"],
+      "model": "cobblemon:piplup_floatie.geo",
+      "texture": "cobblemon:textures/pokemon/0393_piplup/piplup_floatie.png"
+    },
+    {
+      "aspects": ["shiny", "floatie"],
+      "texture": "cobblemon:textures/pokemon/0393_piplup/piplup_floatie_shiny.png"
+    }
+  ]
+}

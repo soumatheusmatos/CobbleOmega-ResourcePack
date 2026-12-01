@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:gardevoir",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [
+        "bunny"
+      ],
+      "poser": "cobblemon:bunny_gardevoir",
+      "model": "cobblemon:bunny_gardevoir.geo",
+      "texture": "cobblemon:textures/pokemon/bunny_gardevoir/bunny_gardevoir.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "bunny"
+      ],
+      "texture": "cobblemon:textures/pokemon/bunny_gardevoir/bunny_gardevoir_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "bunny"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/bunny_gardevoir/bunny_gardevoir_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

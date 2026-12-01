@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:snorlax",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["beach"],
+      "model": "cobblemon:snorlax_beach.geo",
+      "texture": "cobblemon:textures/pokemon/0143_snorlax/snorlax_beach.png"
+    },
+    {
+      "aspects": ["shiny", "beach"],
+      "texture": "cobblemon:textures/pokemon/0143_snorlax/snorlax_beach_shiny.png"
+    }
+  ]
+}

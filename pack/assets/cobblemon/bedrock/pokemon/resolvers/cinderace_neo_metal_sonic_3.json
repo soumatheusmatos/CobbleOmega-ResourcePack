@@ -1,0 +1,52 @@
+{
+  "species": "cobblemon:cinderace",
+  "order": 3,
+  "variations": [
+    {
+      "aspects": [
+        "gmax",
+        "metalsonic"
+      ],
+      "poser": "cobblemon:neo_metal_sonic_cinderace",
+      "model": "cobblemon:neo_metal_sonic_cinderace.geo",
+      "texture": "cobblemon:textures/pokemon/metal_sonic_cinderace/neo_metal_sonic_cinderace.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/metal_sonic_cinderace/neo_metal_sonic_cinderace.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "gmax",
+        "shiny",
+        "metalsonic"
+      ],
+      "poser": "cobblemon:neo_metal_sonic_cinderace",
+      "model": "cobblemon:neo_metal_sonic_cinderace.geo",
+      "texture": "cobblemon:textures/pokemon/metal_sonic_cinderace/neo_metal_sonic_cinderace_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/metal_sonic_cinderace/neo_metal_sonic_cinderace_shiny.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "metalsonic"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/metal_sonic_cinderace/neo_metal_sonic_cinderace_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

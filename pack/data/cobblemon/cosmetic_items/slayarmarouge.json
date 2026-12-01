@@ -1,0 +1,9 @@
+{
+  "pokemon": ["armarouge"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:lightning_rod",
+      "aspects": ["slay"]
+    }
+  ]
+}

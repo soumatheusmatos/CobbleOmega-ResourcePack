@@ -1,0 +1,30 @@
+{
+  "species": "cobblemon:zoroark",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["hisuian","mage"],
+      "poser": "cobblemon:zoroark_hisuian_mage",
+      "model": "cobblemon:zoroark_hisuian_mage.geo",
+      "texture": "cobblemon:textures/pokemon/0571_zoroark/zoroark_hisuian_mage.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/0571_zoroark/zoroark_hisuian_emissive_mage.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": ["hisuian","mage","shiny"],
+      "texture": "cobblemon:textures/pokemon/0571_zoroark/zoroark_hisuian_shiny_mage.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/0571_zoroark/zoroark_hisuian_shiny_emissive_mage.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "species": "cobblemon:ducklett",
+  "order": 10,
+  "variations": [
+    {
+      "aspects": ["cobbleladroes_thief"],
+      "texture": "cobbleladroes:textures/pokemon/ducklett_thief.png"
+    }
+  ]
+}

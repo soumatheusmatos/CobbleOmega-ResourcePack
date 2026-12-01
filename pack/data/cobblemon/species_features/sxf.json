@@ -1,0 +1,6 @@
+{
+  "keys": [ "sxf" ],
+  "type": "flag",
+  "isAspect": true,
+  "default": false
+}

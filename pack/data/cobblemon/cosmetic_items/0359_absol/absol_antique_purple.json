@@ -1,0 +1,9 @@
+{
+  "pokemon": ["absol"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:purple_wool",
+      "aspects": ["antique_purple"]
+    }
+  ]
+}

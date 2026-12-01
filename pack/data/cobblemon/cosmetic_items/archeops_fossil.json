@@ -1,0 +1,13 @@
+{
+  "pokemon": [
+    "archeops"
+  ],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:plume_fossil",
+      "aspects": [
+        "fossil"
+      ]
+    }
+  ]
+}

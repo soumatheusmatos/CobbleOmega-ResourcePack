@@ -1,0 +1,9 @@
+{
+  "entryId": "cobblemon:zoroark",
+  "forms": [
+    {
+      "displayForm": "Ghost",
+      "unlockForms": ["Ghost"]
+    }
+  ]
+}

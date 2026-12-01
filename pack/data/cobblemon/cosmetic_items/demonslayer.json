@@ -1,0 +1,9 @@
+{
+  "pokemon": ["greninja","raichu","annihilape","lurantis"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:bamboo",
+      "aspects": ["demonslayer"]
+    }
+  ]
+}

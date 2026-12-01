@@ -1,0 +1,52 @@
+{
+  "species": "cobblemon:tsareena",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "exp33"
+      ],
+      "poser": "cobblemon:maelle_tsareena",
+      "model": "cobblemon:maelle_tsareena.geo",
+      "texture": "cobblemon:textures/pokemon/maelle_tsareena/maelle_tsareena.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/maelle_tsareena/maelle_tsareena_emissive.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "exp33"
+      ],
+      "poser": "cobblemon:maelle_tsareena",
+      "model": "cobblemon:maelle_tsareena.geo",
+      "texture": "cobblemon:textures/pokemon/maelle_tsareena/maelle_tsareena_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/maelle_tsareena/maelle_tsareena_emissive.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "exp33"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/maelle_tsareena/maelle_tsareena_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

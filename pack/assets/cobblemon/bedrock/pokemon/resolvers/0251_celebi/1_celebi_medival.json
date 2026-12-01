@@ -1,0 +1,19 @@
+{
+  "species": "cobblemon:celebi",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["medival"],
+      "poser": "cobblemon:celebi_medival",
+      "model": "cobblemon:celebi_medival.geo",
+      "texture": "cobblemon:textures/pokemon/0251_celebi/celebi_medival.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny", "medival"
+      ],
+      "texture": "cobblemon:textures/pokemon/0251_celebi/celebi_medival_shiny.png"
+    }
+  ]
+}

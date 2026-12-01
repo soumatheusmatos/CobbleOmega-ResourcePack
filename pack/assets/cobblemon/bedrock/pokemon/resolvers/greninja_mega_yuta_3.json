@@ -1,0 +1,36 @@
+{
+  "species": "cobblemon:greninja",
+  "order": 3,
+  "variations": [
+    {
+      "aspects": [
+        "mega",
+        "jjk"
+      ],
+      "model": "cobblemon:yuta_greninja_mega.geo",
+      "poser": "cobblemon:skin_greninja_mega",
+      "texture": "cobblemon:textures/pokemon/yuta_greninja/yuta_greninja_mega.png"
+    },
+    {
+      "aspects": [
+        "mega",
+        "shiny",
+        "jjk"
+      ],
+      "texture": "cobblemon:textures/pokemon/yuta_greninja/yuta_greninja_mega_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "jjk"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/yuta_greninja/yuta_greninja_mega_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

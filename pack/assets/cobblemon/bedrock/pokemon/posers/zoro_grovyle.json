@@ -1,0 +1,52 @@
+{
+  "portraitScale": 2.0,
+  "portraitTranslation": [-0.69, 1.55, 0],
+  "profileScale": 0.63,
+  "profileTranslation": [0.06, 0.91, 0],
+  "rootBone": "zoro_grovyle",
+  "animations": {
+    "cry": "q.bedrock_stateful('zoro_grovyle', 'cry')"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": ["STAND", "PORTRAIT",
+        "PROFILE"],
+      "isBattle": true,
+      "animations": [
+        "q.bedrock('zoro_grovyle', 'battle_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('zoro_grovyle', 'blink')"
+      ]
+    },
+    "standing": {
+      "poseName": "standing",
+      "poseTypes": [
+        "STAND",
+        "FLOAT"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('zoro_grovyle', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('zoro_grovyle', 'blink')"
+      ]
+    },
+    "walking": {
+      "poseName": "walking",
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('zoro_grovyle', 'ground_idle')",
+        "q.biped_walk(0.6, 0.9, 'leg_left', 'leg_right')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('zoro_grovyle', 'blink')"
+      ]
+    }
+  }
+}

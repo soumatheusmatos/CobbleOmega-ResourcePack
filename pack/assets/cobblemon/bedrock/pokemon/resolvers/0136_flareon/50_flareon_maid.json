@@ -1,0 +1,33 @@
+{
+  "species": "cobblemon:flareon",
+  "order": 50,
+  "variations": [
+    {
+      "aspects": [
+        "maid_cafe"
+      ],
+      "model": "cobblemon:flareon_maid.geo",
+      "texture": "cobblemon:textures/pokemon/0136_flareon/flareon_maid.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "maid_cafe"
+      ],
+      "texture": "cobblemon:textures/pokemon/0136_flareon/flareon_maid_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0136_flareon/flareon_maid_layer_alpha_eyes_alpha_eyes.png"
+        }
+      ]
+    }
+  ]
+}

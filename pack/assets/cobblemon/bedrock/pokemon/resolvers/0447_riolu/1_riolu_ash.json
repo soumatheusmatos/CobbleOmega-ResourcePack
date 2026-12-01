@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:riolu",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["ash_ketchum_style"],
+      "model": "cobblemon:riolu_ash.geo",
+      "texture": "cobblemon:textures/pokemon/0447_riolu/riolu_ash.png"
+    },
+    {
+      "aspects": ["shiny", "ash_ketchum_style"],
+      "texture": "cobblemon:textures/pokemon/0447_riolu/riolu_ash_shiny.png"
+    }
+  ]
+}

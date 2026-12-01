@@ -1,0 +1,36 @@
+{
+  "species": "cobblemon:metagross",
+  "order": 3,
+  "variations": [
+    {
+      "aspects": [
+        "mega",
+        "eggman"
+      ],
+      "poser": "cobblemon:metagross_mega",
+      "model": "cobblemon:eggman_metagross_mega.geo",
+      "texture": "cobblemon:textures/pokemon/eggman_metagross/eggman_metagross_mega.png"
+    },
+    {
+      "aspects": [
+        "mega",
+        "shiny",
+        "eggman"
+      ],
+      "texture": "cobblemon:textures/pokemon/eggman_metagross/eggman_metagross_mega_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "eggman"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/eggman_metagross/eggman_metagross_mega_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

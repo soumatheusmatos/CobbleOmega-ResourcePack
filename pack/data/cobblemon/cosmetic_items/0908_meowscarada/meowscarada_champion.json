@@ -1,0 +1,17 @@
+{
+  "pokemon": ["meowscarada"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:gold_nugget",
+      "aspects": ["champion"]
+    },
+    {
+      "consumedItem": "simplehats:crown",
+      "aspects": ["champion"]
+    },
+    {
+      "consumedItem": "simplehats:bigcrown",
+      "aspects": ["champion"]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "pokemon": ["buneary", "lopunny"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:lucky_egg",
+      "aspects": ["easter"]
+    }
+  ]
+}

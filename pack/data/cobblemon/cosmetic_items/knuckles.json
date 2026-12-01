@@ -1,0 +1,9 @@
+{
+  "pokemon": ["machamp"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:red_wool",
+      "aspects": ["sonic"]
+    }
+  ]
+}

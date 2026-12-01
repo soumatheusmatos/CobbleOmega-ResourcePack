@@ -1,0 +1,33 @@
+{
+  "portraitScale": 1.8,
+  "portraitTranslation": [-0.04, 0.13, 0],
+  "profileScale": 0.51,
+  "profileTranslation": [0, 0.96, 0],
+  "rootBone": "redhood_grookey",
+  "animations": {
+    "cry": "q.bedrock_stateful('redhood_grookey', 'cry')",
+    "physical": "q.bedrock_primary('redhood_grookey', 'physical', q.curve('symmetrical_wide'))"
+  },
+  "poses": {
+    "battle-idle": {
+      "poseName": "battle-idle",
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "animations": ["q.look('head')", "q.bedrock('redhood_grookey', 'battle_idle')"],
+      "quirks": ["q.bedrock_quirk('redhood_grookey', 'blink')"]
+    },
+    "standing": {
+      "poseName": "standing",
+      "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
+      "isBattle": false,
+      "animations": ["q.look('head')", "q.bedrock('redhood_grookey', 'ground_idle')"],
+      "quirks": ["q.bedrock_quirk('redhood_grookey', 'blink')"]
+    },
+    "walking": {
+      "poseName": "walking",
+      "poseTypes": ["WALK"],
+      "animations": ["q.look('head')", "q.bedrock('redhood_grookey', 'ground_walk')"],
+      "quirks": ["q.bedrock_quirk('redhood_grookey', 'blink')"]
+    }
+  }
+}

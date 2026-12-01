@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:stantler",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "op"
+      ],
+      "poser": "cobblemon:chopper",
+      "model": "cobblemon:chopper_stantler.geo",
+      "texture": "cobblemon:textures/pokemon/chopper_stantler/chopper_stantler.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "op"
+      ],
+      "texture": "cobblemon:textures/pokemon/chopper_stantler/chopper_stantler_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "op"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/chopper_stantler/chopper_stantler_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

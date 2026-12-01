@@ -1,0 +1,13 @@
+{
+  "pokemon": [
+    "gollet"
+  ],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:expert_belt",
+      "aspects": [
+        "fighter"
+      ]
+    }
+  ]
+}

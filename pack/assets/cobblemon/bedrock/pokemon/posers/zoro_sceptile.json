@@ -1,0 +1,54 @@
+{
+  "portraitScale": 2.27,
+  "portraitTranslation": [-1, 2.22, 0],
+  "profileScale": 0.63,
+  "profileTranslation": [0.06, 0.91, 0],
+  "rootBone": "zoro_sceptile",
+  "animations": {
+    "special": "q.bedrock_primary('zoro_sceptile', 'special', q.curve('symmetrical'))",
+    "physical": "q.bedrock_primary('zoro_sceptile', 'special', q.curve('symmetrical'))"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": ["STAND", "PORTRAIT",
+        "PROFILE"],
+      "isBattle": true,
+      "animations": [
+        "q.bedrock('zoro_sceptile', 'battle_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('zoro_sceptile', 'blink')"
+      ]
+    },
+    "standing": {
+      "isBattle": false,
+      "poseName": "standing",
+      "poseTypes": [
+        "STAND",
+        "FLOAT"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('zoro_sceptile', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('zoro_sceptile', 'blink')"
+      ]
+    },
+    "walking": {
+      "poseName": "walking",
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('zoro_sceptile', 'ground_idle')",
+        "q.biped_walk(0.6, 0.9, 'leg_left', 'leg_right')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('zoro_sceptile', 'blink')"
+      ]
+    }
+  }
+}

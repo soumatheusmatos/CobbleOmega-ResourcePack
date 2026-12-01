@@ -1,0 +1,38 @@
+{
+  "species": "cobblemon:ursaluna",
+  "order": 4,
+  "variations": [
+    {
+      "aspects": [
+        "bloodmoon",
+        "sanrio"
+      ],
+      "poser": "cobblemon:usahana_ursaluna_bloodmoon",
+      "model": "cobblemon:usahana_bloodmoonursaluna.geo",
+      "texture": "cobblemon:textures/pokemon/usahana_ursaluna/usahana_ursaluna_bloodmoon.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "bloodmoon",
+        "shiny",
+        "sanrio"
+      ],
+      "texture": "cobblemon:textures/pokemon/usahana_ursaluna/usahana_ursaluna_bloodmoon_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "bloodmoon",
+        "sanrio"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/usahana_ursaluna/usahana_ursaluna_bloodmoon_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

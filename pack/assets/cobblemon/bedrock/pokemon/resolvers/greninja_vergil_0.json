@@ -1,0 +1,62 @@
+{
+  "species": "cobblemon:greninja",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [
+        "dmc"
+      ],
+      "poser": "cobblemon:vergil_greninja",
+      "model": "cobblemon:vergil_greninja.geo",
+      "texture": "cobblemon:textures/pokemon/vergil_greninja/vergil_greninja.png",
+      "layers": [
+        {
+          "name": "transparency",
+          "texture": "cobblemon:textures/pokemon/vergil_greninja/vergil_greninja_transparency.png",
+          "translucent": true
+        },
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/vergil_greninja/vergil_greninja_emissive.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "dmc",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/vergil_greninja/vergil_greninja_shiny.png",
+      "poser": "cobblemon:vergil_greninja",
+      "model": "cobblemon:vergil_greninja.geo",
+      "layers": [
+        {
+          "name": "transparency",
+          "texture": "cobblemon:textures/pokemon/vergil_greninja/vergil_greninja_transparency.png",
+          "translucent": true
+        },
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/vergil_greninja/vergil_greninja_emissive.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "dmc"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/vergil_greninja/vergil_greninja_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "pokemon": ["zoroark"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:poison_barb",
+      "aspects": ["slay"]
+    }
+  ]
+}

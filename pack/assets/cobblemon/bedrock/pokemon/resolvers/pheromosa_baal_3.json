@@ -1,0 +1,52 @@
+{
+  "species": "cobblemon:pheromosa",
+  "order": 3,
+  "variations": [
+    {
+      "aspects": [
+        "gi"
+      ],
+      "poser": "cobblemon:baal_pheromosa",
+      "model": "cobblemon:baal_pheromosa.geo",
+      "texture": "cobblemon:textures/pokemon/baal_pheromosa/baal_pheromosa.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/baal_pheromosa/baal_pheromosa_emissive.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "gi"
+      ],
+      "poser": "cobblemon:baal_pheromosa",
+      "texture": "cobblemon:textures/pokemon/baal_pheromosa/baal_pheromosa_shiny.png",
+      "model": "cobblemon:baal_pheromosa.geo",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/baal_pheromosa/baal_pheromosa_shiny_emissive.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "gi"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/baal_pheromosa/baal_pheromosa_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

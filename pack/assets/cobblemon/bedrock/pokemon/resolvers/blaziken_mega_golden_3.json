@@ -1,0 +1,52 @@
+{
+  "species": "cobblemon:blaziken",
+  "order": 3,
+  "variations": [
+    {
+      "aspects": [
+        "mega",
+        "jojo"
+      ],
+      "model": "cobblemon:golden_blaziken_mega.geo",
+      "poser": "cobblemon:golden_blaziken",
+      "texture": "cobblemon:textures/pokemon/golden_blaziken/golden_blaziken_mega.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/golden_blaziken/golden_blaziken_mega.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "mega",
+        "shiny",
+        "jojo"
+      ],
+      "texture": "cobblemon:textures/pokemon/golden_blaziken/golden_blaziken_mega_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/golden_blaziken/golden_blaziken_mega_shiny.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "jojo"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/golden_blaziken/golden_blaziken_mega_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+    "portraitScale": 1.5,
+    "portraitTranslation": [0, 3.3, 0],
+    "profileScale": 0.37,
+    "profileTranslation": [0, 1.22, 0],
+    "rootBone": "baal_pheromosa",
+    "animations": {
+      "cry": "q.bedrock_stateful('baal_pheromosa', 'cry')",
+      "physical": "q.bedrock_primary('baal_pheromosa', 'attack', q.curve('symmetrical'))",
+      "special": "q.bedrock_primary('baal_pheromosa', 'attack', q.curve('symmetrical'))"
+    },
+    "poses": {
+      "battle-standing": {
+        "poseTypes": ["STAND"],
+        "isBattle": true,
+        "animations": [
+          "q.bedrock('baal_pheromosa', 'battle_idle')"
+        ],
+        "namedAnimations": {},
+        "quirks": ["q.bedrock_quirk('baal_pheromosa', 'blink')"]
+      },
+      "portrait": {
+        "poseTypes": ["PORTRAIT", "PROFILE"],
+        "isBattle": false,
+        "animations": [
+          "q.bedrock('baal_pheromosa', 'profile')"
+        ]
+      },
+      "standing": {
+        "poseTypes": ["STAND", "NONE"],
+        "isBattle": false,
+        "animations": [
+          "q.bedrock('baal_pheromosa', 'ground_idle')"
+        ],
+        "quirks": [
+          "q.bedrock_quirk('baal_pheromosa', 'blink')"
+        ],
+        "transitions": {
+          "battle-standing": "q.bedrock_primary('baal_pheromosa', 'battle_intro', q.curve('symmetrical'))"
+        }
+      },
+       "hover": {
+      "transformTicks": 10,
+      "poseTypes": [  "HOVER", "FLOAT" ],
+      "animations": [
+        "q.bedrock('baal_pheromosa', 'air_idle')"
+       ],
+       "quirks": [
+        "q.bedrock_quirk('baal_pheromosa', 'blink')"
+      ]
+    },
+    "fly": {
+      "transformTicks": 10,
+      "poseTypes": [ "FLY" ],
+      "animations": [
+        "q.bedrock('baal_pheromosa', 'air_fly')"
+       ],
+       "quirks": [
+        "q.bedrock_quirk('baal_pheromosa', 'blink')"
+      ]
+    },
+      "walking": {
+        "poseTypes": ["WALK"],
+        "animations": [
+          "q.bedrock('baal_pheromosa', 'ground_walk')"
+        ],
+        "quirks": ["q.bedrock_quirk('baal_pheromosa', 'blink')"]
+      },
+      "sleeping": {
+        "poseTypes": ["SLEEP"],
+        "namedAnimations": {},
+        "animations": ["q.bedrock('baal_pheromosa', 'sleep')"]
+      }
+    }
+}

@@ -1,0 +1,42 @@
+{
+  "species": "cobblemon:mimikyu",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "hollow"
+      ],
+      "poser": "cobblemon:hollow_knight_mimikyu",
+      "model": "cobblemon:hollow_knight_mimikyu.geo",
+      "texture": "cobblemon:textures/pokemon/hollow_knight_mimikyu/hollow_knight_mimikyu.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "hollow"
+      ],
+      "texture": "cobblemon:textures/pokemon/hollow_knight_mimikyu/hollow_knight_mimikyu_tshiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/hollow_knight_mimikyu/hollow_knight_mimikyu_tshiny.png",
+          "emissive": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "hollow"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/hollow_knight_mimikyu/hollow_knight_mimikyu_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "pokemon": ["revavroom"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:red_dye",
+      "aspects": ["cars"]
+    }
+  ]
+}

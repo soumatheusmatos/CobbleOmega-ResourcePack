@@ -1,0 +1,52 @@
+{
+  "species": "cobblemon:blastoise",
+  "order": 5,
+  "variations": [
+    {
+      "aspects": [
+        "gmax",
+        "op"
+      ],
+      "poser": "cobblemon:blastoisegmax",
+      "model": "cobblemon:jinbe_blastoise_gigantamax.geo",
+      "texture": "cobblemon:textures/pokemon/jinbe_blastoise/jinbe_blastoise_gigantamax.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/jinbe_blastoise/jinbe_blastoise_gigantamax_emissive.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "gmax",
+        "shiny",
+        "op"
+      ],
+      "poser": "cobblemon:blastoisegmax",
+      "model": "cobblemon:jinbe_blastoise_gigantamax.geo",
+      "texture": "cobblemon:textures/pokemon/jinbe_blastoise/jinbe_blastoise_gigantamax_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/jinbe_blastoise/jinbe_blastoise_gigantamax_emissive.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "op"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/jinbe_blastoise/jinbe_blastoise_gigantamax_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

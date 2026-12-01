@@ -1,0 +1,13 @@
+{
+  "pokemon": [
+    "mandibuzz"
+  ],
+  "cosmeticItems": [
+    {
+      "consumedItem": "gold_ingot",
+      "aspects": [
+        "fancy"
+      ]
+    }
+  ]
+}

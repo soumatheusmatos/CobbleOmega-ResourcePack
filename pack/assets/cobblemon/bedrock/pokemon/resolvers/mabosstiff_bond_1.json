@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:mabosstiff",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "sxf"
+      ],
+      "poser": "cobblemon:mabosstiff",
+      "model": "cobblemon:bond_mabosstiff.geo",
+      "texture": "cobblemon:textures/pokemon/bond_mabosstiff/bond_mabosstiff.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "sxf",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/bond_mabosstiff/bond_mabosstiff_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "sxf"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/bond_mabosstiff/bond_mabosstiff_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

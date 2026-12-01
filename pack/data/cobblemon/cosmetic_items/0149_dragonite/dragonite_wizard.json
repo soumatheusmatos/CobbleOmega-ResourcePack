@@ -1,0 +1,9 @@
+{
+  "pokemon": ["dragonite"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:diamond",
+      "aspects": ["wizard"]
+    }
+  ]
+}

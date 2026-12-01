@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:dragonite",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["champion"],
+      "model": "cobblemon:dragonite_champion.geo",
+      "texture": "cobblemon:textures/pokemon/0149_dragonite/dragonite_champion.png"
+    },
+    {
+      "aspects": ["shiny", "champion"],
+      "texture": "cobblemon:textures/pokemon/0149_dragonite/dragonite_champion_shiny.png"
+    }
+  ]
+}

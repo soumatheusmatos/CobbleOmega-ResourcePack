@@ -1,0 +1,19 @@
+{
+  "type": "cobblemonarmory:armory_smithing",
+  "template": { "item": "cobblemonarmory:cobblemon_smithing_upgrade" },
+
+  "base": {
+    "item": "minecraft:leather_chestplate"
+  },
+
+  "addition": {
+    "item": "cobblemonarmory:greninja_skin",
+    "material_id": "cobblemonarmory:greninja_skin"
+  },
+
+  "result": {
+    "item": "cobblemonarmory:dp_chestplate",
+    "armor_set_id": "morearmors:greninja",
+    "custom_model_data": 6582
+  }
+}

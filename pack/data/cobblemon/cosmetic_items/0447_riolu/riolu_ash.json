@@ -1,0 +1,9 @@
+{
+  "pokemon": ["riolu"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:poke_ball",
+      "aspects": ["ash_ketchum_style"]
+    }
+  ]
+}

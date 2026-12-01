@@ -1,0 +1,55 @@
+{
+  "species": "cobblemon:scizor",
+  "order": 4,
+  "variations": [
+    {
+      "aspects": [
+        "opm",
+        "male"
+      ],
+      "poser": "cobblemon:genos_scizor",
+      "model": "cobblemon:genos_scizor.geo",
+      "texture": "cobblemon:textures/pokemon/genos_scizor/genos_scizor.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "opm",
+        "male"
+      ],
+      "texture": "cobblemon:textures/pokemon/genos_scizor/genos_scizor_shiny.png"
+    },
+    {
+      "aspects": [
+        "female",
+        "opm"
+      ],
+      "poser": "cobblemon:genos_scizor",
+      "model": "cobblemon:genos_scizor.geo",
+      "texture": "cobblemon:textures/pokemon/genos_scizor/genos_scizor.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "female",
+        "opm"
+      ],
+      "texture": "cobblemon:textures/pokemon/genos_scizor/genos_scizor_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "opm"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/genos_scizor/genos_scizor_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

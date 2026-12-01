@@ -1,0 +1,32 @@
+{
+  "species": "cobblemon:mimikyu",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:mimikyu",
+      "model": "cobblemon:mimikyu.geo",
+      "texture": "cobblemon:textures/pokemon/0778_mimikyu/mimikyu.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/0778_mimikyu/mimikyu_shiny.png"
+    },
+    {
+      "aspects": [
+        "female"
+      ],
+      "texture": "cobblemon:textures/pokemon/0778_mimikyu/mimikyu_female.png"
+    },
+    {
+      "aspects": [
+        "female",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/0778_mimikyu/mimikyu_female_shiny.png"
+    }
+  ]
+}

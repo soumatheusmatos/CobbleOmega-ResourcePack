@@ -1,0 +1,9 @@
+{
+  "pokemon": ["leavanny"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:string",
+      "aspects": ["hollow"]
+    }
+  ]
+}

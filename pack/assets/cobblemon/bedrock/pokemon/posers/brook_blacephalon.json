@@ -1,0 +1,50 @@
+{
+    "head": "head",
+	"portraitScale": 0.5,
+    "portraitTranslation": [ 0, 3.0, 0 ],
+    "profileScale": 0.2,
+    "profileTranslation": [ 0, 1.4, 0 ],
+    "animations": {
+    "cry": "q.bedrock_stateful('brook_blacephalon', 'cry')"
+  },
+    "poses": {
+    "battle-standing": {
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "animations": [
+        "q.bedrock('brook_blacephalon', 'battle_idle')"
+      ],
+      "namedAnimations": {
+      },
+      "transformTicks": 5,
+      "transformToTicks": 5
+    },
+    "standing": {
+      "poseTypes": ["STAND", "FLOAT", "NONE", "PORTRAIT", "PROFILE"],
+      "isBattle": false,
+      "animations": [
+        "q.bedrock('brook_blacephalon', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('brook_blacephalon', 'quirk')"
+      ],
+      "transitions": {
+      },
+      "transformedParts": [
+         
+        ],
+      "transformTicks": 5
+    },
+    "walking": {
+      "poseName": "walking",
+      "poseTypes": [
+        "WALK",
+        "SWIM"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('brook_blacephalon', 'ground_walk')"
+      ]
+    }
+  }
+    }

@@ -1,0 +1,9 @@
+{
+  "pokemon": ["electivire"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:yellow_wool",
+      "aspects": ["new_years"]
+    }
+  ]
+}

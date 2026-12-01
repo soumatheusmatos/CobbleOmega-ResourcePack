@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:floatzel",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["surf"],
+      "model": "cobblemon:floatzel_surf_male.geo",
+      "texture": "cobblemon:textures/pokemon/0419_floatzel/floatzel_surf_male.png"
+    },
+    {
+      "aspects": ["shiny", "surf"],
+      "texture": "cobblemon:textures/pokemon/0419_floatzel/floatzel_surf_male_shiny.png"
+    }
+  ]
+}

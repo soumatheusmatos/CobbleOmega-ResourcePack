@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:gardevoir",
+  "order": 2,
+  "variations": [
+    {
+      "aspects": [
+        "op"
+      ],
+      "poser": "cobblemon:robin_gardevoir",
+      "model": "cobblemon:robin_gardevoir.geo",
+      "texture": "cobblemon:textures/pokemon/robin_gardevoir/robin_gardevoir.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "op"
+      ],
+      "texture": "cobblemon:textures/pokemon/robin_gardevoir/robin_gardevoir_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "op"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/robin_gardevoir/robin_gardevoir_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:aipom",
+  "order": 2,
+  "variations": [
+    {
+      "aspects": [
+        "op"
+      ],
+      "poser": "cobblemon:luffy_aipom",
+      "model": "cobblemon:luffy_aipom.geo",
+      "texture": "cobblemon:textures/pokemon/luffy_aipom/luffy_aipom.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "op"
+      ],
+      "texture": "cobblemon:textures/pokemon/luffy_aipom/luffy_aipom_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "op"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/luffy_aipom/luffy_aipom_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

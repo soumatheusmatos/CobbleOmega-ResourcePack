@@ -1,0 +1,85 @@
+{
+  "head": "head",
+  "portraitScale": 1.25,
+  "portraitTranslation": [
+    0,
+    2.8,
+    0
+  ],
+  "profileScale": 0.4,
+  "profileTranslation": [
+    0,
+    1.7,
+    0
+  ],
+  "rootBone": "super_sonic_cinderace",
+  "animations": {
+    "cry": "q.bedrock_stateful('super_sonic_cinderace', 'cry')",
+    "physical": "q.bedrock_primary('super_sonic_cinderace', 'physical', q.curve('symmetrical'))",
+      "special": "q.bedrock_primary('super_sonic_cinderace', 'special', q.curve('symmetrical'))"
+  },
+"poses": {
+    "battle-idle": {
+      "poseName": "battle-idle",
+      "poseTypes": [
+        "STAND",
+        "PROFILE"
+      ],
+      "isBattle": true,
+      "animations": [
+        "look",
+        "bedrock(super_sonic_cinderace, battle_idle)"
+      ],
+      "quirks": [
+        {
+          "name": "blink",
+          "animations": [
+            "bedrock(super_sonic_cinderace, blink)"
+          ]
+        }
+      ]
+    },
+    "standing": {
+      "poseName": "standing",
+      "transformTicks": 10,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "HOVER",
+        "FLY"
+      ],
+      "isBattle": false,
+      "animations": [
+        "look",
+        "q.bedrock(super_sonic_cinderace, ground_idle)"
+      ],
+      "quirks": [
+        {
+          "name": "blink",
+          "animations": [
+            "q.bedrock_quirk('super_sonic_cinderace', 'blink')"
+          ]
+        }
+      ]
+    },
+    "walking": {
+      "poseName": "walking",
+      "transformTicks": 10,
+      "poseTypes": [
+        "WALK"
+      ],
+      "animations": [
+        "q.bedrock('super_sonic_cinderace', 'ground_walk')"
+      ],
+      "quirks": [
+        {
+          "name": "blink",
+          "animations": [
+            "q.bedrock_quirk('super_sonic_cinderace', 'blink')"
+          ]
+        }
+      ]
+    }
+  }
+}

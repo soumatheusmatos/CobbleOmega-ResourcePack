@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:gardevoir",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [
+        "exp33"
+      ],
+      "poser": "cobblemon:lune_gardevoir",
+      "model": "cobblemon:lune_gardevoir.geo",
+      "texture": "cobblemon:textures/pokemon/lune_gardevoir/lune_gardevoir.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "exp33"
+      ],
+      "texture": "cobblemon:textures/pokemon/lune_gardevoir/lune_gardevoir_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "exp33"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/lune_gardevoir/lune_gardevoir_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

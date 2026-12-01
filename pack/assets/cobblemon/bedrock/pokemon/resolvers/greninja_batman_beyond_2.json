@@ -1,0 +1,65 @@
+{
+  "species": "cobblemon:greninja",
+  "order": 4,
+  "variations": [
+    {
+      "aspects": [
+        "dcbeyond"
+      ],
+      "poser": "cobblemon:batman_greninja",
+      "model": "cobblemon:batman_greninja.geo",
+      "texture": "cobblemon:textures/pokemon/batman_greninja/batman_beyond_greninja.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "dcbeyond"
+      ],
+      "texture": "cobblemon:textures/pokemon/batman_greninja/batman_beyond_greninja_shiny.png"
+    },
+    {
+      "aspects": [
+        "ash",
+        "dcbeyond"
+      ],
+      "poser": "cobblemon:batman_ashgreninja",
+      "model": "cobblemon:batman_ashgreninja.geo",
+      "texture": "cobblemon:textures/pokemon/batman_greninja/batman_beyond_ashgreninja.png",
+      "layers": [
+        {
+          "name": "backshuriken",
+          "texture": {
+            "frames": [
+              "cobblemon:textures/pokemon/batman_greninja/batman_beyond_ashgreninja_emissive.png"
+            ],
+            "fps": 10,
+            "loop": true
+          },
+          "emissive": false,
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "ash",
+        "dcbeyond",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/batman_greninja/batman_beyond_ashgreninja_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "dcbeyond"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/batman_greninja/batman_beyond_greninja_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

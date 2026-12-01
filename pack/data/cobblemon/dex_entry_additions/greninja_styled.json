@@ -1,0 +1,9 @@
+{
+  "entryId": "cobblemon:greninja",
+  "forms": [
+    {
+      "displayForm": "Winter",
+      "unlockForms": ["Winter"]
+    }
+  ]
+}

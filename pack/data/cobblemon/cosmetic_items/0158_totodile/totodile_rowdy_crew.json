@@ -1,0 +1,9 @@
+{
+  "pokemon": ["totodile"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:spyglass",
+      "aspects": ["rowdy_crew"]
+    }
+  ]
+}

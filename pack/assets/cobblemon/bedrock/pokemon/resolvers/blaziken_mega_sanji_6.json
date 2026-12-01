@@ -1,0 +1,53 @@
+{
+  "species": "cobblemon:blaziken",
+  "order": 6,
+  "variations": [
+    {
+      "aspects": [
+        "mega",
+        "op"
+      ],
+      "model": "cobblemon:sanji_blaziken_mega.geo",
+      "poser": "cobblemon:sanji_blaziken_mega",
+      "texture": "cobblemon:textures/pokemon/sanji_blaziken/sanji_blaziken_mega.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/sanji_blaziken/sanji_blaziken_mega_emissive.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "mega",
+        "shiny",
+        "op"
+      ],
+      "model": "cobblemon:sanji_blaziken_mega.geo",
+      "texture": "cobblemon:textures/pokemon/sanji_blaziken/sanji_blaziken_mega_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/sanji_blaziken/sanji_blaziken_mega_emissive.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "op"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/sanji_blaziken/sanji_blaziken_mega_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

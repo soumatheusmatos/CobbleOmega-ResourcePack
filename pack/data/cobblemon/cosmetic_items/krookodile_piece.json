@@ -1,0 +1,13 @@
+{
+  "pokemon": [
+    "krookodile"
+  ],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:relic_coin_pouch",
+      "aspects": [
+        "piece"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "pokemon": ["sneasel"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:gray_wool",
+      "aspects": ["sygna"]
+    }
+  ]
+}

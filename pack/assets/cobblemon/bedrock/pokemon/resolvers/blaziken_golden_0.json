@@ -1,0 +1,36 @@
+{
+  "species": "cobblemon:blaziken",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [
+        "male",
+        "jojo"
+      ],
+      "poser": "cobblemon:blaziken",
+      "model": "cobblemon:golden_blaziken.geo",
+      "texture": "cobblemon:textures/pokemon/golden_blaziken/golden_blaziken.png"
+    },
+    {
+      "aspects": [
+        "male",
+        "shiny",
+        "jojo"
+      ],
+      "texture": "cobblemon:textures/pokemon/golden_blaziken/golden_blaziken_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "jojo"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/golden_blaziken/golden_blaziken_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

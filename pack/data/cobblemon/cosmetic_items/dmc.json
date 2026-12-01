@@ -1,0 +1,9 @@
+{
+  "pokemon": ["greninja"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:iron_sword",
+      "aspects": ["dmc"]
+    }
+  ]
+}

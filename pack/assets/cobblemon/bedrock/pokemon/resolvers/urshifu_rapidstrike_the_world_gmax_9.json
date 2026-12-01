@@ -1,0 +1,42 @@
+{
+  "species": "cobblemon:urshifu",
+  "order": 9,
+  "variations": [
+    {
+      "aspects": [
+        "gmax",
+        "rapid_strike-style",
+        "jojo"
+      ],
+      "poser": "cobblemon:world_urshifu",
+      "model": "cobblemon:world_urshifu.geo",
+      "texture": "cobblemon:textures/pokemon/world_urshifu/world_overheaven_urshifu_gmax.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "gmax",
+        "shiny",
+        "rapid_strike-style",
+        "jojo"
+      ],
+      "poser": "cobblemon:world_urshifu",
+      "model": "cobblemon:world_urshifu.geo",
+      "texture": "cobblemon:textures/pokemon/world_urshifu/world_overheaven_urshifu_gmax_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "rapid_strike-style",
+        "jojo"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/world_urshifu/world_overheaven_urshifu_gmax_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

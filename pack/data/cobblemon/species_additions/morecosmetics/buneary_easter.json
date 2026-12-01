@@ -1,0 +1,9 @@
+{
+  "target": "cobblemon:buneary",
+  "forms": [
+    {
+      "name": "Easter",
+      "aspects": [ "easter" ]
+    }
+  ]
+}

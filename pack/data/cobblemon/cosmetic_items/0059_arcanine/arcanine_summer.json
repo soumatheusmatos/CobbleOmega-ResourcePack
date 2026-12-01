@@ -1,0 +1,9 @@
+{
+  "pokemon": ["arcanine"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:melon_slice",
+      "aspects": ["summer"]
+    }
+  ]
+}

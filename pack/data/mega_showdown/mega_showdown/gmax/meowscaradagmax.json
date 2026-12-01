@@ -1,0 +1,9 @@
+{
+  "showdown_id": "meowscarada",
+  "pokemon_showdown_id": "meowscarada",
+  "gmax_move": "gmaxfireball",
+  "aspect_conditions": {
+    "apply_aspects": ["dynamax_form=gmax"],
+    "revert_aspects": ["dynamax_form=none"]
+  }
+}

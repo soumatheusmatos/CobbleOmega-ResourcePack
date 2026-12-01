@@ -1,0 +1,33 @@
+{
+  "species": "cobblemon:riolu",
+  "order": 50,
+  "variations": [
+    {
+      "aspects": [
+        "young_hunter"
+      ],
+      "model": "cobblemon:riolu_young_hunter.geo",
+      "texture": "cobblemon:textures/pokemon/0447_riolu/riolu_young_hunter.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "young_hunter"
+      ],
+      "texture": "cobblemon:textures/pokemon/0447_riolu/riolu_young_hunter_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "young_hunter"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0447_riolu/riolu_young_hunter_layer_alpha_eyes_alpha_eyes.png"
+        }
+      ]
+    }
+  ]
+}

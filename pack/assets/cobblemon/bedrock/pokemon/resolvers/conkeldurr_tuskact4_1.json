@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:conkeldurr",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "jojo"
+      ],
+      "poser": "cobblemon:tuskact4_conkeldurr",
+      "model": "cobblemon:tuskact4_conkeldurr.geo",
+      "texture": "cobblemon:textures/pokemon/tuskact4_conkeldurr/tuskact4_conkeldurr.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "jojo"
+      ],
+      "texture": "cobblemon:textures/pokemon/tuskact4_conkeldurr/tuskact4_conkeldurr_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "jojo"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/tuskact4_conkeldurr/tuskact4_conkeldurr_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

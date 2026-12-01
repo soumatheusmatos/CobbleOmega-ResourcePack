@@ -1,0 +1,15 @@
+{
+  "target": "cobblemon:charizard",
+  "drops": {
+    "amount": 2,
+    "entries": [
+      {
+        "material_id": "cobblemonarmory:",
+	      "custom_model_data": 0,
+        "percentage": 25.0,
+        "quantityRange": "0-2"
+      }
+    ]
+  }
+}
+

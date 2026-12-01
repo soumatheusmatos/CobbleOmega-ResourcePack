@@ -1,0 +1,9 @@
+{
+  "pokemon": ["gardevoir"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:black_wool",
+      "aspects": ["nier"]
+    }
+  ]
+}

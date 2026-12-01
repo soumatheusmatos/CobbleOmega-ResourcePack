@@ -1,0 +1,52 @@
+{
+  "species": "cobblemon:zoroark",
+  "order": 2,
+  "variations": [
+    {
+      "aspects": [
+        "gmax",
+        "sonic"
+      ],
+      "poser": "cobblemon:super_shadow_zoroark",
+      "model": "cobblemon:super_shadow_zoroark.geo",
+      "texture": "cobblemon:textures/pokemon/shadow_zoroark/super_shadow_zoroark.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/shadow_zoroark/super_shadow_zoroark.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "gmax",
+        "shiny",
+        "sonic"
+      ],
+      "poser": "cobblemon:super_shadow_zoroark",
+      "model": "cobblemon:super_shadow_zoroark.geo",
+      "texture": "cobblemon:textures/pokemon/shadow_zoroark/super_shadow_zoroark_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/shadow_zoroark/super_shadow_zoroark_shiny.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "sonic"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/shadow_zoroark/super_shadow_zoroark_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

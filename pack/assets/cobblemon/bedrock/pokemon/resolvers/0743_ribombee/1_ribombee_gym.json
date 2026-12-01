@@ -1,0 +1,18 @@
+{
+  "species": "cobblemon:ribombee",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["knight"],
+      "model": "cobblemon:ribombee_gym.geo",
+      "poser": "cobblemon:ribombee",
+      "texture": "cobblemon:textures/pokemon/0743_ribombee/ribombee_gym.png",
+      "layers": []
+    },
+        {
+      "aspects": ["knight","shiny"],
+      "texture": "cobblemon:textures/pokemon/0743_ribombee/ribombee_shiny_gym.png",
+      "layers": []
+    }
+  ]
+}

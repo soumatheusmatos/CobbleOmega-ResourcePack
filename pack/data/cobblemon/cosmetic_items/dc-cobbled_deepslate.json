@@ -1,0 +1,9 @@
+{
+  "pokemon": ["greninja","lucario","grookey"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:cobbled_deepslate",
+      "aspects": ["dc"]
+    }
+  ]
+}

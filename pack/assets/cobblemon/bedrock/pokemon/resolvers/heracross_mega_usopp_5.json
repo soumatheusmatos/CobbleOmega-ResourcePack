@@ -1,0 +1,43 @@
+{
+  "species": "cobblemon:heracross",
+  "order": 4,
+  "variations": [
+    {
+      "aspects": [
+        "op",
+        "mega"
+      ],
+      "poser": "cobblemon:heracross",
+      "model": "cobblemon:usopp_heracross_mega.geo",
+      "texture": "cobblemon:textures/pokemon/usopp_heracross/usopp_heracross_mega.png",
+      "layers": [
+        {
+          "name": "wings",
+          "texture": "cobblemon:textures/pokemon/usopp_heracross/usopp_heracross_mega_transparency.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "op",
+        "mega"
+      ],
+      "texture": "cobblemon:textures/pokemon/usopp_heracross/usopp_heracross_mega_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "op"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/usopp_heracross/usopp_heracross_mega_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

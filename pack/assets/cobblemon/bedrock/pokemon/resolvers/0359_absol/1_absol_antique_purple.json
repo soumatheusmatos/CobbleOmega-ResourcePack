@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:absol",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["antique_purple"],
+      "model": "cobblemon:absol_antique_purple.geo",
+      "texture": "cobblemon:textures/pokemon/0359_absol/absol_antique_purple.png"
+    },
+    {
+      "aspects": ["shiny", "antique_purple"],
+      "texture": "cobblemon:textures/pokemon/0359_absol/absol_antique_purple_shiny.png"
+    }
+  ]
+}

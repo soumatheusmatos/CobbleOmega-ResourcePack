@@ -1,0 +1,65 @@
+{
+    "head": "head",
+"portraitScale": 1.5,
+    "portraitTranslation": [ 0, 1.15, 0 ],
+    "profileScale": 0.65,
+    "profileTranslation": [ 0.1, 0.77, 0 ],
+    "rootBone": "spiderman_greninja",
+  "animations": {
+    "cry": "q.bedrock_stateful('spiderman_greninja', 'cry')",
+	"faint": "q.bedrock_primary('spiderman_greninja', 'faint', q.curve('one'))",
+	"status": "q.bedrock_primary('spiderman_greninja', 'doubleteam', q.curve('symmetrical_wide'))",
+  "special": "q.bedrock_primary('spiderman_greninja', 'special', q.curve('symmetrical_wide'))",
+  "physical": "q.bedrock_primary('spiderman_greninja', 'special', q.curve('symmetrical_wide'))"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": ["STAND", "WALK"],
+      "isBattle": true,
+      "animations": [
+        "q.look('head')",
+		"q.bedrock('spiderman_greninja', 'battle_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('spiderman_greninja', 'blink')"
+      ]
+    },
+    "standing": {
+      "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
+      "isBattle": false,
+      "animations": [
+        "q.look('head')",
+		"q.bedrock('spiderman_greninja', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('spiderman_greninja', 'blink')",
+        "q.bedrock_quirk('spiderman_greninja', 'quirk')"
+      ]
+    },
+    "walking": {
+      "poseTypes": ["WALK"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('spiderman_greninja', 'ground_walk')"
+      ]
+    },
+    "float": {
+      "poseTypes": ["FLOAT"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('spiderman_greninja', 'water_idle')"
+      ]
+    },
+    "swim": {
+      "poseTypes": ["SWIM"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('spiderman_greninja', 'water_swim')"
+      ]
+    },
+	"sleep": {
+      "poseTypes": ["SLEEP"],
+      "animations": ["q.bedrock('spiderman_greninja', 'sleep')"]
+    }
+  }
+}

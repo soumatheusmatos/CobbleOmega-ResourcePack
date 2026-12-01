@@ -1,0 +1,13 @@
+{
+  "pokemon": [
+    "zoroark"
+  ],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:book",
+      "aspects": [
+        "mage"
+      ]
+    }
+  ]
+}

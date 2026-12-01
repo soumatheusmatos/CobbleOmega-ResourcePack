@@ -1,0 +1,41 @@
+{
+  "species": "cobblemon:sharpedo",
+  "order": 2,
+  "variations": [
+    {
+      "aspects": [
+        "marvel"
+      ],
+      "poser": "cobblemon:jeff_sharpedo",
+      "model": "cobblemon:jeff_sharpedo.geo",
+      "texture": "cobblemon:textures/pokemon/jeff_sharpedo/jeff_sharpedo.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/jeff_sharpedo/jeff_sharpedo_emmissive.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "marvel"
+      ],
+      "texture": "cobblemon:textures/pokemon/jeff_sharpedo/jeff_sharpedo_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "marvel"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/jeff_sharpedo/jeff_sharpedo_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

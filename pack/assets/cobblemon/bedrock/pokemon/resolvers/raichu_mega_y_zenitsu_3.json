@@ -1,0 +1,52 @@
+{
+  "species": "cobblemon:raichu",
+  "order": 6,
+  "variations": [
+    {
+      "aspects": [
+        "mega_y",
+        "demonslayer"
+      ],
+      "model": "cobblemon:zenitsu_raichu_mega_y.geo",
+      "poser": "cobblemon:zenitsu_raichu_mega_y",
+      "texture": "cobblemon:textures/pokemon/zenitsu_raichu/zenitsu_raichu_mega_y.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/zenitsu_raichu/zenitsu_raichu_mega_y.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "mega_y",
+        "shiny",
+        "demonslayer"
+      ],
+      "texture": "cobblemon:textures/pokemon/zenitsu_raichu/zenitsu_raichu_mega_y_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/zenitsu_raichu/zenitsu_raichu_mega_y_shiny.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "demonslayer"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/zenitsu_raichu/zenitsu_raichu_mega_y_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

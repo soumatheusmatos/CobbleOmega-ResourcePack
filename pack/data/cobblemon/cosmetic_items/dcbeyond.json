@@ -1,0 +1,9 @@
+{
+  "pokemon": ["greninja"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:red_concrete",
+      "aspects": ["dcbeyond"]
+    }
+  ]
+}

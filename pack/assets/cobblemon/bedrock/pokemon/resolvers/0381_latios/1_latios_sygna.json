@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:latios",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["sygna"],
+      "model": "cobblemon:latios_sygna.geo",
+      "texture": "cobblemon:textures/pokemon/0381_latios/latios_sygna.png"
+    },
+    {
+      "aspects": ["shiny", "sygna"],
+      "texture": "cobblemon:textures/pokemon/0381_latios/latios_sygna_shiny.png"
+    }
+  ]
+}

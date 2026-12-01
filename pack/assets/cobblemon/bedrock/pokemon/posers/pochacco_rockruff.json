@@ -1,0 +1,107 @@
+{
+    "head": "head",
+	"portraitScale": 2.4,
+    "portraitTranslation": [ -0.3, -0.7, 0 ],
+    "profileScale": 1.0,
+    "profileTranslation": [ 0, 0.3, 0 ],
+  "animations": {
+    "cry": "bedrock('pochacco_rockruff', 'cry')",
+    "status": "q.bedrock_primary('pochacco_rockruff', 'battle_idle', q.curve('symmetrical_wide'))"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": ["STAND", "WALK"],
+      "isBattle": true,
+      "animations": [
+        "q.bedrock('pochacco_rockruff', 'battle_idle')"
+      ],
+      "quirks": [
+        {
+          "name": "blink",
+          "animations": ["bedrock(pochacco_rockruff, blink)"]
+        },
+        {
+          "name": "quirk",
+          "animations": ["bedrock(pochacco_rockruff, look_quirk)"]
+        }
+      ]
+    },
+    "standing": {
+      "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
+      "isBattle": false,
+      "animations": [
+        "q.bedrock('pochacco_rockruff', 'ground_idle')"
+      ],
+      "quirks": [
+        {
+          "name": "blink",
+          "animations": ["bedrock(pochacco_rockruff, blink)"]
+        },
+        {
+          "name": "quirk",
+          "animations": ["bedrock(pochacco_rockruff, look_quirk)"]
+        }
+      ]
+    },
+    "walking": {
+      "poseTypes": ["WALK"],
+      "animations": [
+        "q.bedrock('pochacco_rockruff', 'ground_walk')"
+      ]
+    },
+    "float": {
+      "poseTypes": ["FLOAT"],
+      "animations": [
+        "q.bedrock('pochacco_rockruff', 'ground_walk')"
+      ]
+    },
+    "swim": {
+      "poseTypes": ["SWIM"],
+      "animations": [
+        "q.bedrock('pochacco_rockruff', 'ground_walk')"
+      ]
+    },
+    "sleep": {
+      "poseTypes": ["SLEEP"],
+      "animations": ["q.bedrock('pochacco_rockruff', 'sleep')"]
+    },
+   "leftshoulder": {
+     "poseName": "leftshoulder",
+     "transformTicks": 10,
+     "poseTypes": [
+       "SHOULDER_LEFT"
+     ],
+     "animations": [
+       "bedrock(pochacco_rockruff, left_shoulder)",
+       "q.look('head')"
+     ],
+     "quirks": [
+       {
+         "name": "blink",
+         "animations": [
+           "bedrock(pochacco_rockruff, blink)"
+         ]
+       }
+     ]
+   },
+   "rightshoulder": {
+     "poseName": "rightshoulder",
+     "transformTicks": 10,
+     "poseTypes": [
+       "SHOULDER_RIGHT"
+     ],
+     "animations": [
+       "bedrock(pochacco_rockruff, right_shoulder)",
+       "q.look('head')"
+     ],
+     "quirks": [
+       {
+         "name": "blink",
+         "animations": [
+           "bedrock(pochacco_rockruff, blink)"
+         ]
+       }
+     ]
+   }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "pokemon": ["mimikyu","pheromosa"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:black_wool",
+      "aspects": ["hollow"]
+    }
+  ]
+}

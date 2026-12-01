@@ -1,0 +1,16 @@
+{
+  "species": "cobblemon:feraligatr",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["rowdy_crew"],
+      "poser": "cobblemon:feraligatr_assault",
+      "model": "cobblemon:feraligatr_rowdy_crew.geo",
+      "texture": "cobblemon:textures/pokemon/0160_feraligatr/feraligatr_rowdy_crew.png"
+    },
+    {
+      "aspects": ["shiny", "rowdy_crew"],
+      "texture": "cobblemon:textures/pokemon/0160_feraligatr/feraligatr_rowdy_crew_shiny.png"
+    }
+  ]
+}

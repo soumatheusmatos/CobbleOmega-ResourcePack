@@ -1,0 +1,45 @@
+{
+  "portraitScale": 1.9,
+  "portraitTranslation": [-0.3, 3.0, 0.0],
+  "profileScale": 0.46,
+  "profileTranslation": [0.0, 1.1, 0.0],
+  "rootBone": "arsene_meowscarada",
+  "animations": {
+    "cry": "q.bedrock_stateful('arsene_meowscarada', 'cry')",
+	"flowertrick": "q.bedrock_primary ('arsene_meowscarada', 'flowertrick', q.curve('symmetrical_wide'))",
+  "physical": "q.bedrock_primary('arsene_meowscarada', 'physical', q.curve('symmetrical_wide'))"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseName": "battle-standing",
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "animations": ["q.look('head')", "q.bedrock('arsene_meowscarada', 'battle_idle')"],
+      "quirks": ["q.bedrock_quirk('arsene_meowscarada', 'blink')"]
+    },
+	"standing": {
+      "poseTypes": ["STAND", "NONE", "FLOAT", "PORTRAIT", "PROFILE"],
+      "isBattle": false,
+      "animations": ["q.look('head')", "q.bedrock('arsene_meowscarada', 'ground_idle')"],
+      "quirks": ["q.bedrock_quirk('arsene_meowscarada', 'blink')"]
+    },
+    "walking": {
+      "poseTypes": ["WALK", "SWIM"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('arsene_meowscarada', 'ground_walk')"
+      ],
+      "quirks": ["q.bedrock_quirk('arsene_meowscarada', 'blink')"]
+    },
+	"sleeping": {
+      "poseTypes": ["SLEEP"],
+      "animations": [
+        "q.bedrock('arsene_meowscarada', 'sleep')"
+      ],
+      "quirks": ["q.bedrock_quirk('arsene_meowscarada', 'sleep_quirk', 60, 120, 1)",
+				 "q.bedrock_quirk('arsene_meowscarada', 'sleep_quirk2', 30, 120, 1)",
+				 "q.bedrock_quirk('arsene_meowscarada', 'sleep_quirk3', 20, 60, 1)",
+				 "q.bedrock_quirk('arsene_meowscarada', 'sleep_quirk4', 60, 120, 1)"]
+    }
+  }
+}

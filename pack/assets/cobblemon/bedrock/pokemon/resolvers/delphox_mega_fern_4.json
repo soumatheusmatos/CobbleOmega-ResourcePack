@@ -1,0 +1,52 @@
+{
+  "species": "cobblemon:delphox",
+  "order": 4,
+  "variations": [
+    {
+      "aspects": [
+        "mega",
+        "frieren"
+      ],
+      "model": "cobblemon:fern_delphox_mega.geo",
+      "poser": "cobblemon:fern_delphox_mega",
+      "texture": "cobblemon:textures/pokemon/fern_delphox/fern_delphox_mega.png",
+      "layers": [
+        {
+          "name": "glow",
+          "texture": "cobblemon:textures/pokemon/fern_delphox/fern_delphox_mega_emissive.png",
+          "emissive": true,
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "mega",
+        "shiny",
+        "frieren"
+      ],
+      "texture": "cobblemon:textures/pokemon/fern_delphox/fern_delphox_mega_shiny.png",
+      "layers": [
+        {
+          "name": "glow",
+          "texture": "cobblemon:textures/pokemon/fern_delphox/fern_delphox_mega_emissive.png",
+          "emissive": true,
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "frieren"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/fern_delphox/fern_delphox_mega_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

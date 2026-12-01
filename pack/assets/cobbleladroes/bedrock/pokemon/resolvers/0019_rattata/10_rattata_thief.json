@@ -1,0 +1,10 @@
+{
+  "species": "cobblemon:rattata",
+  "order": 10,
+  "variations": [
+    {
+      "aspects": ["cobbleladroes_thief"],
+      "texture": "cobbleladroes:textures/pokemon/rattata_thief.png"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "species": "cobblemon:lampent",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["copper"],
+      "texture": "cobblemon:textures/pokemon/0608_lampent/lampent_copper.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0608_lampent/lampent_copper_emissive.png"
+        }
+            ]
+    },
+   {
+      "aspects": ["copper","shiny"],
+      "texture": "cobblemon:textures/pokemon/0608_lampent/lampent_copper_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0608_lampent/lampent_copper_emissive_shiny.png"
+        }
+            ]
+    }
+  ]
+}
+ 

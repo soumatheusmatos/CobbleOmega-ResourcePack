@@ -1,0 +1,52 @@
+{
+  "species": "cobblemon:incineroar",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "gow"
+      ],
+      "poser": "cobblemon:kratos_incineroar",
+      "model": "cobblemon:kratos_incineroar.geo",
+      "texture": "cobblemon:textures/pokemon/kratos_incineroar/kratos_incineroar.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/kratos_incineroar/kratos_incineroar_emissive.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "gow"
+      ],
+      "poser": "cobblemon:kratos_incineroar",
+      "model": "cobblemon:kratos_incineroar.geo",
+      "texture": "cobblemon:textures/pokemon/kratos_incineroar/kratos_incineroar_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/kratos_incineroar/kratos_incineroar_emissive.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "gow"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/kratos_incineroar/kratos_incineroar_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

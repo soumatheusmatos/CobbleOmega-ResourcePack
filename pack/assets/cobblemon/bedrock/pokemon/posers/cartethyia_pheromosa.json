@@ -1,0 +1,65 @@
+{
+    "portraitScale": 1.5,
+    "portraitTranslation": [0, 3.3, 0],
+    "profileScale": 0.37,
+    "profileTranslation": [0, 1.22, 0],
+    "rootBone": "cartethyia_pheromosa",
+    "animations": {
+      "cry": "q.bedrock_stateful('cartethyia_pheromosa', 'cry')",
+      "physical": "q.bedrock_primary('cartethyia_pheromosa', 'myblade', q.curve('symmetrical'))",
+      "special": "q.bedrock_primary('cartethyia_pheromosa', 'myblade', q.curve('symmetrical'))"
+    },
+    "poses": {
+      "battle-standing": {
+        "poseTypes": ["STAND","PORTRAIT", "PROFILE"],
+        "isBattle": true,
+        "animations": [
+          "q.bedrock('cartethyia_pheromosa', 'battle_idle')"
+        ],
+        "namedAnimations": {},
+        "quirks": ["q.bedrock_quirk('cartethyia_pheromosa', 'blink')"]
+      },
+      "standing": {
+        "poseTypes": ["STAND", "NONE"],
+        "isBattle": false,
+        "animations": [
+          "q.bedrock('cartethyia_pheromosa', 'ground_idle')"
+        ],
+        "quirks": [
+          "q.bedrock_quirk('cartethyia_pheromosa', 'blink')"
+        ]
+      },
+       "hover": {
+      "transformTicks": 10,
+      "poseTypes": [  "HOVER", "FLOAT" ],
+      "animations": [
+        "q.bedrock('cartethyia_pheromosa', 'air_idle')"
+       ],
+       "quirks": [
+        "q.bedrock_quirk('cartethyia_pheromosa', 'blink')"
+      ]
+    },
+    "fly": {
+      "transformTicks": 10,
+      "poseTypes": [ "FLY" ],
+      "animations": [
+        "q.bedrock('cartethyia_pheromosa', 'air_fly')"
+       ],
+       "quirks": [
+        "q.bedrock_quirk('cartethyia_pheromosa', 'blink')"
+      ]
+    },
+      "walking": {
+        "poseTypes": ["WALK"],
+        "animations": [
+          "q.bedrock('cartethyia_pheromosa', 'ground_walk')"
+        ],
+        "quirks": ["q.bedrock_quirk('cartethyia_pheromosa', 'blink')"]
+      },
+      "sleeping": {
+        "poseTypes": ["SLEEP"],
+        "namedAnimations": {},
+        "animations": ["q.bedrock('cartethyia_pheromosa', 'sleep')"]
+      }
+    }
+}

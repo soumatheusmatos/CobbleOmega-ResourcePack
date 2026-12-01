@@ -1,0 +1,33 @@
+
+{
+  "species": "cobblemon:ceruledge",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["knight"],
+      "model": "cobblemon:ceruledge_gym.geo",
+      "poser": "cobblemon:ceruledge_gym",
+      "texture": "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_gym.png",
+      "layers": [    
+        {
+          "name": "flame",
+          "emissive": true,
+          "texture":
+             "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_gym_emissive1.png"
+          }
+      ]
+    },
+        {
+      "aspects": ["knight","shiny"],
+      "texture": "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_shiny_gym.png",
+      "layers": [    
+        {
+          "name": "flame",
+          "emissive": true,
+          "texture":
+             "cobblemon:textures/pokemon/0937_ceruledge/ceruledge_gym_emissive_shiny1.png"
+          }
+      ]
+    }
+  ]
+}

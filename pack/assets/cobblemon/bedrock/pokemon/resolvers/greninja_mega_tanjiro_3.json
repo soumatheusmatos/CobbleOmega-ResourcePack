@@ -1,0 +1,36 @@
+{
+  "species": "cobblemon:greninja",
+  "order": 3,
+  "variations": [
+    {
+      "aspects": [
+        "mega",
+        "demonslayer"
+      ],
+      "model": "cobblemon:tanjiro_greninja_mega.geo",
+      "poser": "cobblemon:tanjiro_greninja_mega",
+      "texture": "cobblemon:textures/pokemon/tanjiro_greninja/tanjiro_greninja_mega.png"
+    },
+    {
+      "aspects": [
+        "mega",
+        "shiny",
+        "demonslayer"
+      ],
+      "texture": "cobblemon:textures/pokemon/tanjiro_greninja/tanjiro_greninja_mega_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "demonslayer"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/tanjiro_greninja/tanjiro_greninja_mega_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

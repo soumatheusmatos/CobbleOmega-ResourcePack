@@ -1,0 +1,8 @@
+{
+  "keys": [
+    "sun_emperor"
+  ],
+  "type": "flag",
+  "isAspect": true,
+  "default": false
+}

@@ -1,0 +1,9 @@
+{
+  "pokemon": ["cinderace"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:iron_block",
+      "aspects": ["metalsonic"]
+    }
+  ]
+}

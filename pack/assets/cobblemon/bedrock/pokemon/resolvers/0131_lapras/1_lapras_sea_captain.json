@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:lapras",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["sea_captain"],
+      "model": "cobblemon:lapras_sea_captain.geo",
+      "texture": "cobblemon:textures/pokemon/0131_lapras/lapras_sea_captain.png"
+    },
+    {
+      "aspects": ["shiny", "sea_captain"],
+      "texture": "cobblemon:textures/pokemon/0131_lapras/lapras_sea_captain_shiny.png"
+    }
+  ]
+}

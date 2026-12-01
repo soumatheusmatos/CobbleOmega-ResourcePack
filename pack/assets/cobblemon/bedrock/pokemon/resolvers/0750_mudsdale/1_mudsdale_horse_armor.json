@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:mudsdale",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["horse_armor"],
+      "model": "cobblemon:mudsdale_horse_armor.geo",
+      "texture": "cobblemon:textures/pokemon/0750_mudsdale/mudsdale_horse_armor.png"
+    },
+    {
+      "aspects": ["shiny", "horse_armor"],
+      "texture": "cobblemon:textures/pokemon/0750_mudsdale/mudsdale_horse_armor_shiny.png"
+    }
+  ]
+}

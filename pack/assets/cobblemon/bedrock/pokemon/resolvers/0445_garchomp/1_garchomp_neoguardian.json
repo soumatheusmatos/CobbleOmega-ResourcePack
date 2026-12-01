@@ -1,0 +1,76 @@
+{
+  "species": "cobblemon:garchomp",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["neoguardian"],
+      "model": "cobblemon:garchomp_neoguardian.geo",
+      "texture": "cobblemon:textures/pokemon/0445_garchomp/garchomp_neoguardian.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0445_garchomp/garchomp_neoguardian_emissive.png",
+          "translucent": true
+        },
+        {
+          "name": "transparency",
+          "texture": "cobblemon:textures/pokemon/0445_garchomp/garchomp_neo_transparency.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": ["shiny", "neoguardian"],
+      "texture": "cobblemon:textures/pokemon/0445_garchomp/garchomp_neoguardian_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0445_garchomp/garchomp_neoguardian_emissive.png",
+          "translucent": true
+        },
+        {
+          "name": "transparency",
+          "texture": "cobblemon:textures/pokemon/0445_garchomp/garchomp_neo_transparency.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": ["female", "neoguardian"],
+      "model": "cobblemon:garchomp_neoguardian_female.geo",
+      "texture": "cobblemon:textures/pokemon/0445_garchomp/garchomp_neoguardian.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0445_garchomp/garchomp_neoguardian_emissive.png",
+          "translucent": true
+        },
+        {
+          "name": "transparency",
+          "texture": "cobblemon:textures/pokemon/0445_garchomp/garchomp_neo_transparency.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": ["female", "shiny", "neoguardian"],
+      "texture": "cobblemon:textures/pokemon/0445_garchomp/garchomp_neoguardian_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0445_garchomp/garchomp_neoguardian_emissive.png",
+          "translucent": true
+        },
+        {
+          "name": "transparency",
+          "texture": "cobblemon:textures/pokemon/0445_garchomp/garchomp_neo_transparency.png",
+          "translucent": true
+        }
+      ]
+    }
+  ]
+}

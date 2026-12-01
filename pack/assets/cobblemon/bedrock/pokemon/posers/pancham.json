@@ -1,0 +1,78 @@
+{
+ "portraitScale": 1.38,
+ "portraitTranslation": [
+  0,
+  0.5,
+  0
+ ],
+ "profileScale": 0.75,
+ "profileTranslation": [
+  0,
+  0.7,
+  0
+ ],
+ "animations": {
+  "faint": "q.bedrock_primary('pancham', 'faint')",
+  "cry": "q.bedrock_stateful('pancham', 'cry')",
+  "physical": "q.bedrock_primary('pancham', 'physical', q.curve('symmetrical_wide'))",
+  "special": "q.bedrock_primary('pancham', 'special', q.curve('symmetrical_wide'))",
+  "status": "q.bedrock_primary('pancham', 'status', q.curve('symmetrical_wide'))",
+  "recoil": "q.bedrock_stateful('pancham', 'recoil')"
+ },
+ "poses": {
+  "battle-standing": {
+   "poseTypes": [
+    "STAND"
+   ],
+   "isBattle": true,
+   "animations": [
+    "q.look('head')",
+    "q.bedrock('pancham', 'battle_idle')"
+   ],
+   "namedAnimations": {
+    "cry": "q.bedrock_primary('pancham', 'battle_cry', q.curve('symmetrical_wide'))"
+   },
+   "quirks": [
+    "q.bedrock_quirk('pancham', 'blink')"
+   ]
+  },
+  "standing": {
+   "poseTypes": [
+    "STAND",
+    "NONE",
+    "PORTRAIT",
+    "PROFILE"
+   ],
+   "isBattle": false,
+   "animations": [
+    "q.look('head')",
+    "q.bedrock('pancham', 'ground_idle')"
+   ],
+   "quirks": [
+    "q.bedrock_quirk('pancham', 'blink')"
+   ]
+  },
+  "walking": {
+   "poseTypes": [
+    "WALK",
+    "SWIM"
+   ],
+   "animations": [
+    "q.bedrock('pancham', 'ground_walk')"
+   ],
+   "quirks": [
+    "q.bedrock_quirk('pancham', 'blink')"
+   ]
+  },
+  "sleeping": {
+   "poseName": "sleeping",
+   "transformTicks": 10,
+   "poseTypes": [
+    "SLEEP"
+   ],
+   "animations": [
+    "q.bedrock('pancham', 'sleep')"
+   ]
+  }
+ }
+}

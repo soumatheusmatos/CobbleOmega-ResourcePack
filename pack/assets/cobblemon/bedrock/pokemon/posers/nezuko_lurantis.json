@@ -1,0 +1,45 @@
+{
+  "portraitScale": 2.57,
+  "portraitTranslation": [-0.18, 0.35, 0],
+  "profileScale": 0.71,
+  "profileTranslation": [0, 0.69, 0],
+  "rootBone": "nezuko_lurantis",
+  "animations": {
+    "cry": "q.bedrock_stateful('nezuko_lurantis', 'cry')"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "animations": ["q.look('head')", "q.bedrock('nezuko_lurantis', 'battle_idle')"],
+      "quirks": ["q.bedrock_quirk('nezuko_lurantis', 'blink')"]
+    },
+    "standing": {
+      "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
+      "isBattle": false,
+      "animations": ["q.look('head')", "q.bedrock('nezuko_lurantis', 'ground_idle')"],
+      "quirks": ["q.bedrock_quirk('nezuko_lurantis', 'blink')"]
+    },
+    "walking": {
+      "poseTypes": ["WALK"],
+      "animations": ["q.look('head')", "q.bedrock('nezuko_lurantis', 'ground_walk')"],
+      "quirks": ["q.bedrock_quirk('nezuko_lurantis', 'blink')"]
+    },
+    "sleep": {
+      "poseTypes": ["SLEEP"],
+      "isWild": false,
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')"
+      },
+      "animations": ["q.bedrock('nezuko_lurantis', 'sleep')"]
+    },
+    "wild_sleep": {
+      "poseTypes": ["SLEEP"],
+      "isWild": true,
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')"
+      },
+      "animations": ["q.bedrock('nezuko_lurantis', 'flowering')"]
+    }
+  }
+}

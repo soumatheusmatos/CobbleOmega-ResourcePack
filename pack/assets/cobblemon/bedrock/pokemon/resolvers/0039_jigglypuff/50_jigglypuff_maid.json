@@ -1,0 +1,45 @@
+{
+  "species": "cobblemon:jigglypuff",
+  "order": 50,
+  "variations": [
+    {
+      "aspects": [
+        "maid_cafe"
+      ],
+      "model": "cobblemon:jigglypuff_maid.geo",
+      "texture": "cobblemon:textures/pokemon/0039_jigglypuff/jigglypuff_maid.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "maid_cafe"
+      ],
+      "texture": "cobblemon:textures/pokemon/0039_jigglypuff/jigglypuff_maid_shiny.png"
+    },
+    {
+      "aspects": [
+        "color-black",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "name": "pokemopolis",
+          "texture": "cobblemon:textures/pokemon/0039_jigglypuff/jigglypuff_maid_layer_pokemopolis_color-black.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0039_jigglypuff/jigglypuff_maid_layer_alpha_eyes_alpha_eyes.png"
+        }
+      ]
+    }
+  ]
+}

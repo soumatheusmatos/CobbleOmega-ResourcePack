@@ -1,0 +1,13 @@
+{
+  "pokemon": ["lapras"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:spyglass",
+      "aspects": ["sea_captain"]
+    },
+    {
+      "consumedItem": "simplehats:tricorne",
+      "aspects": ["pirate"]
+    }
+  ]
+}

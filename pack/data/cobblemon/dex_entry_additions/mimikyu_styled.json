@@ -1,0 +1,9 @@
+{
+  "entryId": "cobblemon:mimikyu",
+  "forms": [
+    {
+      "displayForm": "Pawmi",
+      "unlockForms": ["Pawmi"]
+    }
+  ]
+}

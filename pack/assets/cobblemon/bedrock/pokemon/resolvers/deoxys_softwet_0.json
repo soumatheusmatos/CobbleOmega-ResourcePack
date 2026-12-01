@@ -1,0 +1,83 @@
+{
+  "species": "cobblemon:deoxys",
+  "order": 5,
+  "variations": [
+    {
+      "aspects": [
+        "jojo"
+      ],
+      "poser": "cobblemon:softwet_deoxys",
+      "model": "cobblemon:softwet_deoxys.geo",
+      "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "jojo"
+      ],
+      "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_shiny.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "green-color",
+        "jojo"
+      ],
+      "poser": "cobblemon:softwet_deoxys",
+      "model": "cobblemon:softwet_deoxys.geo",
+      "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "green-color",
+        "jojo"
+      ],
+      "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_shiny.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "jojo"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

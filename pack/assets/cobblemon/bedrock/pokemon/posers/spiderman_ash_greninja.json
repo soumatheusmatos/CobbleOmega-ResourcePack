@@ -1,0 +1,39 @@
+{
+    "head": "head",
+"portraitScale": 1.5,
+    "portraitTranslation": [ 0, 1.15, 0 ],
+    "profileScale": 0.65,
+    "profileTranslation": [ 0.1, 0.77, 0 ],
+    "rootBone": "spiderman_ash_greninja",
+  "poses": {
+    "battle-standing": {
+      "poseTypes": ["STAND", "WALK"],
+      "isBattle": true,
+      "animations": [
+        "q.look('head')",
+		"q.bedrock('spiderman_ash_greninja', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('spiderman_ash_greninja', 'blink')"
+      ]
+    },
+    "standing": {
+      "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
+      "isBattle": false,
+      "animations": [
+        "q.look('head')",
+		"q.bedrock('spiderman_ash_greninja', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('spiderman_ash_greninja', 'blink')"
+      ]
+    },
+    "walking": {
+      "poseTypes": ["WALK"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('spiderman_ash_greninja', 'ground_walk')"
+      ]
+    }
+  }
+}

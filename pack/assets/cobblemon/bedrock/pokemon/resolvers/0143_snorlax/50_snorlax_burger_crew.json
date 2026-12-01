@@ -1,0 +1,33 @@
+{
+  "species": "cobblemon:snorlax",
+  "order": 50,
+  "variations": [
+    {
+      "aspects": [
+        "burger_crew"
+      ],
+      "model": "cobblemon:snorlax_burger_crew.geo",
+      "texture": "cobblemon:textures/pokemon/0143_snorlax/snorlax_burger_crew.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "burger_crew"
+      ],
+      "texture": "cobblemon:textures/pokemon/0143_snorlax/snorlax_burger_crew_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "burger_crew"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0143_snorlax/snorlax_burger_crew_layer_alpha_eyes_alpha_eyes.png"
+        }
+      ]
+    }
+  ]
+}

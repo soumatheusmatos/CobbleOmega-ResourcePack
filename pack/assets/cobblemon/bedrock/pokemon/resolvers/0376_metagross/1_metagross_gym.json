@@ -1,0 +1,18 @@
+{
+  "species": "cobblemon:metagross",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["armored"],
+      "model": "cobblemon:metagross_gym.geo",
+      "poser": "cobblemon:metagross",
+      "texture": "cobblemon:textures/pokemon/0376_metagross/metagross_gym.png",
+      "layers": []
+    },
+        {
+      "aspects": ["armored","shiny"],
+      "texture": "cobblemon:textures/pokemon/0376_metagross/metagross_shiny_gym.png",
+      "layers": []
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "pokemon": ["incineroar", "rillaboom"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:red_mushroom",
+      "aspects": ["mario"]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "pokemon": ["absol"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:luxury_ball",
+      "aspects": ["dark_suit_style"]
+    }
+  ]
+}

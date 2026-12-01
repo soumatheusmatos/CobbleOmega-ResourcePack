@@ -1,0 +1,56 @@
+{
+  "species": "cobblemon:lucario",
+  "order": 2,
+  "variations": [
+    {
+      "aspects": [
+        "berserk"
+      ],
+      "poser": "cobblemon:guts_lucario",
+      "model": "cobblemon:guts_lucario.geo",
+      "texture": "cobblemon:textures/pokemon/0448_lucario/guts_lucario.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "berserk"
+      ],
+      "texture": "cobblemon:textures/pokemon/0448_lucario/guts_lucario_shiny.png"
+    },
+    {
+      "aspects": [
+        "mega",
+        "berserk"
+      ],
+      "model": "cobblemon:guts_lucario_mega.geo",
+      "poser": "cobblemon:guts_lucario_mega",
+      "texture": "cobblemon:textures/pokemon/0448_lucario/guts_lucario_mega.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "mega",
+        "shiny",
+        "berserk"
+      ],
+      "model": "cobblemon:guts_lucario_mega.geo",
+      "poser": "cobblemon:guts_lucario_mega",
+      "texture": "cobblemon:textures/pokemon/0448_lucario/guts_lucario_mega_shiny.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "berserk"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0448_lucario/guts_lucario_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

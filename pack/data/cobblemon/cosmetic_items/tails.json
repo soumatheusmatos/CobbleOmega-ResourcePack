@@ -1,0 +1,9 @@
+{
+  "pokemon": ["floatzel"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:yellow_wool",
+      "aspects": ["sonic"]
+    }
+  ]
+}

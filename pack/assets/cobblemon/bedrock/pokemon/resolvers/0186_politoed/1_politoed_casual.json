@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:politoed",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["casual"],
+      "model": "cobblemon:politoed_casual.geo",
+      "texture": "cobblemon:textures/pokemon/0186_politoed/politoed_casual.png"
+    },
+    {
+      "aspects": ["shiny", "casual"],
+      "texture": "cobblemon:textures/pokemon/0186_politoed/politoed_casual_shiny.png"
+    }
+  ]
+}

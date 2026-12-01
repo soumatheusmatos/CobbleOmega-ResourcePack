@@ -1,0 +1,68 @@
+{
+    "portraitScale": 1.5,
+    "portraitTranslation": [0, 3.3, 0],
+    "profileScale": 0.37,
+    "profileTranslation": [0, 1.22, 0],
+    "rootBone": "bunny_pheromosa",
+    "animations": {
+      "cry": "q.bedrock_stateful('bunny_pheromosa', 'cry')",
+      "physical": "q.bedrock_primary('bunny_pheromosa', 'physical', q.curve('symmetrical'))",
+      "special": "q.bedrock_primary('bunny_pheromosa', 'special', q.curve('symmetrical'))"
+    },
+    "poses": {
+      "battle-standing": {
+        "poseTypes": ["STAND"],
+        "isBattle": true,
+        "animations": [
+          "q.bedrock('bunny_pheromosa', 'ground_idle')"
+        ],
+        "namedAnimations": {},
+        "quirks": ["q.bedrock_quirk('bunny_pheromosa', 'blink')"]
+      },
+      "standing": {
+        "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
+        "isBattle": false,
+        "animations": [
+          "q.bedrock('bunny_pheromosa', 'ground_idle')"
+        ],
+        "quirks": [
+          "q.bedrock_quirk('bunny_pheromosa', 'blink')"
+        ],
+        "transitions": {
+          "battle-standing": "q.bedrock_primary('bunny_pheromosa', 'battle_intro', q.curve('symmetrical'))"
+        }
+      },
+       "hover": {
+      "transformTicks": 10,
+      "poseTypes": [  "HOVER", "FLOAT" ],
+      "animations": [
+        "q.bedrock('bunny_pheromosa', 'air_idle')"
+       ],
+       "quirks": [
+        "q.bedrock_quirk('bunny_pheromosa', 'blink')"
+      ]
+    },
+    "fly": {
+      "transformTicks": 10,
+      "poseTypes": [ "FLY" ],
+      "animations": [
+        "q.bedrock('bunny_pheromosa', 'air_fly')"
+       ],
+       "quirks": [
+        "q.bedrock_quirk('bunny_pheromosa', 'blink')"
+      ]
+    },
+      "walking": {
+        "poseTypes": ["WALK"],
+        "animations": [
+          "q.bedrock('bunny_pheromosa', 'ground_walk')"
+        ],
+        "quirks": ["q.bedrock_quirk('bunny_pheromosa', 'blink')"]
+      },
+      "sleeping": {
+        "poseTypes": ["SLEEP"],
+        "namedAnimations": {},
+        "animations": ["q.bedrock('bunny_pheromosa', 'sleep')"]
+      }
+    }
+}

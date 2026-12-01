@@ -1,0 +1,52 @@
+{
+  "species": "cobblemon:chesnaught",
+  "order": 3,
+  "variations": [
+    {
+      "aspects": [
+        "mega",
+        "sololeveling"
+      ],
+      "model": "cobblemon:iron_chesnaught_mega.geo",
+      "poser": "cobblemon:skin_chesnaught_mega",
+      "texture": "cobblemon:textures/pokemon/iron_chesnaught/iron_chesnaught_mega.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/iron_chesnaught/iron_chesnaught_mega.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "mega",
+        "shiny",
+        "sololeveling"
+      ],
+      "texture": "cobblemon:textures/pokemon/iron_chesnaught/iron_chesnaught_mega_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/iron_chesnaught/iron_chesnaught_mega_shiny.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "sololeveling"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/iron_chesnaught/iron_chesnaught_mega_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

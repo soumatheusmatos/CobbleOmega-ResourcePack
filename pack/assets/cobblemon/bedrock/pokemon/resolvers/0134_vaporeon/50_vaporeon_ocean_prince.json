@@ -1,0 +1,33 @@
+{
+  "species": "cobblemon:vaporeon",
+  "order": 50,
+  "variations": [
+    {
+      "aspects": [
+        "ocean_prince"
+      ],
+      "model": "cobblemon:vaporeon_ocean_prince.geo",
+      "texture": "cobblemon:textures/pokemon/0134_vaporeon/vaporeon_ocean_prince.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "ocean_prince"
+      ],
+      "texture": "cobblemon:textures/pokemon/0134_vaporeon/vaporeon_ocean_prince_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "ocean_prince"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0134_vaporeon/vaporeon_ocean_prince_layer_alpha_eyes_alpha_eyes.png"
+        }
+      ]
+    }
+  ]
+}

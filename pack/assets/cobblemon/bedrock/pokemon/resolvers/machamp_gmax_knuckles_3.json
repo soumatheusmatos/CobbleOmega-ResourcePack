@@ -1,0 +1,50 @@
+{
+  "species": "cobblemon:machamp",
+  "order": 3,
+  "variations": [
+    {
+      "aspects": [
+        "gmax",
+        "sonic"
+      ],
+      "poser": "cobblemon:knuckles_machamp",
+      "model": "cobblemon:knuckles_machamp_gmax.geo",
+      "texture": "cobblemon:textures/pokemon/knuckles_machamp/knuckles_machamp_gmax.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/knuckles_machamp/knuckles_machamp_gmax.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "gmax",
+        "shiny",
+        "sonic"
+      ],
+      "texture": "cobblemon:textures/pokemon/knuckles_machamp/knuckles_machamp_gmax_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/knuckles_machamp/knuckles_machamp_gmax_shiny.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "sonic"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/knuckles_machamp/knuckles_machamp_gmax_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

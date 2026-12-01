@@ -1,0 +1,18 @@
+{
+  "species": "cobblemon:qwilfish",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["hisuian","shogun"],
+      "model": "cobblemon:qwilfish_hisuian_gym.geo",
+      "poser": "cobblemon:qwilfish_hisuian",
+      "texture": "cobblemon:textures/pokemon/0211_qwilfish/qwilfish_hisuian_gym.png",
+      "layers": []
+    },
+        {
+      "aspects": ["hisuian","shogun","shiny"],
+      "texture": "cobblemon:textures/pokemon/0211_qwilfish/qwilfish_hisuian_gym_shiny.png",
+      "layers": []
+    }
+  ]
+}

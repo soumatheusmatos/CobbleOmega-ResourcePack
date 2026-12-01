@@ -1,0 +1,9 @@
+{
+  "entryId": "cobblemon:cyclizar",
+  "forms": [
+    {
+      "displayForm": "Ancient",
+      "unlockForms": ["Ancient"]
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:snubbull",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "sanrio"
+      ],
+      "poser": "cobblemon:pompompurin_snubbull",
+      "model": "cobblemon:pompompurin_snubbull.geo",
+      "texture": "cobblemon:textures/pokemon/pompompurin_snubbull/pompompurin_snubbull.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "sanrio"
+      ],
+      "texture": "cobblemon:textures/pokemon/pompompurin_snubbull/pompompurin_snubbull_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "sanrio"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/pompompurin_snubbull/pompompurin_snubbull_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

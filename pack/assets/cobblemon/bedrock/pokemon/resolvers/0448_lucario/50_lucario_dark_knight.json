@@ -1,0 +1,33 @@
+{
+  "species": "cobblemon:lucario",
+  "order": 50,
+  "variations": [
+    {
+      "aspects": [
+        "dark_knight"
+      ],
+      "model": "cobblemon:lucario_dark_knight.geo",
+      "texture": "cobblemon:textures/pokemon/0448_lucario/lucario_dark_knight.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "dark_knight"
+      ],
+      "texture": "cobblemon:textures/pokemon/0448_lucario/lucario_dark_knight_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "dark_knight"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0448_lucario/lucario_dark_knight_layer_alpha_eyes_alpha_eyes.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "pokemon": ["obstagoon"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:leather",
+      "aspects": ["punk"]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "species": "cobblemon:flygon",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["aarune"],
+      "model": "cobblemon:flygon_aarune.geo",
+      "texture": "cobblemon:textures/pokemon/0330_flygon/flygon_aarune.png",
+      "layers": [
+        {
+          "name": "transparency",
+          "texture": "cobblemon:textures/pokemon/0330_flygon/flygon_transparency.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": ["shiny", "aarune"],
+      "texture": "cobblemon:textures/pokemon/0330_flygon/flygon_aarune_shiny.png",
+      "layers": [
+        {
+          "name": "transparency",
+          "texture": "cobblemon:textures/pokemon/0330_flygon/flygon_transparency_shiny.png",
+          "translucent": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "species": "cobblemon:aggron",
+  "order": 50,
+  "variations": [
+    {
+      "aspects": [
+        "metalgreymon"
+      ],
+      "model": "cobblemon:aggron_metalgreymon.geo",
+      "texture": "cobblemon:textures/pokemon/0306_aggron/aggron_metalgreymon.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "metalgreymon"
+      ],
+      "texture": "cobblemon:textures/pokemon/0306_aggron/aggron_metalgreymon_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "metalgreymon"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0306_aggron/aggron_metalgreymon_layer_alpha_eyes_alpha_eyes.png"
+        }
+      ]
+    }
+  ]
+}

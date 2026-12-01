@@ -1,0 +1,33 @@
+{
+  "species": "cobblemon:glaceon",
+  "order": 50,
+  "variations": [
+    {
+      "aspects": [
+        "ice_captain"
+      ],
+      "model": "cobblemon:glaceon_ice_captain.geo",
+      "texture": "cobblemon:textures/pokemon/0471_glaceon/glaceon_ice_captain.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "ice_captain"
+      ],
+      "texture": "cobblemon:textures/pokemon/0471_glaceon/glaceon_ice_captain_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "ice_captain"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0471_glaceon/glaceon_ice_captain_layer_alpha_eyes_alpha_eyes.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{ "parent": "cobblecore:item/mission_marker_base", "textures": { "marker": "minecraft:block/yellow_concrete" } }

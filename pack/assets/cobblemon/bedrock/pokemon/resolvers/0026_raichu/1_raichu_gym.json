@@ -1,0 +1,18 @@
+{
+  "species": "cobblemon:raichu",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["alolan","maid"],
+      "model": "cobblemon:raichu_alolan_gym.geo",
+      "poser": "cobblemon:raichu_alolan",
+      "texture": "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_gym.png",
+      "layers": []
+    },
+        {
+      "aspects": ["alolan","maid","shiny"],
+      "texture": "cobblemon:textures/pokemon/0026_raichu/raichu_alolan_gym_shiny.png",
+      "layers": []
+    }
+  ]
+}

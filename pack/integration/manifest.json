@@ -1,0 +1,1669 @@
+{
+  "name": "cobbleomega Unificado",
+  "minecraft": "1.21.1",
+  "sources": [
+    {
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\resource-pack\\cobbleomega_Tournament_Resources_v1.0.0",
+      "assets": 78,
+      "bytes": 9995684
+    },
+    {
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomega_Tournament_Resources_v1.0.0",
+      "assets": 49,
+      "bytes": 450785
+    },
+    {
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleEssentials\\outputs\\cobbleomegaResources_1.0.0-Essentials.zip",
+      "assets": 106,
+      "bytes": 10053428
+    },
+    {
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\cobblemonlegacy\\resourcepacks\\cobbleomegaResources_1.0.0",
+      "assets": 112,
+      "bytes": 538936
+    },
+    {
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\cobblemonlegacy\\resourcepacks\\cobbleomegaResources_1.0.0.zip",
+      "assets": 142,
+      "bytes": 10076208
+    },
+    {
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\sounds\\_pack_cobbleomega",
+      "assets": 60,
+      "bytes": 99408502
+    },
+    {
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleMusicClient\\resourcepack\\cobbleomegaMusic",
+      "assets": 85,
+      "bytes": 121002213
+    },
+    {
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\CobbleLadroes-ResourcePack-1.21.1.zip",
+      "assets": 6,
+      "bytes": 18341
+    },
+    {
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomega_PoserFix.zip",
+      "assets": 3,
+      "bytes": 4574
+    },
+    {
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomega_RankTags_VerifiedDual_1.21.1.zip",
+      "assets": 17,
+      "bytes": 66930
+    },
+    {
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip",
+      "assets": 125,
+      "bytes": 1197550
+    },
+    {
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip",
+      "assets": 78,
+      "bytes": 120974230
+    },
+    {
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip",
+      "assets": 142,
+      "bytes": 10076208
+    },
+    {
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\cobblemonlegacy\\resourcepacks\\cobbleomega-Skins.zip",
+      "assets": 3,
+      "bytes": 10031
+    },
+    {
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleLadroes\\resource-pack",
+      "assets": 6,
+      "bytes": 18341
+    },
+    {
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0",
+      "assets": 79,
+      "bytes": 539229
+    }
+  ],
+  "paper_custom_model_data": [
+    740001,
+    740002,
+    740003,
+    740004,
+    740005,
+    740006,
+    740007,
+    760001,
+    760002,
+    760003,
+    760004,
+    770001,
+    770002,
+    780001,
+    780002,
+    780003,
+    790001,
+    790002,
+    790003,
+    790004,
+    790005,
+    790006,
+    790007,
+    790008,
+    790009,
+    790010,
+    790011,
+    790012,
+    790013,
+    790014,
+    790015,
+    790016,
+    790017,
+    790018
+  ],
+  "brand_sha256": "deced0e378789187a44a6ad6bd0ee7e95cb8b26d632ad8a73464cc8e7235070d",
+  "assets": {
+    "assets/cobblecore/lang/en_us.json": {
+      "sha256": "28edee23c9ab565c3be1a4b815fd61e6aedcd75c106a68079f120c733f41e0cc",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/lang/pt_br.json": {
+      "sha256": "efd4122c1b0965996c96c06d3fb5d0cdba56500b11dfa7253a81428268f7dafb",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/lang/pt_pt.json": {
+      "sha256": "b48c049feab82b5c58b7f4c843520d78cbb8ed134be95c62e229c776d8e3bb06",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/cancel.json": {
+      "sha256": "7ae7f261ebb4dec3138bf28c5941850410a4b4c6297748e1f4545a8e3e6cbe14",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/champion_trophy_gold.json": {
+      "sha256": "87942f47a0ceac5d78290f5911e1f981757e45d4c04f54525a227de8068b3030",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/confirm.json": {
+      "sha256": "17eee4fdb5b73bd72ba3d5e1288000099c4ea144e5d19b410ab30209c0a4b574",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/hoenn_league_trophy.json": {
+      "sha256": "9b17f7b7908e3f012baec70297b3f03ba1017b64629322c1b38b3ad77d56818d",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/johto_league_trophy.json": {
+      "sha256": "58db9e1419eb66e1340bdd734f1ff6e3aeee0fa0ceb93fe0f5cebea1ea4802da",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/kanto_league_trophy.json": {
+      "sha256": "f2ae949f4b3ed03f6d33274834b5bb723679f75f31ba3a24d0deda28ecc60028",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/live_match.json": {
+      "sha256": "88eaa48c034f7f37783404914e7bc2e2c6ef1428e842389ceb19fccefbea6ba5",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/runnerup_trophy_silver.json": {
+      "sha256": "b6a1f160b0341ede5044a507b9cefd6d4fcc56f6a73b3b4dc1ab257c32cf577a",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/semifinal_trophy_bronze.json": {
+      "sha256": "7813b92e036f338ede409666391310d47d20c2761b41e55c91905ddb3f087f85",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/sinnoh_league_trophy.json": {
+      "sha256": "483c8307550b14f89846892676eba3a86bf764a759fd323f956ba8922e455791",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/tournament_bracket.json": {
+      "sha256": "45276a06dd13cc0b83a79e5b3a64b9196bdf979e4e02696f3756cfb5261a264a",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/tournament_ranking.json": {
+      "sha256": "01401af11221990bbc2f1aca9d3629a8d7f58f00d1f04a206a498a8af7bd0b61",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/tournament_registration.json": {
+      "sha256": "b72f9f643a8d76def10f6a2485c659f66af312630914400ab2752b5c92d8bd67",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/tournament_rewards.json": {
+      "sha256": "65b0bdde8b78c75ed5210fb9fb95a41621afe886c07344f7e467dd661bcc6565",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/tournament_rules.json": {
+      "sha256": "5da9c14c796ee92a7583c7dc8507177f475bc7169fdd3c66f6921e6ac611817f",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/tournament_vote.json": {
+      "sha256": "5f5e278990af7b62365638631e61085bf046643e535d6ce6ce2ec82530c1548b",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/trophy_room.json": {
+      "sha256": "91a1e091dfc42d42b873c2fc2a1b13d2ea5df2a469f428203fcc6b7c9eef79a1",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/gui/trophies/hoenn.png": {
+      "sha256": "7ff791e8a293ac3fa07641b02f41181b79a38cdc32cc6d3068108fb9e0f3b311",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/gui/trophies/johto.png": {
+      "sha256": "ce47cace1a8dbde827c8ec9df5f9f85490c9bc32992b899282552e06fb39d750",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/gui/trophies/kanto.png": {
+      "sha256": "fe085731a442fbf2e24b5e865fca5be64a6f9c2407c1162c63503c6c9ecfa72c",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/gui/trophies/sinnoh.png": {
+      "sha256": "d1ee16283520879ef28ad57057080aa31d1f1118dddfee90d9a4f83a1b90e251",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/trophies/bronze.png": {
+      "sha256": "5255698eab796a8a9ec3db9d3c9962b7e3da161b28b904734722fb9f78b08440",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/trophies/dark_base.png": {
+      "sha256": "a8a7f33bd3755b2e434d0916447873ffbec17fbf0aad83c419cab171b7148bea",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/trophies/gold.png": {
+      "sha256": "e36884d0f66113b95e9958b386a60ee88a403b4ed240bc6185704ab3a9529e6c",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/trophies/gold_dark.png": {
+      "sha256": "73f2bc53217e03e9fd4feba1fb016b8c9de26e224354bf494f1fe72eb47f3dbc",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/trophies/hoenn_accent.png": {
+      "sha256": "cd6c694e93ffeee71e864ed52f382fc57dbdb822392874e4c50164b4b8cabf4f",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/trophies/johto_accent.png": {
+      "sha256": "a302703b5f321893e69d026158ee5e20eeacd069d40f509035df80b9209181d6",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/trophies/kanto_accent.png": {
+      "sha256": "64bcfa08faf4f4460c6414a719c0b4b5d2b4c80a351f2bd404d98af82c962c49",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/trophies/pokeball.png": {
+      "sha256": "a0df99f233d29899549cf4917a254599ff1e7b1e8be69dceb012affbcb59169c",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/trophies/silver.png": {
+      "sha256": "c6f31eca21e150bbe7592a96f20238f66d084551f1ddfef9e040a1d7460bb421",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/trophies/sinnoh_accent.png": {
+      "sha256": "8bc30a55a3393c33d831a442550214af95281825bfe81d144437a8c1581f9538",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/ui/cancel.png": {
+      "sha256": "39bf67d209f0786aed1551b3982c3fe771a9da7e920341b884c74ba2faa438d2",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/ui/confirm.png": {
+      "sha256": "d86f954c743c782de9b85f8623a18c47a3ab424752c816cb936923796d76ac86",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/ui/live_match.png": {
+      "sha256": "083983a1753e114b9340a264eb59d4230dbb2e721b23489522971eccb28f1ce0",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/ui/tournament_bracket.png": {
+      "sha256": "5261cd75412bbc66d3a1d0559543f7c456717e714f0a1f6a2069fa3b2be04625",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/ui/tournament_ranking.png": {
+      "sha256": "d2abe9fb4068249f6b70f3336c8b81a7acf4ffc149b677a53d49bd97c506bcf0",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/ui/tournament_registration.png": {
+      "sha256": "aebd1ca90105b3a36a7640b42f4c6add66770e936defccfd52811cf6d3ac8a0d",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/ui/tournament_rewards.png": {
+      "sha256": "2076cecc2f3b3c0aad69e1d138915fe5824db5d4b4b69a9f3e86ba6412d9861f",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/ui/tournament_rules.png": {
+      "sha256": "ca0aed7aa0898e3a9b922a1a2169687e140c4b33ab7d1f59350c668c62f087ce",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/ui/tournament_vote.png": {
+      "sha256": "79ac735ae03b5adcddc6dc4a2f8ca92f10430a6edba9201a83eaef7baaa24a69",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/ui/trophy_room.png": {
+      "sha256": "3adb7da3a42f8739b12e8c0bb4ef345666ba827e6d10975057292506c4ce2b84",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/trophies/previews/hoenn.png": {
+      "sha256": "20c7a1c6caf5197973503fd1b394b3c341068feb8327f62e16aa88093cb0f499",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/trophies/previews/johto.png": {
+      "sha256": "3469d3a467b1b36034480cc9e56c9430693bc6bcc0324cb82ffb07134775604c",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/trophies/previews/kanto.png": {
+      "sha256": "06ac8fc8bfb9a13f216418b0ffe3adb2ae3c4b7e900b3fa3745f4315ddefc883",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/trophies/previews/sinnoh.png": {
+      "sha256": "22803eeee3e6a55ec4c6c01b50e89c320409fbe5ba8ec7290cac171f73093fc6",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobbleessentials/textures/gui/extras.png": {
+      "sha256": "74688f3a6b6ab74fe18f5878e0512d9a3e675424fbcea7ca028ddea40b99dd2d",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/extras.png.mcmeta": {
+      "sha256": "d64e58e055a3f49ed5564aa450ce5c1c89d163850b39de87fd321ac468d957f6",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/extras_small.png": {
+      "sha256": "fe65c77854e5236bbff691368d240cfbd3053e9d645a86be793cd87238b9150e",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/extras_small.png.mcmeta": {
+      "sha256": "d64e58e055a3f49ed5564aa450ce5c1c89d163850b39de87fd321ac468d957f6",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/locations.png": {
+      "sha256": "6de1b40a1d44e1d9967398c6942fbb17e1ae5478c56f6d6d0d2271de40216175",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/locations.png.mcmeta": {
+      "sha256": "d64e58e055a3f49ed5564aa450ce5c1c89d163850b39de87fd321ac468d957f6",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/locations_small.png": {
+      "sha256": "d4fcf32aab025412c4f53202dd3b1299ca6c2bfb74eb27836c92b3649a76570a",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/locations_small.png.mcmeta": {
+      "sha256": "d64e58e055a3f49ed5564aa450ce5c1c89d163850b39de87fd321ac468d957f6",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/menus_en_us.png": {
+      "sha256": "055f01d072a23496a4fa7ee698ec8943069fc0c49e96f4a80cfcc11e65273542",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/menus_pt_br.png": {
+      "sha256": "cf00d94b717e8a3198fce8275e9d9fec86a82c538656ae28b0c0362d3e65856d",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/rtp.png": {
+      "sha256": "ada91d8d91a1d762b3431d96efb8429f9d5c3f0c94b6c9f56c61335e85819efa",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/rtp.png.mcmeta": {
+      "sha256": "d64e58e055a3f49ed5564aa450ce5c1c89d163850b39de87fd321ac468d957f6",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/rtp_small.png": {
+      "sha256": "3d9613c8c303e0f99997cfd8712c657399a1c6b7ff21ec05c6d0b284538ba0e9",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/rtp_small.png.mcmeta": {
+      "sha256": "d64e58e055a3f49ed5564aa450ce5c1c89d163850b39de87fd321ac468d957f6",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/settings.png": {
+      "sha256": "aa4b2cafa3ea14f3879367e4c7502d1a277326d77a17eadcf4a6a499b09c7e1f",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/settings.png.mcmeta": {
+      "sha256": "d64e58e055a3f49ed5564aa450ce5c1c89d163850b39de87fd321ac468d957f6",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/settings_small.png": {
+      "sha256": "e64ba53a2b069c6583f92b64d0d849eed90ba84fbb9bd76df5aeb51d93b9db73",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/settings_small.png.mcmeta": {
+      "sha256": "d64e58e055a3f49ed5564aa450ce5c1c89d163850b39de87fd321ac468d957f6",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/teleports.png": {
+      "sha256": "eca08c9ec635ec2daf0d63e61c8797940e983d2a108d34d4b8ee0f51310a2333",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/teleports.png.mcmeta": {
+      "sha256": "d64e58e055a3f49ed5564aa450ce5c1c89d163850b39de87fd321ac468d957f6",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/teleports_small.png": {
+      "sha256": "400fc135560a0cceda6a2619fed0ff9df0a827eb0e438b7ac239d79ae6e6a3fe",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/teleports_small.png.mcmeta": {
+      "sha256": "d64e58e055a3f49ed5564aa450ce5c1c89d163850b39de87fd321ac468d957f6",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/warps.png": {
+      "sha256": "ca7c4430667154e19d8f9070708ed9c9a91a30607f285ea8303ed4adbe9c44ca",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/warps.png.mcmeta": {
+      "sha256": "d64e58e055a3f49ed5564aa450ce5c1c89d163850b39de87fd321ac468d957f6",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/warps_small.png": {
+      "sha256": "ae47ad52966fb26b36890552e5ee7ef18d263ea192a9bcc0c6dea8fbd3eee4e1",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/warps_small.png.mcmeta": {
+      "sha256": "d64e58e055a3f49ed5564aa450ce5c1c89d163850b39de87fd321ac468d957f6",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/worlds.png": {
+      "sha256": "17a2fb00be18bfc1df324bde5c7f9e0b7b2575d69854a73eceb7e3adafebb055",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/worlds.png.mcmeta": {
+      "sha256": "d64e58e055a3f49ed5564aa450ce5c1c89d163850b39de87fd321ac468d957f6",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/worlds_small.png": {
+      "sha256": "cc9818c542a6c95add3d407812df697cd8b80e92bcdd754da09a7f1f1e841b80",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleessentials/textures/gui/worlds_small.png.mcmeta": {
+      "sha256": "d64e58e055a3f49ed5564aa450ce5c1c89d163850b39de87fd321ac468d957f6",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/minecraft/models/item/paper.json": {
+      "sha256": "519363af7969c780e1bc0bd200547e665fd6a4004c3dbe276a6fb96916e1a6b4",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/champion_medal.json": {
+      "sha256": "87942f47a0ceac5d78290f5911e1f981757e45d4c04f54525a227de8068b3030",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/community_cup_trophy.json": {
+      "sha256": "9b17f7b7908e3f012baec70297b3f03ba1017b64629322c1b38b3ad77d56818d",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/ess_end.json": {
+      "sha256": "a2e1875b6c000ea2da3eae4a1d99fd88b2f4dfd5978fe8f6bc9eb5aafd630fcf",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/ess_nether.json": {
+      "sha256": "e883e11059e124765453e9894576617d465cd882ff45791639a2280f756483cb",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/ess_overworld.json": {
+      "sha256": "1b1b7d9314b6730ff12a5fa5ea845b9a0af02b43aae47620561b87c103803ce1",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/league_emblem.json": {
+      "sha256": "f2ae949f4b3ed03f6d33274834b5bb723679f75f31ba3a24d0deda28ecc60028",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/locked_league_trophy.json": {
+      "sha256": "a4cdbf9cf9b0bf9354266e77288d5f7381af2e2766386bc4d88bcdd6e508da7b",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/masters_champion_trophy.json": {
+      "sha256": "87942f47a0ceac5d78290f5911e1f981757e45d4c04f54525a227de8068b3030",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/mission_active.json": {
+      "sha256": "431b4117acdf7b24718485389526a0dbead15972bb44e0da7cf6c3a884e3c4ef",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/mission_main.json": {
+      "sha256": "cd09ba9c20688bebaef99aa1af147dcbc9a626c7238357c7e9a7b20e578b4fcc",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/mission_marker_base.json": {
+      "sha256": "0b9e447abb5b97ab6e3bc3c2091b1658081970f87323c11c0c2bec9bf64aa8e7",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/mission_ready.json": {
+      "sha256": "b5010f3aa3978d29686f55e5da9de777f118b579a38d85ec8f22afd0b0f65f6f",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/mission_repeatable.json": {
+      "sha256": "b63ad2e62cc995345431229744abbec852636be7f060b2a5890c85a4c7f389e2",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/seasonal_champion_trophy.json": {
+      "sha256": "483c8307550b14f89846892676eba3a86bf764a759fd323f956ba8922e455791",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/seasonal_crown.json": {
+      "sha256": "483c8307550b14f89846892676eba3a86bf764a759fd323f956ba8922e455791",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/trophy_base.json": {
+      "sha256": "aeb0808d1088b4fbe8bc27e9225aeb423ecdee62e309ffeb3407fc01651ffafb",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/ess_end.png": {
+      "sha256": "fc33bcabc7c9e0fb5eb3540ec6394b19603360cd943d73b761ac4d829176b49a",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/ess_nether.png": {
+      "sha256": "159d43ec38a088be618a86c0473cf7e430c9a8079a9729c8b8b1928795595d33",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/ess_overworld.png": {
+      "sha256": "67f5a85e2ce21ff72f6971ab18a4d075f83f7e12173de6347c1d0b69d56bf8a8",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/trophies/champion_gold.png": {
+      "sha256": "9d6df8eb1a4b475350b4e1cda28993b3fca35af85a023520651040ad52d72e1d",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/trophies/hoenn.png": {
+      "sha256": "3f2e8e81aae5dc48e7ca7bb11bfff6bea15389b6d9856c3caa0705867affc5f5",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/trophies/johto.png": {
+      "sha256": "1d6855792482b7d368693930713e6063d21bcebdbf5d3487c35586b079b2b1f2",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/trophies/kanto.png": {
+      "sha256": "9d6df8eb1a4b475350b4e1cda28993b3fca35af85a023520651040ad52d72e1d",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/trophies/locked.png": {
+      "sha256": "1d6855792482b7d368693930713e6063d21bcebdbf5d3487c35586b079b2b1f2",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/trophies/runnerup_silver.png": {
+      "sha256": "1d6855792482b7d368693930713e6063d21bcebdbf5d3487c35586b079b2b1f2",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/trophies/semifinal_bronze.png": {
+      "sha256": "3f2e8e81aae5dc48e7ca7bb11bfff6bea15389b6d9856c3caa0705867affc5f5",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/textures/item/trophies/sinnoh.png": {
+      "sha256": "f55adfdd74237030d2722404573ab4aea7f7709a0f4af734361f535aec605da0",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecrates/models/item/type_bug.json": {
+      "sha256": "fb509287535e070ec0da6d423ab802cccf130428f00034c7f9746eef2f550992",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/models/item/type_dark.json": {
+      "sha256": "0dceae0c5ee01339c172cf691bea374e78d06c72ee3d95179537f4b83eaeff56",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/models/item/type_dragon.json": {
+      "sha256": "ef7a6529764cc0904cc0da4ff3d457b55972ccc2b7400e3b92e4cc64476a280c",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/models/item/type_electric.json": {
+      "sha256": "bec7239f2ddfbfa48822a15a2f8b967564e52954e9bd766dcdd9b97925cb5533",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/models/item/type_fairy.json": {
+      "sha256": "83e704928de10ed3ee33b1b4858629426ba8bfef2bddb96ec8ac2ea74dc69d8d",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/models/item/type_fighting.json": {
+      "sha256": "389fa45241ff3d8a935b267b5e1ba089bbfd49c8639725aa764e536a1243d33f",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/models/item/type_fire.json": {
+      "sha256": "6405947403930ee33b7dcfa0729f3abe7611cd86cf0afa48985c267b385497ac",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/models/item/type_flying.json": {
+      "sha256": "80d001cd2e8f9f02518527244f351f66ebdc83368d1341f822b9d8b1344e5dde",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/models/item/type_ghost.json": {
+      "sha256": "af07da80de7ae27f8b471db5b15f87d99105d20775e9aa04a438ed2bb7cdc4f9",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/models/item/type_grass.json": {
+      "sha256": "eb65e7bb414eac52b124529052483090bb7d09cc285527af8d7a1bafafe4448a",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/models/item/type_ground.json": {
+      "sha256": "0e7a6450457e2aca0bc3cae21b371f0c054731c63ce3ff2ca23e29c61aaf705b",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/models/item/type_ice.json": {
+      "sha256": "1284375387f3054de71687acf34d050a037c55353da4a819f9592e2cd3946d00",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/models/item/type_normal.json": {
+      "sha256": "c81e18d1806d58c3f01dcdfb5d36be822c4a6a8de9df0174cc07fb5c79883228",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/models/item/type_poison.json": {
+      "sha256": "db482953e9033436167b5d154837791b41eb15017b99897b5d3aa59333029179",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/models/item/type_psychic.json": {
+      "sha256": "e4a0061623a016cd8267d7d6c3715316792ad9e39c26042f5d10a2a89cdee190",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/models/item/type_rock.json": {
+      "sha256": "de2d4973855548fa8fed4a63c59c125fe22e78d53986a49e49b1e1179d4f4978",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/models/item/type_steel.json": {
+      "sha256": "1b3843ef879535631cac6dc3059d8a3e3fb02a78d681bfca0d2fcb21efd74797",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/models/item/type_water.json": {
+      "sha256": "b2529e36bc1e7d83510c037bacb4923ac3bd0ca0816c278996aa79f427017c98",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/textures/item/type_bug.png": {
+      "sha256": "7db77b7b43d6709aec4bb07955f3c438e2939bfa4f1cda189c03a49debf2a046",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/textures/item/type_dark.png": {
+      "sha256": "aa7e61a9e99912475e9b619defed40fd9c0653e18c06fd351d8eaba49c3388c1",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/textures/item/type_dragon.png": {
+      "sha256": "826d5e73fd62d4e3f5fb0d18a8f62ffb99f32603d86664a3cc4e842b08ec74cd",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/textures/item/type_electric.png": {
+      "sha256": "5623590484baa5eac01961102c0e12b57c7830936cdc469a967241f5ed9a5b14",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/textures/item/type_fairy.png": {
+      "sha256": "dcb4befc5067c3f05c5c9e6d6de8902501787d9a9a2efcd7aa86eec08a3a9b9c",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/textures/item/type_fighting.png": {
+      "sha256": "0ddd5632a4423d3b50a47580fcc79b3d0943a38bbe6e0d56f8ce19b5f004f505",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/textures/item/type_fire.png": {
+      "sha256": "f5e4ff6537d8061c19b406b604ffd774311b3fea20fc322cd30ac32c8438b295",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/textures/item/type_flying.png": {
+      "sha256": "ea287b8381856b54ab32a1b85960c10429e351b26be9c1a34271a2fdaf8ded7a",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/textures/item/type_ghost.png": {
+      "sha256": "941eabda205685f044ff23ca8c3add70e67c2dceb33254b05cc74833d9ca1756",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/textures/item/type_grass.png": {
+      "sha256": "f0798926b6c4f7243546271aae790d5b00ad9121e4e76eba8067c6eabd151613",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/textures/item/type_ground.png": {
+      "sha256": "f91905602851109e9abfd07bf1ce6676673c8d22603f78444bfd3697d18775b3",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/textures/item/type_ice.png": {
+      "sha256": "8be3230cbeb9938da8f674ada14e6defa540da61ea792e4430fc061ea47e1345",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/textures/item/type_normal.png": {
+      "sha256": "faeac63f99b1b452fb4eb557555a3088d6ff1453c6da12042d984bc34812d37f",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/textures/item/type_poison.png": {
+      "sha256": "d2ac8b39c842e56e7484ddbd7d058eb145d91336e1b7d9ed192df4ef1749957b",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/textures/item/type_psychic.png": {
+      "sha256": "9c30579ac93600787c529adef82f20503b4b3a6b067c70805534c91dc9b5b7e3",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/textures/item/type_rock.png": {
+      "sha256": "74fc4fb073a856401e8ed1997c33af8a5485b5962ba3af744559f5dbccd2d2df",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/textures/item/type_steel.png": {
+      "sha256": "c17107d728bf3fe41fa415a492a499999af993fa8030ae5df687599074d00c58",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobblecrates/textures/item/type_water.png": {
+      "sha256": "59607c26c4e68eaede13732391940ceb6b316cdcf3bed2164e48815cf7d5c29c",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaResources_1.0.0.zip"
+    },
+    "assets/cobbleomega/sounds.json": {
+      "sha256": "5ef11872661b64a2478263003ea05457b23cf5d2a7f7c7378422965fe28d689c",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/bridge.ogg": {
+      "sha256": "e4dab0842b1e8444b8abddd8798f052878bbf96eec5938ebd599cc772df32e0d",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/cave1.ogg": {
+      "sha256": "5891ea73e62ea9479aeabe9975c720738afd1af3d200f4da30314d2f816d569d",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/cave2.ogg": {
+      "sha256": "e5a9da73784a6c03ded2f72f6226c88e46d72b0609729615bfbbb776184e3903",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/celestialpath.ogg": {
+      "sha256": "897364d1a59ffdbfba3b6c8cd290f44b37883b7716f3af3b5ba03334f2821efa",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/center.ogg": {
+      "sha256": "cf38bf2dee649085f7ee6b33874d6f439382c7a432c9c11106c83e9572d95dc1",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/champbattle.ogg": {
+      "sha256": "06bf3a0ab55ed69eee0d949d4bea4a70fc7727c0d87cf04eb4b8863e562050a6",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/champcamp.ogg": {
+      "sha256": "e0b20a287dffc0efa591da8b51709f30fcace691cb3ad4c0dcb0173acfca5343",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/champtalk.ogg": {
+      "sha256": "349293334f2efe12fed32674e477e426b965f6f047c6922ae40007a6bfe1950a",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/cyrus.ogg": {
+      "sha256": "7077a7e5fd874e85037f92cd5ac6a8a68cca5968ad5bf21b5eabd6ba693f6df9",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/deephq.ogg": {
+      "sha256": "4f35cfc45cbcadd944fdefebab1d9c314d9cfa539f43e1d7b721826867018e89",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/deoxys.ogg": {
+      "sha256": "cd1597a76444638b2aad9fa81f9c246886cf4fccb283da61ad9b4faafdf93a25",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/dialga.ogg": {
+      "sha256": "d6ad8c5ade6e6802d289d36b5030c120191f34eefdef3b2f7448b06569672a18",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/e4battle.ogg": {
+      "sha256": "0128576f158412562a3be93243efbf6112374b89c58054b63475d012a6eeac98",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/e4s.ogg": {
+      "sha256": "efd5deb14d9d3efa7835bf2f23fce300e7d574f82e6deda12fefbd0cbcc49998",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/e4talk.ogg": {
+      "sha256": "aed55ed54b1e60125ab7a9a69c8a24c7a0167156c64e6ddc944f90053b4904ae",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/forest.ogg": {
+      "sha256": "b35694673d913b134a643a156e3c95d6369ab4636849e7a20a7d0e663cc60875",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/frostbyte.ogg": {
+      "sha256": "c6452d882a1cd06d1ae431c11cf238c67f0679350787f07feeee98f255a40be8",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/frostridge.ogg": {
+      "sha256": "46c41b6ccfa6d4f91e897cce16585f20ee2f7e3c73f72d72b4d3d749efd773f7",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/gym.ogg": {
+      "sha256": "2c3fc19a65ccadb8eba687eb83a98faaca2f498013e0e19a46041aa972a587a5",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/hq.ogg": {
+      "sha256": "81fc97f9daedab141f3832afae3a758666b1ddb7176b36647451931bff324f18",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/intro.ogg": {
+      "sha256": "d024e668b8b003d3982a419b59e2dcdcb8c264ca972312faddd1f29253a0c02d",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/islands.ogg": {
+      "sha256": "737a0889871a32958eaf20816865de98c79bb358aac84dcc968a24768cd7faa4",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/itemget.ogg": {
+      "sha256": "963ae58ed459b13549a56812c9d696f5a9acf719a9b4b82cef2a241698084563",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/lab.ogg": {
+      "sha256": "082f8fd4b9fd7848f3802581b04de0228c342f67d19315765846a4cb4759c24d",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/league.ogg": {
+      "sha256": "c64617f72900f05afc39626407979a8ef97abdc6420a3d75ff2088f9e1a2cd15",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/legendary.ogg": {
+      "sha256": "2c4082ee4aa3407535fc8c495d30952be1e81b6c9291fc6af55fa76b04fc1ab2",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/lighthouse.ogg": {
+      "sha256": "46e5d3f5a5bd0ed6ef154c147042f1379583bdfdf3b7d959b8f567ade2b073a4",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/mart.ogg": {
+      "sha256": "5568231e0f3d004c35ff87b1e0958a0914db2ce5e4bb0d1df1faedd31bb40e93",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/riftbendpath.ogg": {
+      "sha256": "df38883a87bbaf0721bff61670e0e40f9643f81850c09ecf7f20a60f7b3afecd",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/route10.ogg": {
+      "sha256": "08a9f6a4e072b9940bf10403c2a86a16e3012895702408bb8a332255918aacc2",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/route11.ogg": {
+      "sha256": "5200b03f7f281c1f7fbd9f3eeea5e7de141310fe30f7a468cd15dc5c23bc6f6a",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/route12.ogg": {
+      "sha256": "8e5346f5ec9f38c65e3aa22971f2514e37fe57d6913131ebf34fe048454e7f1d",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/route1m.ogg": {
+      "sha256": "2430cf47c89a0f8bb2e04e9429b7cbea75e238e4ec0f514c3f3c911425e2d2b9",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/route2.ogg": {
+      "sha256": "5ef090b88413eeb96577c66e22f14dc32ce2f63d02c3c0cfddd27703bae4d9c3",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/route3.ogg": {
+      "sha256": "df47004b8dc3436bdebb68ee323bef9a088574ee5a751202b927019e60163487",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/route4.ogg": {
+      "sha256": "da45b2356a67c0ff8bbde1e21b009a19da00748b03255cd37aeb48ab02021607",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/route5.ogg": {
+      "sha256": "e138e9bc1041515fda2751e40032d6207d774cf7a2aa98770d3fb03e3ef46826",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/route6.ogg": {
+      "sha256": "d0ff8e99316278f37162672d26e87153c1b7810e862acd5f9642e236af0fa9cd",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/route7.ogg": {
+      "sha256": "bc696bbaeb65ff37e0e501c334a1f697a6aa2c1bc50188a3dfa7ad3a5e51af5d",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/route8.ogg": {
+      "sha256": "8f409ece2eddb5cef30af676ce1fc4b09236d29bd37f80d1f6252543bd56cef6",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/route9.ogg": {
+      "sha256": "f8b8d5e5f94e240b34b84d128d6a3935d386c39771ab801d4c7a9da96bc4df5b",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/routes.ogg": {
+      "sha256": "59d1a859c2e51e2d72ecc157e58277c3edcd1e952047671bf12849ef649b3227",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/safari.ogg": {
+      "sha256": "5fc2977d1235c0e36cdd406ad79a371d6d560362777566558e0e17e5c61a267c",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/schmegma.ogg": {
+      "sha256": "611f793d28b75e93cd4ddca1b10dc8c970d2cc9e78893e008bfcea71dea34143",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/spearpillar.ogg": {
+      "sha256": "ffd3bcec5017c5be871ce1a32fcc49ef823feb916ebb3783547904b3af6ade50",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/tmget.ogg": {
+      "sha256": "da1e52ceb9daf5f91f602066bf0805065a96a6bb2ec7856a30f84cb5acf3f7e4",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/town10.ogg": {
+      "sha256": "66b073bdcd4ac471252b67aa331879f4a484a96bf1af4633065009a034ef0939",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/town11.ogg": {
+      "sha256": "70f6c1002b0f4c9c0848404e9e7d8ed6f431b5d53f8843802c2a2a0defc0d496",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/town2.ogg": {
+      "sha256": "570bd46e99c8b845722fe2ec1452df3923ef5fe2a29d99bdc76c09caf5aebf17",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/town3.ogg": {
+      "sha256": "ebe1e79d2f39515b80e059ea54afdee6c8faa6da737595724bd77a57a8c3b9d4",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/town4.ogg": {
+      "sha256": "01192f95000dced286d745290dd6d23066ac24033ab6683528c9f01a853e88a6",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/town5.ogg": {
+      "sha256": "a1a9fd0efc1f5e3d281751c9ba000d27783d23e0b392a8b11e6464436dfc522a",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/town6.ogg": {
+      "sha256": "f5d5a0963c9f5cb97caba52cc0d13f7cb2b1de146eb882bd841095e8bfb32c9e",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/town7.ogg": {
+      "sha256": "f27a5ba67c28c164654c650cc7c5cdf49738563883dad8587c65cd840ea93bff",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/town8.ogg": {
+      "sha256": "09f5a5b92e605ed376465f78df521b0229ef12b9ed81974c3c899adb3dc0734f",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/town9.ogg": {
+      "sha256": "0e1e5a024e6527c4f149950a8e2cf4c462336fff49e7c3bc1dd895c8f67b5a27",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/trio.ogg": {
+      "sha256": "7c2d1e5d3cf225996aa8cab6298c178362f5a4d7d755142025dab6e3d5c31524",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/twinleaf.ogg": {
+      "sha256": "e58ebf2d4b5d76562fb4b43c1e7ad3a0e875df8555cf89d675d32ab62af5eea0",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/vroad.ogg": {
+      "sha256": "8440d1a18fade8e87cac828ecce0c12dd558d64a338476816f0b663f553f6738",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/lang/en_us.json": {
+      "sha256": "c18f4540556c878d65445d3235b7f82624d03f4173cf74a5309a2a07b5be533d",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/lang/pt_br.json": {
+      "sha256": "8b2c7c9fcf90780e40d7522e3dc31272f69aaf9523c0e8c2c809104941c40c3d",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/ambervale.ogg": {
+      "sha256": "e2c63c5815dc50f39212f41e2fd49f93410b79811f94e11f6345bb6cec10110d",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/first_clash.ogg": {
+      "sha256": "97dbf2d8a76b79d0210693172e450a9d6e6c6309ca231f6c87825cee7f7e19c0",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/first_light.ogg": {
+      "sha256": "f6d69a46070ea0b8424c0af890101dc46ff983ea1b9542fe6f449cca5d8cbb83",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/glasswater_trail.ogg": {
+      "sha256": "b2ad04d3ba1c6394f45d9de4a93f3e425523edbe2ce8130ed398d250847dd7e3",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/home_before_night.ogg": {
+      "sha256": "52f48497d022db5af090621f62d892c9ed65eca4cf0d593ce335fd2d99447730",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/lantern_row.ogg": {
+      "sha256": "890ea57a5dd491d8a248d5c8d87275f5fb4e1a8e0f565ab579629d9076c5d79f",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/mosslight_hollow.ogg": {
+      "sha256": "34394807d14b8fb9bc87dcfff47ce93382ec8d3a75b0c47e520fb2c53aa11945",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/stillwater_reverie.ogg": {
+      "sha256": "e9c8c4c996f7a78aa613a08cb517209e33ba9fba6ff99234cfa4606a31aa99cf",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/music/triomphe_des_monstres.ogg": {
+      "sha256": "ccdc75c9b6c089b2b2a7d50b9df5abd88f0ca2010029e4a6f222e5fc322151e6",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/voice/bridgit_1.ogg": {
+      "sha256": "67bea01c870d8cb17a796e3305575efff839c87651a5bed9f205e28eee151e78",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleMusicClient\\resourcepack\\cobbleomegaMusic"
+    },
+    "assets/cobbleomega/sounds/voice/bridgit_2.ogg": {
+      "sha256": "375ac4c5c534e15daa8548a071c9934d9df035378979c0179b8f0c984388c67a",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleMusicClient\\resourcepack\\cobbleomegaMusic"
+    },
+    "assets/cobbleomega/sounds/voice/bridgit_3.ogg": {
+      "sha256": "b171a56fd126490a6a7e377569b15a432f2fa37e307f1d2358316c3b66f5dc2d",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleMusicClient\\resourcepack\\cobbleomegaMusic"
+    },
+    "assets/cobbleomega/sounds/voice/bridgit_4.ogg": {
+      "sha256": "a075dabb7b73728d6b4fa9b81c370d600f94e958c1c1c31f5611ff0e8e523baa",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleMusicClient\\resourcepack\\cobbleomegaMusic"
+    },
+    "assets/cobbleomega/sounds/voice/bridgit_5.ogg": {
+      "sha256": "4a10e0f1419b37e4240648bc313d7d61e85dbb8d0e48643fd42c179ac58f6b3d",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleMusicClient\\resourcepack\\cobbleomegaMusic"
+    },
+    "assets/cobbleomega/sounds/voice/bridgit_6.ogg": {
+      "sha256": "37cd71fa597328d8cfb59fcc402fbfbec20280634a8cb386515ccfae26867fc0",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleMusicClient\\resourcepack\\cobbleomegaMusic"
+    },
+    "assets/cobbleomega/sounds/voice/bridgit_7.ogg": {
+      "sha256": "1a5e333a2df97914f60d5579ad6cf6d521ab3d200bf56131c06613a1b491f22f",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleMusicClient\\resourcepack\\cobbleomegaMusic"
+    },
+    "assets/cobbleomega/sounds/voice/bridgit_8.ogg": {
+      "sha256": "8f7022880fc666ba79dc8eabc981bd2574eab671d5794eb4e2e343b1ac7d3507",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleMusicClient\\resourcepack\\cobbleomegaMusic"
+    },
+    "assets/cobbleomega/sounds/voice/legendary_spawn.ogg": {
+      "sha256": "8f7022880fc666ba79dc8eabc981bd2574eab671d5794eb4e2e343b1ac7d3507",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/voice/maintenance_10m.ogg": {
+      "sha256": "9a98b35e1576251c8252b57b517ac6d429a6f6bf0da26ecc9573d1d330d4208f",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/voice/maintenance_1h.ogg": {
+      "sha256": "8dee99bd5bd7bf7451faead227d3a2ce87ef5a9ebfe2a7286539fb3fc4402ad5",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/voice/maintenance_30m.ogg": {
+      "sha256": "b786b979772f8d1925561ec6618cff422bbb15e92e8d9298248636a0f2dfc58a",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/voice/maintenance_start.ogg": {
+      "sha256": "19c9321d808b4f6b79a8a845d02c93dbb0ec8fce5b36c9b31325d0ef95ec0b67",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/sounds/voice/mythical_spawn.ogg": {
+      "sha256": "67bea01c870d8cb17a796e3305575efff839c87651a5bed9f205e28eee151e78",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleladroes/bedrock/pokemon/resolvers/0019_rattata/10_rattata_thief.json": {
+      "sha256": "96fd8d0895d99132787c9e32d2afb479e0053f9d7507c8235663ccac9383c848",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleLadroes\\resource-pack"
+    },
+    "assets/cobbleladroes/bedrock/pokemon/resolvers/0020_raticate/10_raticate_thief.json": {
+      "sha256": "f409e4152f5b1dc0112a3300ebc9b86aac9fe0a8e8397dd2a265073325753631",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleLadroes\\resource-pack"
+    },
+    "assets/cobbleladroes/bedrock/pokemon/resolvers/0580_ducklett/10_ducklett_thief.json": {
+      "sha256": "54c062f5d588957a636d672cb2c08a33ebce8d384b65d2445057a624d3a3fd5d",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleLadroes\\resource-pack"
+    },
+    "assets/cobbleladroes/textures/pokemon/ducklett_thief.png": {
+      "sha256": "48cc98da0fab40e57c3b814ed28a6c7dbf54914a3a7c0691525abdbb5fa09c7d",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleLadroes\\resource-pack"
+    },
+    "assets/cobbleladroes/textures/pokemon/raticate_thief.png": {
+      "sha256": "34ad598c853649ed9b6048ea018f475b903c49f1a64dfa02156c146c350f5c7d",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleLadroes\\resource-pack"
+    },
+    "assets/cobbleladroes/textures/pokemon/rattata_thief.png": {
+      "sha256": "75cea30201a5f5512ce0186e212bee52a53bfd105280089b030dd14a5d59f2ae",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleLadroes\\resource-pack"
+    },
+    "assets/cobblemon/bedrock/pokemon/posers/pangoro_operator.json": {
+      "sha256": "59da3aec1e947d50069fd184db24b8b57d5d17b22a73e197464540b7f64b527a",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomega_PoserFix.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/posers/0675_pangoro/pangoro_operator.json": {
+      "sha256": "59da3aec1e947d50069fd184db24b8b57d5d17b22a73e197464540b7f64b527a",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomega_PoserFix.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/resolvers/cosmetic/morecosmetics/50_pangoro_operator.json": {
+      "sha256": "bf502d112e50d1932d19784ab2f813e78142eae0a2b229457601db720a5e97b1",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomega_PoserFix.zip"
+    },
+    "assets/cobbleomega/font/ranks_compact.json": {
+      "sha256": "4bac9ed21f44f9d4e56838fd675899ad2f504360fa09b373b785f3e662afb8ba",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomega_RankTags_VerifiedDual_1.21.1.zip"
+    },
+    "assets/cobbleomega/font/ranks_full.json": {
+      "sha256": "01649e8c596d5928f19a7e693e1b980cdd3b3d1d43e7234f4ed120f87bafa514",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomega_RankTags_VerifiedDual_1.21.1.zip"
+    },
+    "assets/cobbleomega/font/verified_yellow_compact.json": {
+      "sha256": "2926c9947bb31111ee7977eb3117cfb3c9c3b03b008764f6ecdbfd043418ccd0",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomega_RankTags_VerifiedDual_1.21.1.zip"
+    },
+    "assets/cobbleomega/font/verified_yellow_full.json": {
+      "sha256": "f8ac6b133ebe3aea3df1eef6019217c253de497075f8b017368dabe27d9df88d",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomega_RankTags_VerifiedDual_1.21.1.zip"
+    },
+    "assets/cobbleomega/font/verified_blue_full.json": {
+      "sha256": "fe2fbb426779c3d052ea0122cbdef91b60a2d78a291cc90c28d1c27782f0f6bf",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomega_RankTags_VerifiedDual_1.21.1.zip"
+    },
+    "assets/cobbleomega/font/verified_blue_compact.json": {
+      "sha256": "16c1c8961ab437b4ccaa3e86d77fb9f830947de3e4b56c45487ecfc1c1cd3b4c",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomega_RankTags_VerifiedDual_1.21.1.zip"
+    },
+    "assets/cobbleomega/textures/font/icons/verified_blue.png": {
+      "sha256": "f96ea39b88b89f7e283fe8c828efd44306bdb1d5474949b53fa07c36d7b0a1bb",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomega_RankTags_VerifiedDual_1.21.1.zip"
+    },
+    "assets/cobbleomega/textures/font/icons/verified_yellow.png": {
+      "sha256": "25eee9c8d9d88d9937a3691e14abbe7841ab8aab18d8e14f4449533d4feb904d",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomega_RankTags_VerifiedDual_1.21.1.zip"
+    },
+    "assets/cobbleomega/textures/font/ranks/ruler.png": {
+      "sha256": "e21d815dcc6737450201fa70cef8b408cc7defff810b2273e45c44858e8f099c",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomega_RankTags_VerifiedDual_1.21.1.zip"
+    },
+    "assets/cobbleomega/textures/font/ranks/administrator.png": {
+      "sha256": "29dff7e139430428f132e58ed27484c0e1533579797644e891191c69f5dc8317",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomega_RankTags_VerifiedDual_1.21.1.zip"
+    },
+    "assets/cobbleomega/textures/font/ranks/developer.png": {
+      "sha256": "e53db66e444130577c3e1e929ff73f581608af29182ba6613a8fb36831b87984",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomega_RankTags_VerifiedDual_1.21.1.zip"
+    },
+    "assets/cobbleomega/textures/font/ranks/supporter_ii.png": {
+      "sha256": "a6f7440903685347b6670a17756d8d92a74da99ac8236259c94d48e3559261d5",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomega_RankTags_VerifiedDual_1.21.1.zip"
+    },
+    "assets/cobbleomega/textures/font/ranks/supporter_i.png": {
+      "sha256": "b8eaaa5225de980e1cd455deb788564f76b62f41658db1373ed088c0b036c6b9",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomega_RankTags_VerifiedDual_1.21.1.zip"
+    },
+    "assets/cobbleomega/textures/font/ranks/helper.png": {
+      "sha256": "8c1f82fe6037bd94029f7cb2a9104dfa24d446728127777500ba679e7aafbc88",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomega_RankTags_VerifiedDual_1.21.1.zip"
+    },
+    "assets/cobbleomega/textures/font/ranks/moderator.png": {
+      "sha256": "8c8668e4a25d57ade67d4273d237dbc296542928a0a2da141d7a0be8d4a73fef",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomega_RankTags_VerifiedDual_1.21.1.zip"
+    },
+    "assets/cobbleomega/textures/font/ranks/supporter_iii.png": {
+      "sha256": "a387894a4df22a1b69770620066c633c7892bcf1a1cd77b6e0bc8ffb23ef0767",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomega_RankTags_VerifiedDual_1.21.1.zip"
+    },
+    "assets/minecraft/font/default.json": {
+      "sha256": "b3ee8bc93faa0214cf7e4e200df2969b32d12fadd8fad43aafc5883e67477828",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomega_RankTags_VerifiedDual_1.21.1.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/animations/0251_celebi/celebi.animation.json": {
+      "sha256": "5f06ad1a556003472714686c4eb14a6bc1585895a4f46254582bcab180b9e7b3",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/animations/0535_tympole/tympole.animation.json": {
+      "sha256": "2f6588e87acfe111ac8895df54ebbc74ab929f673df69b8a7b8939ca2ee87533",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/animations/0536_palpitoad/palpitoad.animation.json": {
+      "sha256": "910668302fe5aa40ae4ced50f85eebcca896edf897683594f1c1a0e2aba45cf7",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/animations/0537_seismitoad/seismitoad.animation.json": {
+      "sha256": "c39f9b7323f770fab5c7655d82714bbcd40129ffb3143c72b7d42002ad532945",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/animations/0625_bisharp/bisharp.animation.json": {
+      "sha256": "6e29eaef3b8eb010b463d47838e187434085ac3215a0e1092bb05a168ec75b5d",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/animations/0798_kartana/kartana.animation.json": {
+      "sha256": "20312708932645f08240bba7bdcf622793280f7486c04c005d9880982a7cc39f",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/animations/chiyu/chiyu.animation.json": {
+      "sha256": "aaf3bf7bb562a46e083aa5f23b89ba8aa06cd0a9e9ba3f1edf08171d6de58979",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/animations/cresselia/cresselia.animation.json": {
+      "sha256": "ee6a1e0e3357d656903e8656f64afba7f4c20d4dc36366e2e9753e48694bed82",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/animations/heliolisk/heliolisk.animation.json": {
+      "sha256": "046e547ef5e38810160bb63c55b412fffabcc85b04451948dae4ff041611cff5",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/animations/helioptile/helioptile.animation.json": {
+      "sha256": "405abb3c8b97908b249d1b58faedea2fbb046ffc96e17148b5ca9018c88f4323",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/animations/kingambit/kingambit.animation.json": {
+      "sha256": "8a1d4c0529fe5b73b8cfa12a48bab6d45ea48f157b008d6fa02626ba350e708a",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/animations/pancham/pancham.animation.json": {
+      "sha256": "5540b1e64ff28cfeb9cc8849f464b35dbabed18f059b60c1b6553f16cac8be6a",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/animations/pangoro/pangoro.animation.json": {
+      "sha256": "713c7e878a96a7a5ff4eac1f0de2c6e7f4af4b832a9802148259561fa0a916dd",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/animations/pawniard/pawniard.animation.json": {
+      "sha256": "f5f83465bd19b93be7ab383dba4d4e3cc5d63cbc90cf2ab07173f1952f83f984",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/animations/rolycoly/rolycoly.animation.json": {
+      "sha256": "08cafc1fa740a3a554c20f9e0479adbdbf2c7546e60f3bd8aedc5336fb784d31",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/animations/tinglu/tinglu.animation.json": {
+      "sha256": "7068bc1f886d9cea43aed1689c6260dbb18d54701559aa09c105a89aafbef18d",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/models/0251_celebi/celebi.geo.json": {
+      "sha256": "4161907c0d82c93f9d06951ba24710180794e7bde0d21b7177f5f83eb6e2c8e7",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/models/0265_wurmple/wurmple.geo.json": {
+      "sha256": "175ee344fd318758f635cdb04211742ce61caaee67a3cd72036ce4b94ce88210",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/models/0266_silcoon/silcoon.geo.json": {
+      "sha256": "baa16b81c5a100f6ec42f4017f6ccaa8b92396bf43d346e4e0fee8d65dfeb390",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/models/0267_beautifly/beautifly.geo.json": {
+      "sha256": "071032e7087aed43f2c59c4e801acc8c97aa5d3d3fd166b47792c966eee711df",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/models/0268_cascoon/cascoon.geo.json": {
+      "sha256": "6aa69acbddc5b3d7d1eb33e37567ddc7dcbca591aee158c2ad1a2cbec91de4fd",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/models/0269_dustox/dustox.geo.json": {
+      "sha256": "a251f747be9de1f035fd966ed9697a14d392d71c56c30d31e6b19ebc155b1572",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/models/0535_tympole/tympole.geo.json": {
+      "sha256": "e65faf4cf3120434056f0fe5722ba1245b2406f8912dff46c77185d02d0502a2",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/models/0536_palpitoad/palpitoad.geo.json": {
+      "sha256": "8e35fe7dc1f8ad90ba3498ed94a23209fcf59af29ea9d0c2919b9fb6ab23d8f8",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/models/0537_seismitoad/seismitoad.geo.json": {
+      "sha256": "6f747a5e0100c01493b23b5f64412ab949af769d174ed7c4599b26f65376a2c4",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/models/0625_bisharp/bisharp.geo.json": {
+      "sha256": "d3567161058effb79ca90250b10e4d91240e5c498a49bb471e574736ba40a8e0",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/models/0798_kartana/kartana.geo.json": {
+      "sha256": "05fae840f6970c9d13a86acbb98b9ba5723f533197d5c6c32f983f50e950e817",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/models/chiyu/chiyu.geo.json": {
+      "sha256": "61a78334edcc2bb07ac95e28d8802a92274fd54f14682dee7eed7b08bed59de2",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/models/cresselia/cresselia.geo.json": {
+      "sha256": "c31b040fa0ab6230c7749aa222b88e88acdd782234be2262330df9a9260bf980",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/models/heliolisk/heliolisk.geo.json": {
+      "sha256": "39d8e6ac663af4e3e77e43f985725129afa9409b0352a86b0bdb98a9ad26df94",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/models/helioptile/helioptile.geo.json": {
+      "sha256": "a294bcf783f3b209a74ad15d9dc2e11370ed8d6d995ff932a6be434d6fc2b79a",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/models/kingambit/kingambit.geo.json": {
+      "sha256": "6cf99b4396814cf004c191e3c59928782c3c9301bc110b1280db84a88ab522e4",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/models/pancham/pancham.geo.json": {
+      "sha256": "dc5faea4167ed879ea376be84c4fccbfec860acc3dac42f344007e49071d6e2f",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/models/pangoro/pangoro.geo.json": {
+      "sha256": "5b2671072124109b3881a5a4c8c6522d495bf24deb9b18bdbac71cfd3405181b",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/models/pawniward/pawniard.geo.json": {
+      "sha256": "65e794741f1103538c9f6ebc77b0f4c20c7467bdf44ddbd707b01a76801cea8c",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/models/rolycoly/rolycoly.geo.json": {
+      "sha256": "85b1d90163111b3114991b981b27122723a600e9869e86052f2008aea00c6a26",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/models/tinglu/tinglu.geo.json": {
+      "sha256": "31e45bbc658f71e1c7dd0be9bb58acab43335222d57b2b835dd4d427c3751b96",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/posers/0251_celebi/celebi.json": {
+      "sha256": "10531f557c1a3c1a9a248b46d19e4fafc666c979703b474c6c15e34b3c93205a",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/posers/0535_tympole/tympole.json": {
+      "sha256": "932bf36d4348d9cc0155b4450436398a9293671f6156002527fdcf2153027479",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/posers/0536_palpitoad/palpitoad.json": {
+      "sha256": "714e00aada03aa85af4133ac3c909b8bd912fa7ced8ae3d768248a97e69f6606",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/posers/0537_seismitoad/seismitoad.json": {
+      "sha256": "451dddce00d9d8b5c278c0f9f35d2341feb8400c1c7c75b8204bd666d6534506",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/posers/0625_bisharp/bisharp.json": {
+      "sha256": "f2f4a0725ccbdc2d738c1080a12b395ea0a3464fc9d92ca6e8c19e8b2f79c23e",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/posers/0798_kartana/kartana.json": {
+      "sha256": "f80842f52b464cafeef5b298c4910e85e6a8b5743b5dd1995090964749f4f6d3",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/posers/beautifly.json": {
+      "sha256": "79af8e98b44e670d31530475cef3dad09c04f36102fa0e630ffb28a11f1a1544",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/posers/cascoon.json": {
+      "sha256": "dffa2a4dcbd219d90861c6ca5955a69213e5ac731a1f8991018303f2c42ab9a6",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/posers/chiyu.json": {
+      "sha256": "78ea9cbfbab71093b857db61864ed6debf41f089eca56d41067deb739571fd77",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/posers/cresselia.json": {
+      "sha256": "dba4f7a7a6f84435ae4b125089ae913b83f3a805fc5fcdcbe9db40f732d85079",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/posers/dustox.json": {
+      "sha256": "cde9d77b4a1248ee7a80939d39f4b759620fcc80fb53ca68be5b25f994efb9ff",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/posers/heliolisk.json": {
+      "sha256": "0e01540648f0d2b3f008b7c5a60bc9344b14786ed36ef13b2d1813ef26a64c39",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/posers/helioptile.json": {
+      "sha256": "5c040510b5736f4f79b6792a6d48d9345475ebaa939ac9e29c852936880a79f3",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/posers/kingambit.json": {
+      "sha256": "613c944bea36d90d56498da4c59ae1905471bab90e3091c002b2ae221912ad45",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/posers/pancham.json": {
+      "sha256": "bddb8bfeb13691143dea4554072219e3f57983f36f12eb022c76b37a06ac88cc",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/posers/pangoro.json": {
+      "sha256": "41e3e2f3ca3021e8a1a9e0149c05bff57bcc11f7429c98c9e4c31c192777ed3d",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/posers/pawniard.json": {
+      "sha256": "bbf878e9491268ffb34a063bba5e836fa19dc70c8d0015ebbf1ab5a609014074",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/posers/rolycoly.json": {
+      "sha256": "b44dea08bf404f45143f32af1e7ed8feba3b34d08b93afff99b7fd9829d6e3e3",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/posers/silcoon.json": {
+      "sha256": "8422e089e6c35a26929665e97dc80faaed447e12bd7263e6de459970450f3a5a",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/posers/tinglu.json": {
+      "sha256": "54113dd2bbbcee12c0c9c1535150dbfee95dd7430aeac1aa8790b39b4cb2d7d9",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/posers/wurmple.json": {
+      "sha256": "abab74bb310efea359409e1bfa67de133fd3a4577ae93c038ada158dbf96e079",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/resolvers/0251_celebi/0_celebi_base.json": {
+      "sha256": "40c41ffc5873245d20a1dbfcc02aca390bc1103726b0370e569f12ac953412a6",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/resolvers/0265_wurmple/0_wurmple_base.json": {
+      "sha256": "3804bc517ae954e18c790f55a20215e30b1b13a6aa46f371e97227626e9e830c",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/resolvers/0266_silcoon/0_silcoon_base.json": {
+      "sha256": "eff943562fd82048da16694f08f35f4d7a1cde7760699e55d8b7225a7c34510a",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/resolvers/0267_beautifly/0_beautifly_base.json": {
+      "sha256": "dd770a41dfd6deb786a037458899f70f87c4689bacf4299576b2337e26cbffc8",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/resolvers/0268_cascoon/0_cascoon_base.json": {
+      "sha256": "a5d2c8abc53e29a9c480940f7b8cd964476f8bd933a3b32e589f9d7b8872e371",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/resolvers/0269_dustox/0_dustox_base.json": {
+      "sha256": "40073415c91d43d865cb030d0313b917654e4120548a9ba5b6a49da29f889b66",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/resolvers/0535_tympole/0_tympole.json": {
+      "sha256": "accaa9dab610c4ea39542830075b0d99d8ed1bc7d13c6fe2d66b080e496a17ea",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/resolvers/0536_palpitoad/0_palpitoad.json": {
+      "sha256": "cdd3cda4f70d791f19afc603ad2169050415905eb0336c7e7100fb59766447aa",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/resolvers/0537_seismitoad/0_seismitoad.json": {
+      "sha256": "2673009af2f905c7591e4919e1621a5f85188b2e0c9c8c7a6e74e2ac294da29b",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/resolvers/0625_bisharp/0_bisharp_base.json": {
+      "sha256": "16dc4b5b270013f971fbf89af7d4eff1d5d67b1b0bfba899e605153252b3aff0",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/resolvers/0798_kartana/0_kartana_base.json": {
+      "sha256": "6c76907fad8698609f65b64690b3876f9b794b95982e80798f6b55ce3037187c",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/resolvers/0983_kingambit/1_kingambit_base.json": {
+      "sha256": "d229d2da58c965f45f95ae974f6d107a8abe1c52c6dd80cd60b34f3cb7d7fc97",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/resolvers/0_pancham_base.json": {
+      "sha256": "19232d45fe1d5c49459de273c76faf7839475860510b92f8d9261ad3796ae764",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/resolvers/0_pangoro_base.json": {
+      "sha256": "bad7570a3948f096d1b9c98a0637e5a309b495d2849ed95ae2294cc7b25a908b",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/resolvers/0_pawniard_base.json": {
+      "sha256": "25c5aa41770db7f08121529f882867ee2e68aa6120335d58c976e6b6994d7fa8",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/resolvers/0_rolycoly_base.json": {
+      "sha256": "53010df597d65b7869623d3eae2d89be7096d9aec2f27f8480df874d8ff65218",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/resolvers/1_heliolisk_base.json": {
+      "sha256": "14d45e93e5a585f18fbc3b0c7dbf3ee601ce09edde58f42e84a8cfd69931ac2a",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/resolvers/1_helioptile_base.json": {
+      "sha256": "ab21e84d612f993088cb82dbcb0652bfb7b490e93739146b3b64c0ede5683f03",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/resolvers/chiyu/1_chiyu_base.json": {
+      "sha256": "94498308df01224513a9d36f5d5758136b429d715e0c5aa8a88603d05f40ae70",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/resolvers/cresselia/1_cresselia_base.json": {
+      "sha256": "738165247bf8d545f9c7878a6e8a1fe4b37a744438ba4755f4c008bb54e546c9",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/resolvers/tinglu/0_tinglu_base.json": {
+      "sha256": "2fde621cdffc68b9efadec6872f6ce97fbd7c073d1efdd06b10e461ce1f955e2",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/0251_celebi/celebi.png": {
+      "sha256": "f08ca22e1537f77008a0c2890da87fca01ad90259fd3e4c67da4e4ade403e27e",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/0251_celebi/celebi_shiny.png": {
+      "sha256": "6ee6a049e60f202537313a63bbcc569d1b2251bbd6f5fbebad1a0bead5f141d9",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/0265_wurmple/wurmple.png": {
+      "sha256": "8e2a9229aaae5aed91c11fcf03aa22661fa3d1f1a01b2288b2c1a619c2c0a058",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/0265_wurmple/wurmple_shiny.png": {
+      "sha256": "03c535c831b4054f25450276862612174b25fc733010eff7eef63484d9b8722f",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/0266_silcoon/silcoon.png": {
+      "sha256": "c601811665db9b2c5658aa5a49523ae6c7e73b4bc4b1cf8aaca6c916b2648bd2",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/0266_silcoon/silcoon_shiny.png": {
+      "sha256": "2abd38c6bc40c57dd37175bb708c760c8cd4d5fbc709c3e4501625b8a9e25f2d",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/0267_beautifly/beautifly.png": {
+      "sha256": "1799d8bb33cc6ef5c8cbabec8311d58cae3d2862dd6dfda6bb2c0d541d6d4f34",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/0267_beautifly/beautifly_shiny.png": {
+      "sha256": "0351a4f5f4df62fae2aa9e22ffcdc840b1fd9f79e1d379a1b3fb5f31c9f3aaf8",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/0268_cascoon/cascoon.png": {
+      "sha256": "0347bd83815c65e41c8c0e381b896c7abac060b066248de8e1f67491426a82b1",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/0268_cascoon/cascoon_shiny.png": {
+      "sha256": "a4d091892e2c9764091333b66069d8d391e6d6a1b056bf998dcb38e655729b0f",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/0269_dustox/dustox.png": {
+      "sha256": "2c5a29d5c930887b23fa7131e499d9308ef7bc21aef9bc0c741d27a732b035ba",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/0269_dustox/dustox_shiny.png": {
+      "sha256": "fdd99e01c908c3e732b7b5f2adf92d64416cc0dedbc237aff3efc5e45bba4a2e",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/0535_tympole/tympole.png": {
+      "sha256": "e15f669593d7a6e49d636e373eff0288d654dfe8450217c1b90efff408c2534e",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/0535_tympole/tympole_shiny.png": {
+      "sha256": "040908b751609ac3eb6e1c25d6238ea02af04d661f9faac562c3331e41e0b08f",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/0536_palpitoad/palpitoad.png": {
+      "sha256": "72f2d21f1ce99ed541a545dcf0002226e9796b36b1b33c8169567dff719ee8f0",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/0536_palpitoad/palpitoad_shiny.png": {
+      "sha256": "c330fe1b9a73d43ec3c73184de8751667a21c2e02cfbe319d389fc9a9668704e",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/0537_seismitoad/seismitoad.png": {
+      "sha256": "74a0b8047e63ec39bafa7c472330bddf2b8234797e6834c727efe7f2f675e10d",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/0537_seismitoad/seismitoad_shiny.png": {
+      "sha256": "2f5e3cde5c8e6d3c1969f16a3ba9427f910ab202cff14c8862c56012d1a9c2c5",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/0625_bisharp/bisharp.png": {
+      "sha256": "f27234dfb46b81b6644101d96a05acfd1f468d5e110f85939853e5996450f8da",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/0625_bisharp/bisharp_shiny.png": {
+      "sha256": "f1ac7da4329562178eba0ea10e870da719c0d09b0027328c3a7b7ccc8fbf112e",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/0798_kartana/kartana.png": {
+      "sha256": "69279002d87d7905920e650fc540e6087a2a39ae93b00b3efc4f416e5f441f32",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/0798_kartana/kartana_shiny.png": {
+      "sha256": "dafefc8bd8f33f8a986ecbc24bdc71989b0e078cb6c568e01284901124744b35",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/0983_kingambit/kingambit.png": {
+      "sha256": "c3a191890f9cce5fd79eaf9be20de25d793519f48a3e526303d58a34cbdd487e",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/0983_kingambit/kingambit_shiny.png": {
+      "sha256": "9637dd342d3756094ef873c5ab9b089eb7b6211f6a5a9039aacafcbf9266b0cd",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/1003_tinglu/tinglu.png": {
+      "sha256": "ba9d479c74864f7980266e5f2bf34767375b793780fa8394bc07008dfa2cc3e9",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/1003_tinglu/tinglu_shiny.png": {
+      "sha256": "ff3ce4299d5087b74f4eed82bd08f1dd761dfd01c4f715cf4e7f3d07661e3a63",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/chiyu/chiyu.png": {
+      "sha256": "075aaf94c1ae50e02aa7591d008eed82cea26a327e6d19b2b06d4f0a6dc3a169",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/chiyu/chiyu_emissive.png": {
+      "sha256": "c00f579e0cb9ee475165b9a722e5ca51d87badd9e8c1d30142cb9b5862109da4",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/chiyu/chiyu_shiny.png": {
+      "sha256": "cd71d7cd7ea52b691eec525e94d1ea2c5fa93ecba2118d5303bc6521d06ec9c6",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/chiyu/chiyu_shiny_emissive.png": {
+      "sha256": "77ae943b367f5a5cf00c1daff8fb008869cb3a207d92f91bfc9f6345c7bc2db5",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/cresselia/cresselia.png": {
+      "sha256": "32975257ca84876c49c5313192f2d48464d80008a9846200f1972e25246bde00",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/cresselia/cresselia_shiny.png": {
+      "sha256": "ecddc712d99c076c9aaccd9df37a429276c73913f69b8a1931cabba1ce785200",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/heliolisk/heliolisk.png": {
+      "sha256": "f9220f275e73266087031c4a28d352547c6e8fbf1cc0a06b90cfae298d166f15",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/heliolisk/heliolisk_shiny.png": {
+      "sha256": "555a83e444279cd42d9f51b40afdb292db6ddff2bd5b6684353a53564c6e7c2b",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/helioptile/helioptile.png": {
+      "sha256": "728816af75cf56f0aadbe3f222d9cc7607aa8b2783a60f3212db421e8c90b4fb",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/helioptile/helioptile_shiny.png": {
+      "sha256": "2cd2e20575df7abac93d0ab48255d448c8193aec42000465f7e726a097e74047",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/pancham/pancham.png": {
+      "sha256": "87f4b5dcc9fd320d72e68afebc81a52dcb2cf395076c293e61d7445b291e1247",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/pancham/pancham_shiny.png": {
+      "sha256": "c0679301e2747ed0ac575246870a0c81ba07b66550d45bac44ca123d827006b6",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/pangoro/pangoro.png": {
+      "sha256": "3a8f571c414895107a00d72ec27b1e05d7da9472fbb516d893de0973f9077278",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/pangoro/pangoro_shiny.png": {
+      "sha256": "f3efba9434af25db585dadab4c95aae416c42778ef8fc63ca98c8d3291ab4a25",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/pawniard/pawniard.png": {
+      "sha256": "bb4e7efba4ab5ee3bd56c4db15224b6fe54a434a6b1d842a5602266f6e199d11",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/pawniard/pawniard_shiny.png": {
+      "sha256": "d80466d929487f2212edf06128ec35ff657a0fa6bcdaca4212c17e72e11a084c",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/rolycoly/rolycoly.png": {
+      "sha256": "a822c644086fc0e7f8b2b91cd406704f8431be2644e7d14e58a371dd38fba34f",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/rolycoly/rolycoly_emissive.png": {
+      "sha256": "4eeecceec18b51ea04a2b70445daece4ab873a40fd1cc43a818b5990cd7c4614",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/rolycoly/rolycoly_emissive_shiny.png": {
+      "sha256": "4eeecceec18b51ea04a2b70445daece4ab873a40fd1cc43a818b5990cd7c4614",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobblemon/textures/pokemon/rolycoly/rolycoly_shiny.png": {
+      "sha256": "857ee85897126a56150a3b069c8d3ac48b42bcb59b2462c78cef1ee0bce38885",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMons_1.0.0.zip"
+    },
+    "assets/cobbleomega/sounds/voice/welcome.ogg": {
+      "sha256": "37cd71fa597328d8cfb59fcc402fbfbec20280634a8cb386515ccfae26867fc0",
+      "source": "C:\\Users\\grimm\\curseforge\\minecraft\\Instances\\cobbleomega FULL\\resourcepacks\\cobbleomegaMusic_1.0.1_Voices.zip"
+    },
+    "assets/cobbleomega/textures/pokemon/0658_greninja/naruto.png": {
+      "sha256": "3b68b1d8c6329706063ec98f3e8a1b4125d8b99305ae0ff16f5c169808ac34f3",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\cobblemonlegacy\\resourcepacks\\cobbleomega-Skins.zip"
+    },
+    "assets/cobbleomega/textures/pokemon/0658_greninja/naruto_shiny.png": {
+      "sha256": "9178ef5c6a50990ff7a470c347ec5886da4f57ff5c59e7571d733e72abb4b887",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\cobblemonlegacy\\resourcepacks\\cobbleomega-Skins.zip"
+    },
+    "assets/cobblemon/bedrock/pokemon/resolvers/0658_greninja/2_greninja_cosplay.json": {
+      "sha256": "e8ef44681740c61c52c81a3039dada54087ab7a444b61c5bb69584694014e24c",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\cobblemonlegacy\\resourcepacks\\cobbleomega-Skins.zip"
+    },
+    "assets/cobblecore/models/item/mayor_crown.json": {
+      "sha256": "87259f8409e9d4db4ee231434aac6a135b6ceee2c087be85783ea6ead52a9a64",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/rumor_chat.json": {
+      "sha256": "2e5af06785f9a4f68cf41696dafa01e5f8cb060bf1cff20c61f49431bc6be8b2",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobblecore/models/item/rumor_question.json": {
+      "sha256": "a1af913a01033092e8f66b10adcb968512ba888b7769ecc174d7ef42ace57947",
+      "source": "C:\\Users\\grimm\\OneDrive\\Desktop\\plugins\\CobbleTorneio\\resource-pack\\cobbleomegaResources_1.0.0"
+    },
+    "assets/cobbleomega/textures/brand/brand_icon.png": {
+      "sha256": "deced0e378789187a44a6ad6bd0ee7e95cb8b26d632ad8a73464cc8e7235070d",
+      "source": "cobbleomega"
+    }
+  }
+}

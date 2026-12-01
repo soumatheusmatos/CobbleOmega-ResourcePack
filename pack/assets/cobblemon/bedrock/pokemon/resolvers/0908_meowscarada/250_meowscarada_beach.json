@@ -1,0 +1,45 @@
+{
+  "species": "cobblemon:meowscarada",
+  "order": 250,
+  "variations": [
+    {
+      "aspects": [
+        "beach"
+      ],
+      "poser": "cobblemon:meowscarada_beach",
+      "model": "cobblemon:meowscarada_beach.geo",
+      "texture": "cobblemon:textures/pokemon/0908_meowscarada/meowscarada_beach.png",
+      "layers": [
+        {
+          "name": "transparecy",
+          "texture": "cobblemon:textures/pokemon/0908_meowscarada/meowscarada_beach_transparent.png",
+          "translucent": true,
+          "translucent_cull": true
+        },
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "beach",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/0908_meowscarada/meowscarada_beach_shiny.png",
+      "layers": [
+        {
+          "name": "transparecy",
+          "texture": "cobblemon:textures/pokemon/0908_meowscarada/meowscarada_beach_transparent.png",
+          "translucent": true,
+          "translucent_cull": true
+        },
+        {
+          "name": "alpha_eyes",
+          "enabled": false
+        }
+      ]
+    }
+  ]
+}

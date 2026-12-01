@@ -1,0 +1,9 @@
+{
+  "pokemon": ["garchomp"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:redstone",
+      "aspects": ["neoguardian"]
+    }
+  ]
+}

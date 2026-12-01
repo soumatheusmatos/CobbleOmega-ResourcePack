@@ -1,0 +1,34 @@
+{
+  "species": "cobblemon:ribombee",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "berserk"
+      ],
+      "poser": "cobblemon:puck_ribombee",
+      "model": "cobblemon:puck_ribombee.geo",
+      "texture": "cobblemon:textures/pokemon/puck_ribombee/puck_ribombee.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "berserk"
+      ],
+      "texture": "cobblemon:textures/pokemon/puck_ribombee/puck_ribombee_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "berserk"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/puck_ribombee/puck_ribombee_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "species": "cobblemon:cinderace",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "jjk"
+      ],
+      "poser": "cobblemon:gojo_cinderace",
+      "model": "cobblemon:gojo_cinderace.geo",
+      "texture": "cobblemon:textures/pokemon/gojo_cinderace/gojo_cinderace.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": false,
+          "texture": "cobblemon:textures/pokemon/gojo_cinderace/gojo_cinderace_emissive.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "jjk"
+      ],
+      "texture": "cobblemon:textures/pokemon/gojo_cinderace/gojo_cinderace_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": false,
+          "texture": "cobblemon:textures/pokemon/gojo_cinderace/gojo_cinderace_emissive.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "jjk"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/gojo_cinderace/gojo_cinderace_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

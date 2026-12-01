@@ -1,0 +1,9 @@
+{
+  "pokemon": ["togepi", "togetic", "togekiss"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:lucky_egg",
+      "aspects": ["easter"]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "species": "cobblemon:lucario",
+  "order": 3,
+  "variations": [
+    {
+      "aspects": [
+        "mega",
+        "dc"
+      ],
+      "model": "cobblemon:nightwing_lucario_mega.geo",
+      "poser": "cobblemon:nightwing_lucario_mega",
+      "texture": "cobblemon:textures/pokemon/nightwing_lucario/nightwing_lucario_mega.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "mega",
+        "shiny",
+        "dc"
+      ],
+      "model": "cobblemon:nightwing_lucario_mega.geo",
+      "texture": "cobblemon:textures/pokemon/nightwing_lucario/nightwing_lucario_mega_shiny.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "dc"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/nightwing_lucario/nightwing_lucario_mega_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

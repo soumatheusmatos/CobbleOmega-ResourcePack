@@ -1,0 +1,68 @@
+{
+  "portraitScale": 2.3,
+  "portraitTranslation": [
+    -0.85,
+    1.65,
+    0
+  ],
+  "profileScale": 0.65,
+  "profileTranslation": [
+    0.0,
+    0.76,
+    0
+  ],
+  "rootBone": "doom_rillaboom",
+  "animations": {
+    "cry": "q.bedrock_stateful('doom_rillaboom', 'cry')",
+    "woodhammer": "q.bedrock_primary('doom_rillaboom', 'sword', q.curve('symmetrical'))",
+    "grassyglide": "q.bedrock_primary('doom_rillaboom', 'sword', q.curve('symmetrical'))",
+    "fakeout": "q.bedrock_primary('doom_rillaboom', 'special', q.curve('symmetrical'))",
+    "uturn": "q.bedrock_primary('doom_rillaboom', 'special', q.curve('symmetrical'))",
+    "physical": "q.bedrock_primary('doom_rillaboom', 'physical', q.curve('symmetrical'))",
+    "special": "q.bedrock_primary('doom_rillaboom', 'special', q.curve('symmetrical'))"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": [
+        "STAND"
+      ],
+      "isBattle": true,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('doom_rillaboom', 'battle_idle')"
+      ],
+      "namedAnimations": {},
+      "quirks": [
+        "q.bedrock_quirk('doom_rillaboom', 'blink')"
+      ]
+    },
+    "standing": {
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "isBattle": false,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('doom_rillaboom', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('doom_rillaboom', 'blink')"
+      ]
+    },
+    "walking": {
+      "poseTypes": [
+        "WALK"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('doom_rillaboom', 'ground_walk')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('doom_rillaboom', 'blink')"
+      ]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "pokemon": ["tsareena","gardevoir","pheromosa"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:black_apricorn",
+      "aspects": ["wuwa"]
+    }
+  ]
+}

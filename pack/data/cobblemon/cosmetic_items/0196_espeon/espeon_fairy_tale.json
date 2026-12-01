@@ -1,0 +1,9 @@
+{
+  "pokemon": ["espeon"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:golden_apple",
+      "aspects": ["fairy_tale"]
+    }
+  ]
+}

@@ -1,0 +1,389 @@
+{
+  "species": "cobblemon:pikachu",
+  "order": 50,
+  "variations": [
+    {
+      "aspects": [
+        "maid_cafe"
+      ],
+      "model": "cobblemon:pikachu_maid.geo",
+      "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "maid_cafe"
+      ],
+      "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_shiny.png"
+    },
+    {
+      "aspects": [
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_emissive_base.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "maid_cafe",
+        "shiny"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_emissive_shiny.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "female",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_emissive_female.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "female",
+        "maid_cafe",
+        "shiny"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_emissive_shiny_female.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cosmetic_item-rage_candy_bar",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "name": "original",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_original_cosmetic_item-rage_candy_bar.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cosmetic_item-pewter_crunchies",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "name": "partner",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_partner_cosmetic_item-pewter_crunchies.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cosmetic_item-lava_cookie",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "name": "hoenn",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_hoenn_cosmetic_item-lava_cookie.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cosmetic_item-old_gateau",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "name": "sinnoh",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_sinnoh_cosmetic_item-old_gateau.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cosmetic_item-casteliacone",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "name": "unova",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_unova_cosmetic_item-casteliacone.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cosmetic_item-lumiose_galette",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "name": "kalos",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_kalos_cosmetic_item-lumiose_galette.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cosmetic_item-big_malasada",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "name": "alola",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_alola_cosmetic_item-big_malasada.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cosmetic_item-smoked_tail_curry",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "name": "world",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_world_cosmetic_item-smoked_tail_curry.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cosmetic_item-compass",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "name": "captain",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_captain_cosmetic_item-compass.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cosmetic_item-leather_helmet",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "name": "detective",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_detective_cosmetic_item-leather_helmet.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cosmetic_item-sinister_tea",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "name": "detective",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_detective_cosmetic_item-sinister_tea.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cosmetic_item-cocoa_beans",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "name": "detective",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_detective_cosmetic_item-cocoa_beans.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cosmetic_item-rage_candy_bar",
+        "female",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "name": "original",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_original_cosmetic_item-rage_candy_bar_female.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cosmetic_item-pewter_crunchies",
+        "female",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "name": "partner",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_partner_cosmetic_item-pewter_crunchies_female.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cosmetic_item-lava_cookie",
+        "female",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "name": "hoenn",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_hoenn_cosmetic_item-lava_cookie_female.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cosmetic_item-old_gateau",
+        "female",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "name": "sinnoh",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_sinnoh_cosmetic_item-old_gateau_female.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cosmetic_item-casteliacone",
+        "female",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "name": "unova",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_unova_cosmetic_item-casteliacone_female.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cosmetic_item-lumiose_galette",
+        "female",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "name": "kalos",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_kalos_cosmetic_item-lumiose_galette_female.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cosmetic_item-big_malasada",
+        "female",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "name": "alola",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_alola_cosmetic_item-big_malasada_female.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cosmetic_item-smoked_tail_curry",
+        "female",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "name": "world",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_world_cosmetic_item-smoked_tail_curry_female.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cosmetic_item-compass",
+        "female",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "name": "captain",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_captain_cosmetic_item-compass_female.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cosmetic_item-leather_helmet",
+        "female",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "name": "detective",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_detective_cosmetic_item-leather_helmet_female.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cosmetic_item-sinister_tea",
+        "female",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "name": "detective",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_detective_cosmetic_item-sinister_tea_female.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cosmetic_item-cocoa_beans",
+        "female",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "name": "detective",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_detective_cosmetic_item-cocoa_beans_female.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0025_pikachu/pikachu_maid_layer_alpha_eyes_alpha_eyes.png"
+        }
+      ]
+    }
+  ]
+}

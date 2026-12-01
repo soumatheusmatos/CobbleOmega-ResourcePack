@@ -1,0 +1,69 @@
+{
+  "portraitScale": 2.6,
+  "portraitTranslation": [
+    -0.15,
+    2.1,
+    0.0
+  ],
+  "profileScale": 0.65,
+  "profileTranslation": [
+    0.0,
+    0.76,
+    0.0
+  ],
+  "rootBone": "izanagi_gallade",
+  "animations": {
+    "faint": "q.bedrock_primary('izanagi_gallade', 'faint', q.curve('one'))",
+    "physical":"q.bedrock_primary ('izanagi_gallade', 'physical', q.curve('symmetrical_wide'))",
+    "special":"q.bedrock_primary ('izanagi_gallade', 'special', q.curve('symmetrical_wide'))"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": [
+        "STAND",
+        "WALK"
+      ],
+      "isBattle": true,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('izanagi_gallade', 'battle_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('izanagi_gallade', 'blink')"
+      ]
+    },
+    "standing": {
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "isBattle": false,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('izanagi_gallade', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('izanagi_gallade', 'blink')"
+      ]
+    },
+    "walking": {
+      "poseTypes": [
+        "WALK"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('izanagi_gallade', 'ground_walk')"
+      ]
+    },
+    "sleeping": {
+      "poseTypes": [
+        "SLEEP"
+      ],
+      "animations": [
+        "q.bedrock('izanagi_gallade', 'sleep')"
+      ]
+    }
+  }
+}

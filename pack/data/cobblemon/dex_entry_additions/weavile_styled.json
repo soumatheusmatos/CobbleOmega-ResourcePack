@@ -1,0 +1,9 @@
+{
+  "entryId": "cobblemon:weavile",
+  "forms": [
+    {
+      "displayForm": "Skier",
+      "unlockForms": ["Skier"]
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "entryId": "cobblemon:charizard",
+  "forms": [
+    {
+      "displayForm": "dexKnight",
+      "unlockForms": [ "dexKnight" ]
+    },
+    {
+      "displayForm": "dexKnightMegaX",
+      "unlockForms": [ "dexKnightMegaX" ]
+    },
+    {
+      "displayForm": "dexKnightMegaY",
+      "unlockForms": [ "dexKnightMegaY" ]
+    }
+  ]
+}

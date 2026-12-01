@@ -1,0 +1,39 @@
+{
+  "species": "cobblemon:gallade",
+  "order": 4,
+  "variations": [
+    {
+      "aspects": [
+        "slay",
+        "mega"
+      ],
+      "poser": "cobblemon:ironclad_gallade_mega",
+      "model": "cobblemon:ironclad_gallade_mega.geo",
+      "texture": "cobblemon:textures/pokemon/ironclad_gallade/ironclad_gallade_mega.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "slay",
+        "mega"
+      ],
+      "poser": "cobblemon:ironclad_gallade_mega",
+      "model": "cobblemon:ironclad_gallade_mega.geo",
+      "texture": "cobblemon:textures/pokemon/ironclad_gallade/ironclad_gallade_mega_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "slay"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/ironclad_gallade/ironclad_gallade_mega_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

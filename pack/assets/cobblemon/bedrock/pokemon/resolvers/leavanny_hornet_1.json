@@ -1,0 +1,42 @@
+{
+  "species": "cobblemon:leavanny",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "hollow"
+      ],
+      "poser": "cobblemon:hornet_leavanny",
+      "model": "cobblemon:hornet_leavanny.geo",
+      "texture": "cobblemon:textures/pokemon/hornet_leavanny/hornet_leavanny.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "hollow"
+      ],
+      "texture": "cobblemon:textures/pokemon/hornet_leavanny/hornet_leavanny_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/hornet_leavanny/hornet_leavanny_shiny.png",
+          "emissive": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "hollow"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/hornet_leavanny/hornet_leavanny_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

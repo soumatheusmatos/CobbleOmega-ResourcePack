@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:lucario",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["ash_ketchum_style"],
+      "model": "cobblemon:ash_lucario.geo",
+      "texture": "cobblemon:textures/pokemon/0448_lucario/ash_lucario.png"
+    },
+    {
+      "aspects": ["shiny", "ash_ketchum_style"],
+      "texture": "cobblemon:textures/pokemon/0448_lucario/ash_lucario_shiny.png"
+    }
+  ]
+}

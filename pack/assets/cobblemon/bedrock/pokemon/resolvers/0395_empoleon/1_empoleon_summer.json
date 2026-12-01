@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:empoleon",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["summer"],
+      "model": "cobblemon:empoleon_summer.geo",
+      "texture": "cobblemon:textures/pokemon/0395_empoleon/empoleon_summer.png"
+    },
+    {
+      "aspects": ["shiny", "summer"],
+      "texture": "cobblemon:textures/pokemon/0395_empoleon/empoleon_summer_shiny.png"
+    }
+  ]
+}

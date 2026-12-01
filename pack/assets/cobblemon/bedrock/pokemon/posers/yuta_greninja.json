@@ -1,0 +1,185 @@
+{
+    "head": "head",
+    "portraitScale": 1.5,
+    "portraitTranslation": [ 0, 1.15, 0 ],
+    "profileScale": 0.65,
+    "profileTranslation": [ 0.1, 0.77, 0 ],
+  "animations": {
+    "cry": "q.bedrock_stateful('yuta_greninja', 'cry')",
+	"faint": "q.bedrock_primary('yuta_greninja', 'faint', q.curve('one'))",
+	"recoil": "q.bedrock_stateful('yuta_greninja', 'recoil')",
+	"status": "q.bedrock_primary('yuta_greninja', 'status', q.curve('symmetrical_wide'))",
+  "physical": "q.bedrock_primary('yuta_greninja', 'physical', q.curve('symmetrical_wide'))",
+  "special": "q.bedrock_primary('yuta_greninja', 'physical', q.curve('symmetrical_wide'))"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": ["STAND", "WALK"],
+      "isBattle": true,
+      "animations": [
+        "q.look('head')",
+		"q.bedrock('yuta_greninja', 'battle_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('yuta_greninja', 'blink')"
+      ],
+	  "transformedParts": [
+         {
+           "part": "hand_shuriken_right",
+           "position": [0, 0, 0],
+           "rotation": [0, 0, 0],
+           "isVisible": false
+         },
+         {
+           "part": "hand_shuriken_left",
+           "position": [-0, 0, 0],
+           "rotation": [0, 0, 0],
+           "isVisible": false
+         },
+         {
+           "part": "sword2",
+           "position": [-0, 0, 0],
+           "rotation": [0, 0, 0],
+           "isVisible": true
+         }
+
+        ]
+    },
+    "standing": {
+      "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
+      "isBattle": false,
+      "animations": [
+        "q.look('head')",
+		"q.bedrock('yuta_greninja', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('yuta_greninja', 'blink')"
+      ],
+	  "transformedParts": [
+         {
+           "part": "hand_shuriken_right",
+           "position": [0, 0, 0],
+           "rotation": [0, 0, 0],
+           "isVisible": false
+         },
+         {
+           "part": "hand_shuriken_left",
+           "position": [-0, 0, 0],
+           "rotation": [0, 0, 0],
+           "isVisible": false
+         },
+         {
+           "part": "sword2",
+           "position": [-0, 0, 0],
+           "rotation": [0, 0, 0],
+           "isVisible": false
+         }
+        ]
+    },
+    "walking": {
+      "poseTypes": ["WALK"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('yuta_greninja', 'ground_walk')"
+      ],
+	  "transformedParts": [
+         {
+           "part": "hand_shuriken_right",
+           "position": [0, 0, 0],
+           "rotation": [0, 0, 0],
+           "isVisible": false
+         },
+         {
+           "part": "hand_shuriken_left",
+           "position": [-0, 0, 0],
+           "rotation": [0, 0, 0],
+           "isVisible": false
+         },
+         {
+           "part": "sword2",
+           "position": [-0, 0, 0],
+           "rotation": [0, 0, 0],
+           "isVisible": false
+         }
+        ]
+    },
+    "float": {
+      "poseTypes": ["FLOAT"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('yuta_greninja', 'water_idle')"
+      ],
+	  "transformedParts": [
+         {
+           "part": "hand_shuriken_right",
+           "position": [0, 0, 0],
+           "rotation": [0, 0, 0],
+           "isVisible": false
+         },
+         {
+           "part": "hand_shuriken_left",
+           "position": [-0, 0, 0],
+           "rotation": [0, 0, 0],
+           "isVisible": false
+         },
+         {
+           "part": "sword2",
+           "position": [-0, 0, 0],
+           "rotation": [0, 0, 0],
+           "isVisible": false
+         }
+        ]
+    },
+    "swim": {
+      "poseTypes": ["SWIM"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('yuta_greninja', 'water_swim')"
+      ],
+	  "transformedParts": [
+         {
+           "part": "hand_shuriken_right",
+           "position": [0, 0, 0],
+           "rotation": [0, 0, 0],
+           "isVisible": false
+         },
+         {
+           "part": "hand_shuriken_left",
+           "position": [-0, 0, 0],
+           "rotation": [0, 0, 0],
+           "isVisible": false
+         },
+         {
+           "part": "sword2",
+           "position": [-0, 0, 0],
+           "rotation": [0, 0, 0],
+           "isVisible": false
+         }
+        ]
+    },
+	"sleep": {
+      "poseTypes": ["SLEEP"],
+      "animations": ["q.bedrock('yuta_greninja', 'sleep')"],
+	  "transformedParts": [
+         {
+           "part": "hand_shuriken_right",
+           "position": [0, 0, 0],
+           "rotation": [0, 0, 0],
+           "isVisible": false
+         },
+         {
+           "part": "hand_shuriken_left",
+           "position": [-0, 0, 0],
+           "rotation": [0, 0, 0],
+           "isVisible": false
+         },
+         {
+           "part": "sword2",
+           "position": [-0, 0, 0],
+           "rotation": [0, 0, 0],
+           "isVisible": false
+         }
+        ]
+    }
+  }
+}

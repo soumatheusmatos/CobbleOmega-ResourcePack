@@ -1,0 +1,86 @@
+{
+ "credit": "cobbleomega - CobbleItems",
+ "texture_size": [
+  64,
+  64
+ ],
+ "textures": {
+  "0": "cobbleitems:item/cosmetic/palkia/pal_rifts",
+  "particle": "cobbleitems:item/cosmetic/palkia/pal_rifts"
+ },
+ "elements": [
+  {
+   "from": [
+    10.0,
+    -4.0,
+    13.0
+   ],
+   "to": [
+    14.0,
+    10.0,
+    13.0
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.0,
+      0.0,
+      3.0,
+      10.5
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      3.0,
+      0.0,
+      6.0,
+      10.5
+     ],
+     "texture": "#0"
+    }
+   }
+  },
+  {
+   "from": [
+    2.0,
+    -2.0,
+    13.5
+   ],
+   "to": [
+    6.0,
+    8.0,
+    13.5
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      6.0,
+      0.0,
+      9.0,
+      7.5
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      9.0,
+      0.0,
+      12.0,
+      7.5
+     ],
+     "texture": "#0"
+    }
+   }
+  }
+ ],
+ "display": {
+  "fixed": {
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  }
+ }
+}

@@ -1,0 +1,9 @@
+{
+  "entryId": "cobblemon:grumpig",
+  "forms": [
+    {
+      "displayForm": "Legend",
+      "unlockForms": ["Legend"]
+    }
+  ]
+}

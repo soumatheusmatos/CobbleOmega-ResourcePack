@@ -1,0 +1,50 @@
+{
+  "species": "cobblemon:beartic",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [
+        "sololeveling"
+      ],
+      "poser": "cobblemon:beartic",
+      "model": "cobblemon:tank_beartic.geo",
+      "texture": "cobblemon:textures/pokemon/tank_beartic/tank_beartic.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/tank_beartic/tank_beartic.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "sololeveling"
+      ],
+      "texture": "cobblemon:textures/pokemon/tank_beartic/tank_beartic_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/tank_beartic/tank_beartic_shiny.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "sololeveling"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/tank_beartic/tank_beartic_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "pokemon": ["haxorus"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:skeleton_skull",
+      "aspects": ["reaper"]
+    }
+  ]
+}

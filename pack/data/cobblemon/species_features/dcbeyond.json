@@ -1,0 +1,6 @@
+{
+  "keys": [ "dcbeyond" ],
+  "type": "flag",
+  "isAspect": true,
+  "default": false
+}

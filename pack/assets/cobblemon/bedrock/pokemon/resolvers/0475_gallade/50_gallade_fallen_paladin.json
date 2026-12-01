@@ -1,0 +1,33 @@
+{
+  "species": "cobblemon:gallade",
+  "order": 50,
+  "variations": [
+    {
+      "aspects": [
+        "fallen_paladin"
+      ],
+      "model": "cobblemon:gallade_fallen_paladin.geo",
+      "texture": "cobblemon:textures/pokemon/0475_gallade/gallade_fallen_paladin.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "fallen_paladin"
+      ],
+      "texture": "cobblemon:textures/pokemon/0475_gallade/gallade_fallen_paladin_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "fallen_paladin"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0475_gallade/gallade_fallen_paladin_layer_alpha_eyes_alpha_eyes.png"
+        }
+      ]
+    }
+  ]
+}

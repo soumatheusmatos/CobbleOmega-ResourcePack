@@ -1,0 +1,9 @@
+{
+  "pokemon": ["meloetta"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:cyan_wool",
+      "aspects": ["vocaloid"]
+    }
+  ]
+}

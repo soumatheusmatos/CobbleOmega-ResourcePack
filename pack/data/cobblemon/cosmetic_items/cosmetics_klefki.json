@@ -1,0 +1,13 @@
+{
+  "pokemon": [
+    "klefki"
+  ],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:string",
+      "aspects": [
+        "dream"
+      ]
+    }
+  ]
+}

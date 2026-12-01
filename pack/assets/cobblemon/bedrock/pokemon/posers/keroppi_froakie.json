@@ -1,0 +1,47 @@
+{
+  "portraitScale": 2,
+  "portraitTranslation": [-0.16, -0.8, 0],
+  "profileScale": 0.96,
+  "profileTranslation": [0, 0.32, 0],
+  "rootBone": "froakie",
+  "animations": {
+    "faint": "q.bedrock_primary('keroppi_froakie', 'faint', q.curve('one'))",
+    "cry": "q.bedrock_stateful('keroppi_froakie', 'cry')"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "animations": ["q.look('head')", "q.bedrock('keroppi_froakie', 'battle_idle')"],
+      "quirks": ["q.bedrock_quirk('keroppi_froakie', 'blink')"]
+    },
+    "standing": {
+      "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
+      "isBattle": false,
+      "animations": ["q.look('head')", "q.bedrock('keroppi_froakie', 'ground_idle')"],
+      "quirks": ["q.bedrock_quirk('keroppi_froakie', 'blink')"]
+    },
+    "walking": {
+      "poseTypes": ["WALK"],
+      "animations": ["q.look('head')", "q.bedrock('keroppi_froakie', 'ground_walk')"],
+      "quirks": ["q.bedrock_quirk('keroppi_froakie', 'blink')"]
+    },
+    "float": {
+      "poseTypes": ["FLOAT"],
+      "animations": ["q.look('head')", "q.bedrock('keroppi_froakie', 'water_idle')"],
+      "quirks": ["q.bedrock_quirk('keroppi_froakie', 'blink')"]
+    },
+    "swim": {
+      "poseTypes": ["SWIM"],
+      "animations": ["q.look('head')", "q.bedrock('keroppi_froakie', 'water_swim')"],
+      "quirks": ["q.bedrock_quirk('keroppi_froakie', 'blink')"]
+    },
+    "sleep": {
+      "poseTypes": ["SLEEP"],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('keroppi_froakie', 'cry')"
+      },
+      "animations": ["q.bedrock('keroppi_froakie', 'sleep')"]
+    }
+  }
+}

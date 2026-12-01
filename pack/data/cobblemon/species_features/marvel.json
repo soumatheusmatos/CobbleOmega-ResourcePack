@@ -1,0 +1,6 @@
+{
+  "keys": [ "marvel" ],
+  "type": "flag",
+  "isAspect": true,
+  "default": false
+}

@@ -1,0 +1,9 @@
+{
+  "pokemon": ["krookodile"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:clay_ball",
+      "aspects": ["lethal_league_style"]
+    }
+  ]
+}

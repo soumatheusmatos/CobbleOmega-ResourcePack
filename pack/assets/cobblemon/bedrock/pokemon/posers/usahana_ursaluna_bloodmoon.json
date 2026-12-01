@@ -1,0 +1,58 @@
+{
+  "head": "head",
+  "portraitScale": 0.8,
+  "portraitTranslation": [
+    -0.7,
+    2.0,
+    0
+  ],
+  "profileScale": 0.45,
+  "profileTranslation": [
+    0,
+    1.1,
+    0
+  ],
+  "poses": {
+    "standing": {
+      "poseName": "standing",
+      "transformTicks": 10,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "animations": [
+        "look",
+        "bedrock(usahana_ursaluna_bloodmoon, ground_idle)"
+      ],
+      "quirks": [
+        {
+          "name": "blink",
+          "animations": [
+            "bedrock(usahana_ursaluna_bloodmoon, blink)"
+          ]
+        }
+      ]
+    },
+    "walking": {
+      "poseName": "walking",
+      "transformTicks": 10,
+      "poseTypes": [
+        "WALK"
+      ],
+      "animations": [
+        "look",
+        "bedrock(usahana_ursaluna_bloodmoon, ground_walk)"
+      ],
+      "quirks": [
+        {
+          "name": "blink",
+          "animations": [
+            "bedrock(usahana_ursaluna_bloodmoon, blink)"
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "target": "cobblemon:blissey",
+  "forms": [
+    {
+      "name": "Easter",
+      "aspects": [ "easter" ]
+    }
+  ]
+}

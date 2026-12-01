@@ -1,0 +1,18 @@
+{
+  "species": "cobblemon:krookodile",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["piece"],
+      "model": "cobblemon:krookodile_gym.geo",
+      "poser": "cobblemon:krookodile",
+      "texture": "cobblemon:textures/pokemon/0553_krookodile/krookodile_gym.png",
+      "layers": []
+    },
+        {
+      "aspects": ["piece","shiny"],
+      "texture": "cobblemon:textures/pokemon/0553_krookodile/krookodile_gym_shiny.png",
+      "layers": []
+    }
+  ]
+}

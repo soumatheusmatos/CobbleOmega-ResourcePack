@@ -1,0 +1,9 @@
+{
+  "pokemon": ["croconaw"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:spyglass",
+      "aspects": ["rowdy_crew"]
+    }
+  ]
+}

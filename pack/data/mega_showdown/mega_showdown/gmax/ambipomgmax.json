@@ -1,0 +1,9 @@
+{
+  "showdown_id": "ambipom",
+  "pokemon_showdown_id": "ambipom",
+  "gmax_move": "gmaxhydrosnipe",
+  "aspect_conditions": {
+    "apply_aspects": ["dynamax_form=gmax"],
+    "revert_aspects": ["dynamax_form=none"]
+  }
+}

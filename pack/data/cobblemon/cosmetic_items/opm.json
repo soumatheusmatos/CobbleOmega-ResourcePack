@@ -1,0 +1,9 @@
+{
+  "pokemon": ["infernape","gardevoir","scizor"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:punching_glove",
+      "aspects": ["opm"]
+    }
+  ]
+}

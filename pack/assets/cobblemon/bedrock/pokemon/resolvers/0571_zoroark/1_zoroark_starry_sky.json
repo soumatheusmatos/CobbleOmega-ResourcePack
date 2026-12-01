@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:zoroark",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["starry_sky_style"],
+      "model": "cobblemon:zoroark_starry_sky.geo",
+      "texture": "cobblemon:textures/pokemon/0571_zoroark/zoroark_starry_sky.png"
+    },
+    {
+      "aspects": ["shiny", "starry_sky_style"],
+      "texture": "cobblemon:textures/pokemon/0571_zoroark/zoroark_starry_sky_shiny.png"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "entryId": "cobblemon:eevee",
+  "forms": [
+    {
+      "displayForm": "Valentines",
+      "unlockForms": ["Valentines"]
+    }
+  ]
+}

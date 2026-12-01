@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:timburr",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "jojo"
+      ],
+      "poser": "cobblemon:tuskact1_timburr",
+      "model": "cobblemon:tuskact1_timburr.geo",
+      "texture": "cobblemon:textures/pokemon/tuskact1_timburr/tuskact1_timburr.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "jojo"
+      ],
+      "texture": "cobblemon:textures/pokemon/tuskact1_timburr/tuskact1_timburr_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "jojo"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/tuskact1_timburr/tuskact1_timburr_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

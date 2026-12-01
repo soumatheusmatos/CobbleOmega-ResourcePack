@@ -1,0 +1,9 @@
+{
+  "pokemon": ["munchlax"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:melon_slice",
+      "aspects": ["beach"]
+    }
+  ]
+}

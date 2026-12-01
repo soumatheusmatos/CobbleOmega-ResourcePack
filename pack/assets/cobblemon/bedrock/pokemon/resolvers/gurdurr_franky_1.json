@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:gurdurr",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "op"
+      ],
+      "poser": "cobblemon:gurdurr",
+      "model": "cobblemon:franky_gurdurr.geo",
+      "texture": "cobblemon:textures/pokemon/franky_gurdurr/franky_gurdurr.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "op"
+      ],
+      "texture": "cobblemon:textures/pokemon/franky_gurdurr/franky_gurdurr_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "op"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/franky_gurdurr/franky_gurdurr_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

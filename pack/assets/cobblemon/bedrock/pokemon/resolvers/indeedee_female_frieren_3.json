@@ -1,0 +1,36 @@
+{
+  "species": "cobblemon:indeedee",
+  "order": 3,
+  "variations": [
+    {
+      "aspects": [
+        "female",
+        "frieren"
+      ],
+      "poser": "cobblemon:frieren_indeedee_f",
+      "model": "cobblemon:frieren_indeedee_f.geo",
+      "texture": "cobblemon:textures/pokemon/frieren_indeedee/frieren_indeedee_f.png"
+    },
+    {
+      "aspects": [
+        "female",
+        "shiny",
+        "frieren"
+      ],
+      "texture": "cobblemon:textures/pokemon/frieren_indeedee/frieren_indeedee_f_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "frieren"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/frieren_indeedee/frieren_indeedee_f_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "entryId": "cobblemon:cinderace",
+  "forms": [
+    {
+      "displayForm": "Captain",
+      "unlockForms": [ "Captain" ]
+    },
+    {
+      "displayForm": "Pastel",
+      "unlockForms": [ "Pastel" ]
+    }
+  ]
+}

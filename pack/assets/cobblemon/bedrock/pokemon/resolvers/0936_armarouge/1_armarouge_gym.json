@@ -1,0 +1,30 @@
+{
+  "species": "cobblemon:armarouge",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["clean"],
+      "model": "cobblemon:armarouge.geo",
+      "poser": "cobblemon:armarouge",
+      "texture": "cobblemon:textures/pokemon/0936_armarouge/armarouge_gym.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0936_armarouge/armarouge_emissive_gym.png"
+        }
+            ]
+    },
+        {
+      "aspects": ["clean","shiny"],
+      "texture": "cobblemon:textures/pokemon/0936_armarouge/armarouge_shiny_gym.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0936_armarouge/armarouge_shiny_emissive_gym.png"
+        }
+            ]
+    }
+  ]
+}

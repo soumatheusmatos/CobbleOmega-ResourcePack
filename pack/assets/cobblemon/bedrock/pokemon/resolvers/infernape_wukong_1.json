@@ -1,0 +1,50 @@
+{
+  "species": "cobblemon:infernape",
+  "order": 2,
+  "variations": [
+    {
+      "aspects": [
+        "wukong"
+      ],
+      "poser": "cobblemon:wukong_infernape",
+      "model": "cobblemon:wukong_infernape.geo",
+      "texture": "cobblemon:textures/pokemon/wukong_infernape/wukong_infernape.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/wukong_infernape/wukong_infernape_emissive.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "wukong"
+      ],
+      "texture": "cobblemon:textures/pokemon/wukong_infernape/wukong_infernape_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/wukong_infernape/wukong_infernape_emissive.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "wukong"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/wukong_infernape/wukong_infernape_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

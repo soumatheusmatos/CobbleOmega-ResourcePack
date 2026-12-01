@@ -1,0 +1,21 @@
+{
+  "pokemon": ["mew"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:iron_helmet",
+      "aspects": ["armored"]
+    },
+    {
+      "consumedItem": "minecraft:iron_chestplate",
+      "aspects": ["armored"]
+    },
+    {
+      "consumedItem": "minecraft:iron_leggings",
+      "aspects": ["armored"]
+    },
+    {
+      "consumedItem": "minecraft:iron_boots",
+      "aspects": ["armored"]
+    }
+  ]
+}

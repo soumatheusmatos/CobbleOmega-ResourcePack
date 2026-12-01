@@ -1,0 +1,14 @@
+{
+  "entryId": "cobblemon:ninetales",
+  "forms": [
+    {
+      "displayForm": "Aurora",
+      "unlockForms": [ "Aurora" ]
+    },
+
+    {
+      "displayForm": "Holiday",
+      "unlockForms": ["Holiday"]
+    }
+  ]
+}

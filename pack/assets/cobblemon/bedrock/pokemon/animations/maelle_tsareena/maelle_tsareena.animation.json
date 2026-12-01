@@ -1,0 +1,82 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.maelle_tsareena.ground_idle": {
+			"loop": true,
+			"bones": {
+				"hair_middle3": {
+					"rotation": [-7.5, 0, 0]
+				},
+				"hair_left3": {
+					"rotation": [-7.5, 0, 0]
+				},
+				"arm_right": {
+					"rotation": [30, -35, -35]
+				},
+				"arm_right2": {
+					"rotation": [0, -80, 0]
+				},
+				"hand_right": {
+					"rotation": [0, 0, -40]
+				},
+				"arm_left": {
+					"rotation": [20, 35, 45]
+				},
+				"arm_left2": {
+					"rotation": [0, 75, 0]
+				},
+				"hand_left": {
+					"rotation": [0, 0, 40]
+				}
+			}
+		},
+		"animation.maelle_tsareena.battle_idle": {
+			"loop": true,
+			"bones": {
+				"hair_middle3": {
+					"rotation": [-7.5, 0, 0]
+				},
+				"hair_left3": {
+					"rotation": [-7.5, 0, 0]
+				},
+				"arm_right": {
+					"rotation": [31.82082, -41.55587, -33.89969]
+				},
+				"arm_right2": {
+					"rotation": [-110.50566, -60.77884, 19.83062]
+				},
+				"hand_right": {
+					"rotation": [17.58835, 15.11487, -61.16973]
+				},
+				"arm_left": {
+					"rotation": [20.91785, -37.93114, 16.72679]
+				},
+				"arm_left2": {
+					"rotation": [52.03102, -4.98623, 109.8584]
+				},
+				"hand_left": {
+					"rotation": [0, 0, 40]
+				}
+			}
+		},
+		"animation.maelle_tsareena.blink": {
+			"animation_length": 0.1667,
+			"bones": {
+				"eyelid_right": {
+					"position": {
+						"0.0": [0, 0, -0.1],
+						"0.125": [0, 0, -0.1],
+						"0.1667": [0, 0, 0]
+					}
+				},
+				"eyelid_left": {
+					"position": {
+						"0.0": [0, 0, -0.1],
+						"0.125": [0, 0, -0.1],
+						"0.1667": [0, 0, 0]
+					}
+				}
+			}
+		}
+	}
+}

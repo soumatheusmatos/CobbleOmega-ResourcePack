@@ -1,0 +1,31 @@
+{
+  "species": "cobblemon:charmeleon",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["super"],
+      "model": "cobblemon:charmeleon_super.geo",
+      "texture": "cobblemon:textures/pokemon/0005_charmeleon/charmeleon_super.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0005_charmeleon/charmeleon_super_emissive.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": ["shiny", "super"],
+      "texture": "cobblemon:textures/pokemon/0005_charmeleon/charmeleon_super_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0005_charmeleon/charmeleon_super_emissive.png",
+          "translucent": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:zoroark",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["summer"],
+      "model": "cobblemon:zoroark_summer.geo",
+      "texture": "cobblemon:textures/pokemon/0571_zoroark/zoroark_summer.png"
+    },
+    {
+      "aspects": ["shiny", "summer"],
+      "texture": "cobblemon:textures/pokemon/0571_zoroark/zoroark_summer_shiny.png"
+    }
+  ]
+}

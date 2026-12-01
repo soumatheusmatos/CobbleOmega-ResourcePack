@@ -1,0 +1,13 @@
+{
+  "pokemon": [
+    "qwilfish", "overqwil"
+  ],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:focus_band",
+      "aspects": [
+        "shogun"
+      ]
+    }
+  ]
+}

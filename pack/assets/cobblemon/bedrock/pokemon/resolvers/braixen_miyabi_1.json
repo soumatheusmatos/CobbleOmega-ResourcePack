@@ -1,0 +1,52 @@
+{
+  "species": "cobblemon:braixen",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "zzz"
+      ],
+      "poser": "cobblemon:miyabi_braixen",
+      "model": "cobblemon:miyabi_braixen.geo",
+      "texture": "cobblemon:textures/pokemon/miyabi_braixen/miyabi_braixen.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/miyabi_braixen/miyabi_braixen_emissive.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "zzz"
+      ],
+      "poser": "cobblemon:miyabi_braixen",
+      "texture": "cobblemon:textures/pokemon/miyabi_braixen/miyabi_braixen_shiny.png",
+      "model": "cobblemon:miyabi_braixen.geo",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/miyabi_braixen/miyabi_braixen_emissive.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "zzz"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/miyabi_braixen/miyabi_braixen_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

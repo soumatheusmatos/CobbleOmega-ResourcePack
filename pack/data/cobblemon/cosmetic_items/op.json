@@ -1,0 +1,10 @@
+{
+  "pokemon": ["aipom","ambipom","grovyle"
+  , "sceptile", "steenee","tsareena", "blaziken","gardevoir","heracross","gurdurr","conkeldurr","blacephalon","blastoise","stantler","wyrdeer", "wailord"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:wheat",
+      "aspects": ["op"]
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "head": "head",
+  "portraitScale": 2,
+  "portraitTranslation": [ 0, 0.4, 0],
+  "profileScale": 0.75,
+  "profileTranslation": [ 0, 0.65, 0],
+  "rootBone": "zoroark_hisuian",
+  "animations": {
+	"cry": "q.bedrock_stateful('zoroark_hisuian_mage', 'cry')"
+  },
+  "poses": {
+	"battle-idle":{
+	  "poseName": "battle-idle",
+      "transformTicks": 10,
+      "poseTypes": [
+		"STAND"
+	  ],
+	  "isBattle": true,
+	  "animations": [
+		"bedrock(zoroark_hisuian_mage, battle_idle)"
+    ],
+	  "quirks":[
+	  {
+		  "name": "blink",
+          "animations": ["bedrock(zoroark_hisuian_mage, blink)"]
+	  }
+	  ]
+	},
+    "standing": {
+      "poseName": "standing",
+      "transformTicks": 10,
+      "poseTypes": [
+        "STAND",
+        "PORTRAIT",
+		"PROFILE",
+		"NONE"
+      ],
+	  "isBattle": false,
+      "animations": [
+		"look",
+        "bedrock(zoroark_hisuian_mage, ground_idle)"
+      ],  
+	  "quirks": [
+          {
+            "name": "blink",
+            "animations": ["bedrock(zoroark_hisuian_mage, blink)"]
+          }
+	  ]
+  },
+  	 "walking": {
+      "poseName": "walking",
+      "transformTicks": 10,
+      "poseTypes": [
+        "WALK"
+      ],
+      "animations": [
+	  	"look",
+        "bedrock(zoroark_hisuian_mage, ground_walk)"
+      ],  
+	  "quirks": [
+          {
+            "name": "blink",
+            "animations": ["bedrock(zoroark_hisuian_mage, blink)"]
+          }
+	  ]
+    }
+}
+}

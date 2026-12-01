@@ -1,0 +1,8 @@
+{
+  "keys": [
+    "maid_cafe"
+  ],
+  "type": "flag",
+  "isAspect": true,
+  "default": false
+}

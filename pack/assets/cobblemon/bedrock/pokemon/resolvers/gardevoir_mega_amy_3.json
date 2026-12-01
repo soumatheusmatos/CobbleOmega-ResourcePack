@@ -1,0 +1,39 @@
+{
+  "species": "cobblemon:gardevoir",
+  "order": 3,
+  "variations": [
+    {
+      "aspects": [
+        "mega",
+        "sonic"
+      ],
+      "poser": "cobblemon:amy_gardevoir",
+      "model": "cobblemon:amy_gardevoir_mega.geo",
+      "texture": "cobblemon:textures/pokemon/amy_gardevoir/amy_gardevoir_mega.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "mega",
+        "shiny",
+        "sonic"
+      ],
+      "poser": "cobblemon:amy_gardevoir",
+      "model": "cobblemon:amy_gardevoir_mega.geo",
+      "texture": "cobblemon:textures/pokemon/amy_gardevoir/amy_gardevoir_mega_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "sonic"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/amy_gardevoir/amy_gardevoir_mega_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

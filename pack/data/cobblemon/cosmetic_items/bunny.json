@@ -1,0 +1,9 @@
+{
+  "pokemon": ["gardevoir","pheromosa"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:rabbit_foot",
+      "aspects": ["bunny"]
+    }
+  ]
+}

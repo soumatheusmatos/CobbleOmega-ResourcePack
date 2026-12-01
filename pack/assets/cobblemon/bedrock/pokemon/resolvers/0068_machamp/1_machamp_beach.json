@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:machamp",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["beach"],
+      "model": "cobblemon:machamp_beach.geo",
+      "texture": "cobblemon:textures/pokemon/0068_machamp/machamp_beach.png"
+    },
+    {
+      "aspects": ["shiny", "beach"],
+      "texture": "cobblemon:textures/pokemon/0068_machamp/machamp_beach_shiny.png"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:electivire",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["new_years"],
+      "model": "cobblemon:electivire_new_years.geo",
+      "texture": "cobblemon:textures/pokemon/0466_electivire/electivire_new_years.png"
+    },
+    {
+      "aspects": ["shiny", "new_years"],
+      "texture": "cobblemon:textures/pokemon/0466_electivire/electivire_new_years_shiny.png"
+    }
+  ]
+}

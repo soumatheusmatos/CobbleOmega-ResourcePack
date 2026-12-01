@@ -1,0 +1,17 @@
+{
+  "species": "cobblemon:smeargle",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["apron"],
+      "model": "cobblemon:smeargle_apron.geo",
+      "texture": "cobblemon:textures/pokemon/0235_smeargle/smeargle_apron.png",
+      "layers": []
+    },
+        {
+      "aspects": ["apron","shiny"],
+      "texture": "cobblemon:textures/pokemon/0235_smeargle/smeargle_apron_shiny.png",
+      "layers": []
+    }
+  ]
+}

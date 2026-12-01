@@ -1,0 +1,24 @@
+{
+  "species": "cobblemon:floatzel",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["sailor"],
+      "model": "cobblemon:floatzel_sailor_male.geo",
+      "texture": "cobblemon:textures/pokemon/0419_floatzel/floatzel_sailor.png"
+    },
+    {
+      "aspects": ["shiny", "sailor"],
+      "texture": "cobblemon:textures/pokemon/0419_floatzel/floatzel_sailor_shiny.png"
+    },
+    {
+      "aspects": ["female", "sailor"],
+      "model": "cobblemon:floatzel_sailor_female.geo",
+      "texture": "cobblemon:textures/pokemon/0419_floatzel/floatzel_sailor_female.png"
+    },
+    {
+      "aspects": ["female", "shiny", "sailor"],
+      "texture": "cobblemon:textures/pokemon/0419_floatzel/floatzel_sailor_female_shiny.png"
+    }
+  ]
+}

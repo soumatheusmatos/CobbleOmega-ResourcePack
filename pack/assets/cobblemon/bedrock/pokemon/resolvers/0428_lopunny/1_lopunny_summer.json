@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:lopunny",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["summer"],
+      "model": "cobblemon:lopunny_summer.geo",
+      "texture": "cobblemon:textures/pokemon/0428_lopunny/lopunny_summer.png"
+    },
+    {
+      "aspects": ["shiny", "summer"],
+      "texture": "cobblemon:textures/pokemon/0428_lopunny/lopunny_summer_shiny.png"
+    }
+  ]
+}

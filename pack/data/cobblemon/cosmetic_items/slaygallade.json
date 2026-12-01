@@ -1,0 +1,9 @@
+{
+  "pokemon": ["gallade"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:iron_sword",
+      "aspects": ["slay"]
+    }
+  ]
+}

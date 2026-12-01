@@ -1,0 +1,29 @@
+{
+  "pokemon": ["mudsdale"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:leather_horse_armor",
+      "aspects": ["horse_armor"]
+    },
+    {
+      "consumedItem": "minecraft:copper_horse_armor",
+      "aspects": ["horse_armor"]
+    },
+    {
+      "consumedItem": "minecraft:iron_horse_armor",
+      "aspects": ["horse_armor"]
+    },
+    {
+      "consumedItem": "minecraft:golden_horse_armor",
+      "aspects": ["horse_armor"]
+    },
+    {
+      "consumedItem": "minecraft:diamond_horse_armor",
+      "aspects": ["horse_armor"]
+    },
+    {
+      "consumedItem": "minecraft:netherite_horse_armor",
+      "aspects": ["horse_armor"]
+    }
+  ]
+}

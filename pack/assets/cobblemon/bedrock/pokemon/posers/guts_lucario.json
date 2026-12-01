@@ -1,0 +1,83 @@
+{
+  "portraitScale": 2.29,
+  "portraitTranslation": [-0.23, 2.66, 0],
+  "profileScale": 0.46,
+  "profileTranslation": [0, 1.04, 0],
+  "rootBone": "guts_lucario",
+  "animations": {
+    "cry": "q.bedrock_stateful('guts_lucario', 'cry')",
+	"status": "q.bedrock_stateful('guts_lucario', 'cry')",
+	"recoil": "q.bedrock_stateful('guts_lucario', 'recoil')",
+	"faint": "q.bedrock_primary('guts_lucario', 'faint', q.curve('one'))",
+	"physical": "q.bedrock_primary('guts_lucario', 'physical', q.curve('symmetrical_wide'))",
+	"special": "q.bedrock_primary('guts_lucario', 'special', q.curve('symmetrical_wide'))"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('guts_lucario', 'battle_idle')"
+      ],
+      "transformedParts": [
+         {
+           "part": "Sword",
+           "position": [0, 0, 0],
+           "rotation": [0, 0, 0],
+           "isVisible": true
+         },
+         {
+           "part": "Sword2",
+           "position": [0, 0, 0],
+           "rotation": [0, 0, 0],
+           "isVisible": false
+         }
+      ]
+    },
+    "standing": {
+      "poseTypes": ["STAND", "FLOAT", "NONE", "PORTRAIT", "PROFILE"],
+      "isBattle": false,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('guts_lucario', 'ground_idle')"
+      ],
+      "transformedParts": [
+         {
+           "part": "Sword",
+           "position": [0, 0, 0],
+           "rotation": [0, 0, 0],
+           "isVisible": false
+         },
+         {
+           "part": "Sword2",
+           "position": [0, 0, 0],
+           "rotation": [0, 0, 0],
+           "isVisible": true
+         }
+      ]
+    },
+    "walking": {
+      "poseTypes": ["WALK", "SWIM"],
+      "isBattle": false,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('guts_lucario', 'ground_walk')"
+      ],
+      "transformedParts": [
+         {
+           "part": "Sword",
+           "position": [0, 0, 0],
+           "rotation": [0, 0, 0],
+           "isVisible": false
+         },
+         {
+           "part": "Sword2",
+           "position": [0, 0, 0],
+           "rotation": [0, 0, 0],
+           "isVisible": true
+         }
+      ]
+    }
+  }
+}

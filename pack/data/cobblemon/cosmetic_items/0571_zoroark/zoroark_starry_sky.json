@@ -1,0 +1,9 @@
+{
+  "pokemon": ["zoroark"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:glowstone_dust",
+      "aspects": ["starry_sky_style"]
+    }
+  ]
+}

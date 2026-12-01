@@ -1,0 +1,6 @@
+{
+  "keys": [ "bunny" ],
+  "type": "flag",
+  "isAspect": true,
+  "default": false
+}

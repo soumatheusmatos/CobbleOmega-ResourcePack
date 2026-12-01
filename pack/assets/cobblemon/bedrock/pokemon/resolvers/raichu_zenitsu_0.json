@@ -1,0 +1,87 @@
+{
+  "species": "cobblemon:raichu",
+  "order": 3,
+  "variations": [
+    {
+      "aspects": [
+        "demonslayer"
+      ],
+      "poser": "cobblemon:zenitsu_raichu",
+      "model": "cobblemon:zenitsu_raichu_male.geo",
+      "texture": "cobblemon:textures/pokemon/zenitsu_raichu/zenitsu_raichu.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/zenitsu_raichu/zenitsu_raichu.png",
+          "emissive": false,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "demonslayer"
+      ],
+      "poser": "cobblemon:zenitsu_raichu",
+      "model": "cobblemon:zenitsu_raichu_male.geo",
+      "texture": "cobblemon:textures/pokemon/zenitsu_raichu/zenitsu_raichu_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/zenitsu_raichu/zenitsu_raichu_shiny.png",
+          "emissive": false,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "female",
+        "demonslayer"
+      ],
+      "poser": "cobblemon:zenitsu_raichu",
+      "model": "cobblemon:zenitsu_raichu_female.geo",
+      "texture": "cobblemon:textures/pokemon/zenitsu_raichu/zenitsu_raichu.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/zenitsu_raichu/zenitsu_raichu.png",
+          "emissive": false,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "female",
+        "shiny",
+        "demonslayer"
+      ],
+      "poser": "cobblemon:zenitsu_raichu",
+      "model": "cobblemon:zenitsu_raichu_female.geo",
+      "texture": "cobblemon:textures/pokemon/zenitsu_raichu/zenitsu_raichu_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/zenitsu_raichu/zenitsu_raichu_shiny.png",
+          "emissive": false,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "demonslayer"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/zenitsu_raichu/zenitsu_raichu_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "pokemon": ["indeedee","delphox","chesnaught"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:book",
+      "aspects": ["frieren"]
+    }
+  ]
+}

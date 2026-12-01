@@ -1,0 +1,48 @@
+{
+  "species": "cobblemon:annihilape",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [
+        "demonslayer"
+      ],
+      "poser": "cobblemon:demonslayer_annihilape",
+      "model": "cobblemon:demonslayer_annihilape.geo",
+      "texture": "cobblemon:textures/pokemon/0979_annihilape/demonslayer_annihilape.png",
+      "layers": [
+        {
+          "name": "color",
+          "texture": "cobblemon:textures/pokemon/0979_annihilape/demonslayer_annihilape.png",
+          "emissive": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "demonslayer"
+      ],
+      "texture": "cobblemon:textures/pokemon/0979_annihilape/demonslayer_annihilape_shiny.png",
+      "layers": [
+        {
+          "name": "color",
+          "texture": "cobblemon:textures/pokemon/0979_annihilape/demonslayer_annihilape_shiny.png",
+          "emissive": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "demonslayer"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0979_annihilape/demonslayer_annihilape_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

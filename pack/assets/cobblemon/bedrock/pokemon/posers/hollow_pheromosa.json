@@ -1,0 +1,47 @@
+{
+    "portraitScale": 1.5,
+    "portraitTranslation": [0, 2.9, 0],
+    "profileScale": 0.37,
+    "profileTranslation": [0, 1.22, 0],
+    "rootBone": "hollow_pheromosa",
+    "animations": {
+      "physical": "q.bedrock_primary('hollow_pheromosa', 'physical', q.curve('symmetrical'))",
+      "special": "q.bedrock_primary('hollow_pheromosa', 'special', q.curve('symmetrical'))"
+    },
+    "poses": {
+      "battle-standing": {
+        "poseTypes": ["STAND"],
+        "isBattle": true,
+        "animations": [
+          "q.bedrock('hollow_pheromosa', 'battle_idle')"
+        ]
+      },
+      "standing": {
+        "poseTypes": ["STAND", "NONE","PORTRAIT", "PROFILE"],
+        "isBattle": false,
+        "animations": [
+          "q.bedrock('hollow_pheromosa', 'ground_idle')"
+        ]
+      },
+       "hover": {
+      "transformTicks": 10,
+      "poseTypes": [  "HOVER", "FLOAT" ],
+      "animations": [
+        "q.bedrock('hollow_pheromosa', 'air_idle')"
+       ]
+    },
+    "fly": {
+      "transformTicks": 10,
+      "poseTypes": [ "FLY" ],
+      "animations": [
+        "q.bedrock('hollow_pheromosa', 'air_fly')"
+       ]
+    },
+      "walking": {
+        "poseTypes": ["WALK"],
+        "animations": [
+          "q.bedrock('hollow_pheromosa', 'ground_walk')"
+        ]
+      }
+    }
+}

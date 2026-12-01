@@ -1,0 +1,9 @@
+{
+  "pokemon": ["sharpedo","greninja"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:red_apricorn",
+      "aspects": ["marvel"]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+    "portraitScale": 1.5,
+    "portraitTranslation": [-0.75, 2, 0],
+    "profileScale": 0.37,
+    "profileTranslation": [0, 1.22, 0],
+    "rootBone": "silent_zoroark",
+    "animations": {
+      "physical": "q.bedrock_primary('silent_zoroark', 'physical', q.curve('symmetrical'))",
+      "special": "q.bedrock_primary('silent_zoroark', 'special', q.curve('symmetrical'))"
+    },
+    "poses": {
+      "standing": {
+        "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
+        "isBattle": false,
+        "animations": [
+          "q.look('head')",
+          "q.bedrock('silent_zoroark', 'ground_idle')"
+        ],
+        "quirks": [
+          "q.bedrock_quirk('silent_zoroark', 'blink')"
+        ],
+        "transitions": {
+        }
+      },
+      "battle-standing": {
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('silent_zoroark', 'battle_idle')"
+      ]
+    },
+      "walking": {
+        "poseTypes": ["WALK"],
+        "animations": [
+          "q.look('head')",
+          "q.bedrock('silent_zoroark', 'ground_walk')"
+        ],
+        "quirks": ["q.bedrock_quirk('silent_zoroark', 'blink')"]
+      },
+      "sleeping": {
+        "poseTypes": ["SLEEP"],
+        "namedAnimations": {},
+        "animations": []
+      }
+    }
+}

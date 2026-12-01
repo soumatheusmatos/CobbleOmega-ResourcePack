@@ -1,0 +1,13 @@
+{
+  "pokemon": [
+    "smeargle"
+  ],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:leather",
+      "aspects": [
+        "apron"
+      ]
+    }
+  ]
+}

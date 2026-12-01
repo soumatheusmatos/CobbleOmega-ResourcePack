@@ -1,0 +1,9 @@
+{
+  "pokemon": ["tyrantrum"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:feather",
+      "aspects": ["duck"]
+    }
+  ]
+}

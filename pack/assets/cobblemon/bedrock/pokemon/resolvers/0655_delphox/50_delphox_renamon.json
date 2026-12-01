@@ -1,0 +1,71 @@
+{
+  "species": "cobblemon:delphox",
+  "order": 50,
+  "variations": [
+    {
+      "aspects": [
+        "renamon"
+      ],
+      "model": "cobblemon:delphox_renamon.geo",
+      "texture": "cobblemon:textures/pokemon/0655_delphox/delphox_renamon.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "renamon"
+      ],
+      "texture": "cobblemon:textures/pokemon/0655_delphox/delphox_renamon_shiny.png"
+    },
+    {
+      "aspects": [
+        "renamon"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/0655_delphox/delphox_renamon_layer_emissive_base.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "renamon",
+        "shiny"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/0655_delphox/delphox_renamon_layer_emissive_shiny.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cosmetic_item-silk_scarf",
+        "renamon"
+      ],
+      "layers": [
+        {
+          "texture": "cobblemon:textures/pokemon/0655_delphox/delphox_renamon_layer_extra_cosmetic_item-silk_scarf.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "renamon"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0655_delphox/delphox_renamon_layer_alpha_eyes_alpha_eyes.png"
+        }
+      ]
+    }
+  ]
+}

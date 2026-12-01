@@ -1,0 +1,9 @@
+{
+  "entryId": "cobblemon:pichu",
+  "forms": [
+    {
+      "displayForm": "Yellowhat",
+      "unlockForms": ["Yellowhat"]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:psyduck",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["summer"],
+      "model": "cobblemon:psyduck_summer.geo",
+      "texture": "cobblemon:textures/pokemon/0054_psyduck/psyduck_summer.png"
+    },
+    {
+      "aspects": ["shiny", "summer"],
+      "texture": "cobblemon:textures/pokemon/0054_psyduck/psyduck_summer_shiny.png"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "pokemon": ["blaziken","deoxys","timburr","gurdurr","conkeldurr","urshifu"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:arrow",
+      "aspects": ["jojo"]
+    }
+  ]
+}

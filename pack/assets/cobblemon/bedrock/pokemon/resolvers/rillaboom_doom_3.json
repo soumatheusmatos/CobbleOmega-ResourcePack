@@ -1,0 +1,50 @@
+{
+  "species": "cobblemon:rillaboom",
+  "order": 3,
+  "variations": [
+    {
+      "aspects": [
+        "doom"
+      ],
+      "poser": "cobblemon:doom_rillaboom",
+      "model": "cobblemon:doom_rillaboom.geo",
+      "texture": "cobblemon:textures/pokemon/doom_rillaboom/doom_rillaboom.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/doom_rillaboom/doom_rillaboom_emissive.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "doom",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/doom_rillaboom/doom_rillaboom_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/doom_rillaboom/doom_rillaboom__shiny_emissive.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "doom"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/doom_rillaboom/doom_rillaboom_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

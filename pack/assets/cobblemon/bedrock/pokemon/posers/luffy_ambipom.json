@@ -1,0 +1,73 @@
+{
+  "portraitScale": 1.3,
+  "portraitTranslation": [-0.2, 1.2, 0],
+  "profileScale": 0.5,
+  "profileTranslation": [0.0, 0.9, 0.0],
+  "rootBone": "luffy_ambipom",
+  "animations": {
+    "cry": "q.bedrock_stateful('luffy_ambipom', 'cry')",
+    "physical": "q.bedrock_primary('luffy_ambipom', 'physical', q.curve('symmetrical'))"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "animations": [
+        "q.bedrock('luffy_ambipom', 'battle_idle')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_primary('luffy_ambipom', 'battle_cry', q.curve('symmetrical_wide'))"
+      },
+      "quirks": [
+        "q.bedrock_quirk('luffy_ambipom', 'blink')"
+      ],
+      "transformTicks": 5,
+      "transformToTicks": 5
+    },
+    "standing": {
+      "poseTypes": ["STAND", "FLOAT", "NONE", "PORTRAIT", "PROFILE"],
+      "isBattle": false,
+      "animations": [
+        "q.bedrock('luffy_ambipom', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('luffy_ambipom', 'blink')"
+      ],
+      "transitions": {
+        "battle-standing": "q.bedrock_primary('luffy_ambipom', 'battle_intro'), q.curve('symmetrical_wide')"
+      },
+      "transformTicks": 5
+    },
+    "walk": {
+      "poseTypes": ["WALK", "SWIM"],
+      "isBattle": false,
+      "condition": "!q.is_sprinting",
+      "animations": [
+        "q.bedrock('luffy_ambipom', 'ground_walk')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('luffy_ambipom', 'blink')"
+      ]
+    },
+    "run": {
+      "poseTypes": ["WALK", "SWIM"],
+      "isBattle": false,
+      "condition": "q.is_sprinting",
+      "animations": [
+        "q.bedrock('luffy_ambipom', 'ground_run')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('luffy_ambipom', 'blink')"
+      ]
+    },
+    "sleep": {
+      "poseTypes": ["SLEEP"],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')"
+      },
+      "animations": [
+        "q.bedrock('luffy_ambipom', 'sleep')"
+      ]
+    }
+  }
+}

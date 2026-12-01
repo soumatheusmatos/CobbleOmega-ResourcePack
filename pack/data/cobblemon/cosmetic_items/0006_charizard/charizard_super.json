@@ -1,0 +1,9 @@
+{
+  "pokemon": ["charizard"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:blue_banner",
+      "aspects": ["super"]
+    }
+  ]
+}

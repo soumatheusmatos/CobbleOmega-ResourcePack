@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:obstagoon",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["piers_style"],
+      "model": "cobblemon:piers_obstagoon.geo",
+      "texture": "cobblemon:textures/pokemon/0862_obstagoon/piers_obstagoon.png"
+    },
+    {
+      "aspects": ["shiny", "piers_style"],
+      "texture": "cobblemon:textures/pokemon/0862_obstagoon/piers_obstagoon_shiny.png"
+    }
+  ]
+}

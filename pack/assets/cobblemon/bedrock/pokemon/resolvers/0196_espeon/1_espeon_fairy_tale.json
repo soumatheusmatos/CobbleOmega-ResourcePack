@@ -1,0 +1,31 @@
+{
+  "species": "cobblemon:espeon",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["fairy_tale"],
+      "model": "cobblemon:espeon_fairy_tale.geo",
+      "texture": "cobblemon:textures/pokemon/0196_espeon/espeon_fairy_tale.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0196_espeon/espeon_fairy_tale_emissive.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": ["shiny", "fairy_tale"],
+      "texture": "cobblemon:textures/pokemon/0196_espeon/espeon_fairy_tale_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0196_espeon/espeon_fairy_tale_emissive.png",
+          "translucent": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "head": "head",
+  "portraitScale": 1.5,
+  "portraitTranslation": [
+    -0.2,
+    4.1,
+    0
+  ],
+  "profileScale": 0.4,
+  "profileTranslation": [
+    0,
+    1.4,
+    0
+  ],
+  "poses": {
+    "standing": {
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "isBattle": false,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('softwet_deoxys', 'idle')"
+      ]
+    },
+    "walking": {
+      "poseTypes": [
+        "WALK"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('softwet_deoxys', 'walk')"
+      ]
+    },
+    "battle-idle": {
+      "poseTypes": [
+        "STAND"
+      ],
+      "isBattle": true,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('softwet_deoxys', 'idle')"
+      ]
+    }
+  }
+}

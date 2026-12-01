@@ -1,0 +1,9 @@
+{
+  "pokemon": ["meowscarada"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:dusk_stone",
+      "aspects": ["darkmagician"]
+    }
+  ]
+}

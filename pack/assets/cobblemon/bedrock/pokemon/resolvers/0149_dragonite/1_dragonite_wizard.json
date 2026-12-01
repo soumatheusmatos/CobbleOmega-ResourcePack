@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:dragonite",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["wizard"],
+      "model": "cobblemon:dragonite_wizard.geo",
+      "texture": "cobblemon:textures/pokemon/0149_dragonite/dragonite_wizard.png"
+    },
+    {
+      "aspects": ["shiny", "wizard"],
+      "texture": "cobblemon:textures/pokemon/0149_dragonite/dragonite_wizard_shiny.png"
+    }
+  ]
+}

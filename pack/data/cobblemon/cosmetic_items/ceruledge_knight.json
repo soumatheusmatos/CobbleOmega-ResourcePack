@@ -1,0 +1,13 @@
+{
+  "pokemon": [
+    "ceruledge"
+  ],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:netherite_sword",
+      "aspects": [
+        "knight"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "keys": [
+    "pirate_captain"
+  ],
+  "type": "flag",
+  "isAspect": true,
+  "default": false
+}

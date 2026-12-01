@@ -1,0 +1,44 @@
+{
+  "portraitScale": 1,
+  "portraitTranslation": [
+    0.1,
+    2.2,
+    0
+  ],
+  "profileScale": 0.5,
+  "profileTranslation": [
+    0,
+    1.2,
+    0
+  ],
+  "animations": {
+    "physical": "q.bedrock_primary('world_urshifu', 'physical', q.curve('symmetrical_wide'))",
+    "surgingstrikes": "q.bedrock_primary('world_urshifu', 'surgingstrikes', q.curve('symmetrical_wide'))"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": ["STAND","PORTRAIT", "PROFILE"],
+      "isBattle": true,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('world_urshifu', 'battle_idle')"
+      ]
+    },
+    "standing": {
+      "poseTypes": ["STAND", "NONE","FLOAT"],
+      "isBattle": false,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('world_urshifu', 'ground_idle')"
+      ]
+    },
+    "walking": {
+      "poseTypes": ["WALK", "SWIM"],
+      "isBattle": false,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('world_urshifu', 'ground_walk')"
+      ]
+    }
+  }
+}

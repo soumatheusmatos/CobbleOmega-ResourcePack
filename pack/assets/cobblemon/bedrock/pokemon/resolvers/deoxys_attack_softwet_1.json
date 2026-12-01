@@ -1,0 +1,88 @@
+{
+  "species": "cobblemon:deoxys",
+  "order": 6,
+  "variations": [
+    {
+      "aspects": [
+        "attack-forme",
+        "jojo"
+      ],
+      "poser": "cobblemon:softwet_deoxys_attack",
+      "model": "cobblemon:softwet_deoxys_attack.geo",
+      "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_attack.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_attack.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "attack-forme",
+        "jojo"
+      ],
+      "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_attack_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_attack_shiny.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "attack-forme",
+        "green-color",
+        "jojo"
+      ],
+      "poser": "cobblemon:softwet_deoxys_attack",
+      "model": "cobblemon:softwet_deoxys_attack.geo",
+      "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_attack.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_attack.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "attack-forme",
+        "green-color",
+        "jojo"
+      ],
+      "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_attack_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_attack_shiny.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "attack-forme",
+        "jojo"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_attack_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

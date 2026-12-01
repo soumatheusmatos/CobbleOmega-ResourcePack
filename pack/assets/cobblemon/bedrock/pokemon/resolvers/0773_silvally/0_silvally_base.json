@@ -1,0 +1,485 @@
+{
+  "species": "cobblemon:silvally",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:silvally",
+      "model": "cobblemon:silvally.geo",
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "fire-memory"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_fire.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_fire.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "water-memory"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_water.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_water.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "grass-memory"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_grass.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_grass.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "electric-memory"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_electric.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_electric.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "ice-memory"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_ice.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_ice.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "fighting-memory"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_fighting.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_fighting.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "poison-memory"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_poison.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_poison.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "ground-memory"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_ground.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_ground.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "flying-memory"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_flying.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_flying.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "psychic-memory"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_psychic.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_psychic.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "bug-memory"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_bug.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_bug.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "rock-memory"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_rock.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_rock.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "ghost-memory"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_ghost.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_ghost.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "dragon-memory"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_dragon.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_dragon.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "dark-memory"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_dark.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_dark.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "steel-memory"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_steel.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_steel.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "fairy-memory"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_fairy.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_fairy.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_shiny.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "fire-memory",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_fire_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_fire.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "water-memory",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_water_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_water.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "grass-memory",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_grass_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_grass.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "electric-memory",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_electric_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_electric.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "ice-memory",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_ice_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_ice.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "fighting-memory",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_fighting_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_fighting.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "poison-memory",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_poison_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_poison.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "ground-memory",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_ground_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_ground.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "flying-memory",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_flying_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_flying.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "psychic-memory",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_psychic_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_psychic.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "bug-memory",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_bug_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_bug.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "rock-memory",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_rock_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_rock.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "ghost-memory",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_ghost_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_ghost.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "dragon-memory",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_dragon_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_dragon.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "dark-memory",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_dark_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_dark.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "steel-memory",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_steel_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_steel.png"
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "fairy-memory",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_fairy_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0773_silvally/silvally_emmisive_fairy.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "species": "cobblemon:tsareena",
+  "order": 2,
+  "variations": [
+    {
+      "aspects": [
+        "wuwa"
+      ],
+      "poser": "cobblemon:carolotta_tsareena",
+      "model": "cobblemon:carolotta_tsareena.geo",
+      "texture": "cobblemon:textures/pokemon/carolotta_tsareena/carolotta_tsareena.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "wuwa"
+      ],
+      "poser": "cobblemon:carolotta_tsareena",
+      "model": "cobblemon:carolotta_tsareena.geo",
+      "texture": "cobblemon:textures/pokemon/carolotta_tsareena/carolotta_tsareena_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "wuwa"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/carolotta_tsareena/carolotta_tsareena_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

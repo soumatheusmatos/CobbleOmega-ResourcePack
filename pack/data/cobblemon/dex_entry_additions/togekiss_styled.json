@@ -1,0 +1,9 @@
+{
+  "entryId": "cobblemon:togekiss",
+  "forms": [
+    {
+      "displayForm": "Easter",
+      "unlockForms": ["Easter"]
+    }
+  ]
+}

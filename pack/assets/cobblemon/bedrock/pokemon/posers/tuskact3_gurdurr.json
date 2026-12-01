@@ -1,0 +1,39 @@
+{
+  "portraitScale": 1.5,
+  "portraitTranslation": [-0.5, 1.5, 0.0],
+  "profileScale": 0.46,
+  "profileTranslation": [0.0, 1.1, 0.0],
+  "rootBone": "tuskact3_gurdurr",
+  "animations": {
+    "cry": "q.bedrock_stateful('tusk_gurdurr', 'cry')"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseName": "battle-standing",
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "animations": ["q.look('head')", "q.bedrock('tusk_gurdurr', 'battle_idle')"],
+      "quirks": ["q.bedrock_quirk('tusk_gurdurr', 'blink')"]
+    },
+	"standing": {
+      "poseTypes": ["STAND", "NONE", "FLOAT", "PORTRAIT", "PROFILE"],
+      "isBattle": false,
+      "animations": ["q.look('head')", "q.bedrock('tusk_gurdurr', 'ground_idle')"],
+      "quirks": ["q.bedrock_quirk('tusk_gurdurr', 'blink')"]
+    },
+    "walking": {
+      "poseTypes": ["WALK", "SWIM"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('tusk_gurdurr', 'ground_walk')"
+      ],
+      "quirks": ["q.bedrock_quirk('tusk_gurdurr', 'blink')"]
+    },
+	"sleeping": {
+      "poseTypes": ["SLEEP"],
+      "animations": [
+        "q.bedrock('tusk_gurdurr', 'sleep')"
+      ]
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "portraitScale": 1.9,
+  "portraitTranslation": [0.05, 0.3, 0.0],
+  "profileScale": 0.5,
+  "profileTranslation": [0.1, 1, 0.0],
+  "rootBone": "raichu",
+  "animations": {
+    "recoil": "q.bedrock_stateful('zenitsu_raichumegax', 'recoil', q.curve('one'))"
+  },
+  "poses": {
+    "standing": {
+      "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
+      "isBattle": false,
+      "animations": ["q.look('head')", "q.bedrock('zenitsu_raichumegax', 'ground_idle')"]
+    },
+    "battle-standing": {
+      "poseTypes": ["STAND", "FLY", "WALK"],
+      "isBattle": true,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('zenitsu_raichumegax', 'ground_idle')"
+      ]
+    },
+    "walking": {
+      "poseTypes": ["WALK"],
+      "isBattle": false,
+      "animations": ["q.look('head')", "q.bedrock('zenitsu_raichumegax', 'ground_walk')"]
+    },
+    "sleeping": {
+      "poseTypes": ["SLEEP"],
+      "animations": ["q.bedrock('zenitsu_raichumegax', 'ground_idle')"]
+    }
+  }
+}

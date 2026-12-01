@@ -1,0 +1,9 @@
+{
+  "entryId": "cobblemon:lucario",
+  "forms": [
+    {
+      "displayForm": "Covert",
+      "unlockForms": ["Covert"]
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "entryId": "cobblemon:mewtwo",
+  "forms": [
+    {
+      "displayForm": "Boundary",
+      "unlockForms": [ "Boundary" ]
+    },
+
+    {
+      "displayForm": "Covert",
+      "unlockForms": [ "Covert" ]
+    }
+  ]
+}

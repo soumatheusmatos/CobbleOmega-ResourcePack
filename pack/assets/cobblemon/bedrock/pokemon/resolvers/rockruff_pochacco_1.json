@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:rockruff",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "sanrio"
+      ],
+      "poser": "cobblemon:pochacco_rockruff",
+      "model": "cobblemon:pochacco_rockruff.geo",
+      "texture": "cobblemon:textures/pokemon/pochacco_rockruff/pochacco_rockruff.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "sanrio"
+      ],
+      "texture": "cobblemon:textures/pokemon/pochacco_rockruff/pochacco_rockruff_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "sanrio"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/pochacco_rockruff/pochacco_rockruff_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

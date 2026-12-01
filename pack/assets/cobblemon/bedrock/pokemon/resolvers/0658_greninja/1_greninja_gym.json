@@ -1,0 +1,18 @@
+{
+  "species": "cobblemon:greninja",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["ninja"],
+      "model": "cobblemon:greninja_gym.geo",
+      "poser": "cobblemon:greninja",
+      "texture": "cobblemon:textures/pokemon/0658_greninja/greninja_gym.png",
+      "layers": []
+    },
+        {
+      "aspects": ["ninja","shiny"],
+      "texture": "cobblemon:textures/pokemon/0658_greninja/greninja_gym_shiny.png",
+      "layers": []
+    }
+  ]
+}

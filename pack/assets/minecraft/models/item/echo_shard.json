@@ -1,0 +1,56 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "minecraft:item/echo_shard"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "custom_model_data": 71000
+   },
+   "model": "cobbleomega:item/orb_relic_orb_0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 71001
+   },
+   "model": "cobbleomega:item/orb_relic_orb_1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 71002
+   },
+   "model": "cobbleomega:item/orb_relic_orb_2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 71003
+   },
+   "model": "cobbleomega:item/orb_relic_orb_3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 71004
+   },
+   "model": "cobbleomega:item/orb_relic_orb_4"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 71005
+   },
+   "model": "cobbleomega:item/orb_relic_orb_cheia"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 71010
+   },
+   "model": "cobbleomega:item/relic_altar_off"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 71011
+   },
+   "model": "cobbleomega:item/relic_altar_on"
+  }
+ ]
+}

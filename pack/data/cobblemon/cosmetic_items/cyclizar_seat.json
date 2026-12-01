@@ -1,0 +1,17 @@
+{
+  "pokemon": ["cyclizar"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:assault_vest",
+      "aspects": ["hotrod"]
+    },
+    {
+      "consumedItem": "cobblemon:everstone",
+      "aspects": ["baby"]
+    },
+    {
+      "consumedItem": "cobblemon:luminous_moss",
+      "aspects": ["yoshi"]
+    }        
+  ]
+}

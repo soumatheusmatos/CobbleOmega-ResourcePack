@@ -1,0 +1,38 @@
+{
+  "species": "cobblemon:ursaluna",
+  "order": 3,
+  "variations": [
+    {
+      "aspects": [
+        "bloodmoon",
+        "exp33"
+      ],
+      "poser": "cobblemon:esquie_ursaluna_bloodmoon",
+      "model": "cobblemon:esquie_ursaluna_bloodmoon.geo",
+      "texture": "cobblemon:textures/pokemon/esquie_ursaluna_bloodmoon/esquie_ursaluna_bloodmoon.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "bloodmoon",
+        "exp33",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/esquie_ursaluna_bloodmoon/esquie_ursaluna_bloodmoon_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "bloodmoon",
+        "exp33"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/esquie_ursaluna_bloodmoon/esquie_ursaluna_bloodmoon_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

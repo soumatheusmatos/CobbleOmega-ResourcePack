@@ -1,0 +1,9 @@
+{
+  "pokemon": ["blaziken"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:leather",
+      "aspects": ["punk_style"]
+    }
+  ]
+}

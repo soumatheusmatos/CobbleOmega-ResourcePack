@@ -1,0 +1,52 @@
+{
+  "species": "cobblemon:blaziken",
+  "order": 3,
+  "variations": [
+    {
+      "aspects": [
+        "mega",
+        "persona"
+      ],
+      "model": "cobblemon:messiah_blaziken_mega.geo",
+      "poser": "cobblemon:messiah_blaziken_mega",
+      "texture": "cobblemon:textures/pokemon/0257_blaziken/messiah_blaziken_mega.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0257_blaziken/messiah_blaziken_mega.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "mega",
+        "shiny",
+        "persona"
+      ],
+      "texture": "cobblemon:textures/pokemon/0257_blaziken/messiah_blaziken_mega_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0257_blaziken/messiah_blaziken_mega_shiny.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "persona"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0257_blaziken/messiah_blaziken_mega_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

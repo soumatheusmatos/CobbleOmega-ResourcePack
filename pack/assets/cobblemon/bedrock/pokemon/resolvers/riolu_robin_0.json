@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:riolu",
+  "order": 3,
+  "variations": [
+    {
+      "aspects": [
+        "dc"
+      ],
+      "poser": "cobblemon:robin_riolu",
+      "model": "cobblemon:robin_riolu.geo",
+      "texture": "cobblemon:textures/pokemon/robin_riolu/robin_riolu.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "dc"
+      ],
+      "texture": "cobblemon:textures/pokemon/robin_riolu/robin_riolu_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "dc"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/robin_riolu/robin_riolu_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

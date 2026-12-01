@@ -1,0 +1,52 @@
+{
+  "species": "cobblemon:delphox",
+  "order": 3,
+  "variations": [
+    {
+      "aspects": [
+        "gi"
+      ],
+      "poser": "cobblemon:hutao_braixen",
+      "model": "cobblemon:hutao_braixen.geo",
+      "texture": "cobblemon:textures/pokemon/hutao_braixen/hutao_braixen.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/hutao_braixen/hutao_braixen_emissive.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "gi"
+      ],
+      "poser": "cobblemon:hutao_braixen",
+      "texture": "cobblemon:textures/pokemon/hutao_braixen/hutao_braixen_shiny.png",
+      "model": "cobblemon:hutao_braixen.geo",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/hutao_braixen/hutao_braixen_emissive.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "gi"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/hutao_braixen/hutao_braixen_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

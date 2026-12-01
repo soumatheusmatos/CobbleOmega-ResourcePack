@@ -1,0 +1,36 @@
+{
+  "species": "cobblemon:chesnaught",
+  "order": 3,
+  "variations": [
+    {
+      "aspects": [
+        "mega",
+        "frieren"
+      ],
+      "model": "cobblemon:stark_chesnaught_mega.geo",
+      "poser": "cobblemon:stark_chesnaught_mega",
+      "texture": "cobblemon:textures/pokemon/stark_chesnaught/stark_chesnaught_mega.png"
+    },
+    {
+      "aspects": [
+        "mega",
+        "shiny",
+        "frieren"
+      ],
+      "texture": "cobblemon:textures/pokemon/stark_chesnaught/stark_chesnaught_mega_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "frieren"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/stark_chesnaught/stark_chesnaught_mega_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

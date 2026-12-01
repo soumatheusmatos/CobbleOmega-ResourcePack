@@ -1,0 +1,38 @@
+{
+  "portraitScale": 1.6,
+  "portraitTranslation": [-0.4, 1.7, 0.0],
+  "profileScale": 0.55,
+  "profileTranslation": [-0.1, 1.1, 0.0],
+  "animations": {
+    "cry": "q.bedrock_stateful('tusk_emboar_mega', 'cry')",
+    "recoil": "q.bedrock_stateful('tusk_emboar_mega', 'recoil')",
+    "special": "q.bedrock_primary('tusk_emboar_mega', 'special')"
+  },
+  "poses": {
+    "standing": {
+      "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
+      "isBattle": false,
+      "animations": ["q.look('head')", "q.bedrock('tusk_emboar_mega', 'ground_idle')"]
+    },
+    "battle-standing": {
+      "poseTypes": ["STAND", "FLY", "WALK"],
+      "isBattle": true,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('tusk_emboar_mega', 'battle_idle')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('dummy', 'cry')"
+      }
+    },
+    "walking": {
+      "poseTypes": ["WALK"],
+      "isBattle": false,
+      "animations": ["q.look('head')", "q.bedrock('tusk_emboar_mega', 'ground_walk')"]
+    },
+    "sleeping": {
+      "poseTypes": ["SLEEP"],
+      "animations": ["q.bedrock('tusk_emboar_mega', 'sleep')"]
+    }
+  }
+}

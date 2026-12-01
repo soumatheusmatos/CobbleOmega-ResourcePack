@@ -1,0 +1,36 @@
+{
+  "portraitScale": 1.9,
+  "portraitTranslation": [0.05, -0.1, 0.0],
+  "profileScale": 0.55,
+  "profileTranslation": [-0.1, 1, 0.0],
+  "rootBone": "pikachu",
+  "animations": {
+    "recoil": "q.bedrock_stateful('zenitsu_raichumegay', 'recoil', q.curve('one'))",
+    "physical": "q.bedrock_primary('zenitsu_raichumegay', 'physical', q.curve('symmetrical_wide'))",
+    "special": "q.bedrock_primary('zenitsu_raichumegay', 'special', q.curve('symmetrical_wide'))"
+  },
+  "poses": {
+    "standing": {
+      "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
+      "isBattle": false,
+      "animations": ["q.look('head')", "q.bedrock('zenitsu_raichumegay', 'ground_idle')"]
+    },
+    "battle-standing": {
+      "poseTypes": ["STAND", "FLY", "WALK"],
+      "isBattle": true,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('zenitsu_raichumegay', 'battle_idle')"
+      ]
+    },
+    "walking": {
+      "poseTypes": ["WALK"],
+      "isBattle": false,
+      "animations": ["q.look('head')", "q.bedrock('zenitsu_raichumegay', 'ground_walk')"]
+    },
+    "sleeping": {
+      "poseTypes": ["SLEEP"],
+      "animations": ["q.bedrock('zenitsu_raichumegay', 'sleep')"]
+    }
+  }
+}

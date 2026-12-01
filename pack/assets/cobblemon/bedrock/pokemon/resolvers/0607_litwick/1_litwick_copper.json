@@ -1,0 +1,29 @@
+{
+  "species": "cobblemon:litwick",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["copper"],
+      "texture": "cobblemon:textures/pokemon/0607_litwick/litwick_copper.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0607_litwick/litwick_copper_emissive.png"
+        }
+            ]
+    },
+   {
+      "aspects": ["copper","shiny"],
+      "texture": "cobblemon:textures/pokemon/0607_litwick/litwick_copper_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0607_litwick/litwick_copper_emissive_shiny.png"
+        }
+            ]
+    }
+  ]
+}
+ 

@@ -1,0 +1,9 @@
+{
+  "pokemon": ["sirfetchd"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:medicinal_leek",
+      "aspects": ["onion_knight_style"]
+    }
+  ]
+}

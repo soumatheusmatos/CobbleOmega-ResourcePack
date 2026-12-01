@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:absol",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["dark_suit_style"],
+      "model": "cobblemon:dark_suit_style_absol.geo",
+      "texture": "cobblemon:textures/pokemon/0359_absol/dark_suit_style_absol.png"
+    },
+    {
+      "aspects": ["shiny", "dark_suit_style"],
+      "texture": "cobblemon:textures/pokemon/0359_absol/dark_suit_style_absol_shiny.png"
+    }
+  ]
+}

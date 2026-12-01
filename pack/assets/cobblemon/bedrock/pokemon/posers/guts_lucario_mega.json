@@ -1,0 +1,44 @@
+{
+  "portraitScale": 2.29,
+  "portraitTranslation": [-0.23, 2.66, 0],
+  "profileScale": 0.46,
+  "profileTranslation": [0, 1.04, 0],
+  "rootBone": "guts_lucario_mega",
+  "animations": {
+    "cry": "q.bedrock_stateful('guts_lucario_mega', 'cry')",
+	"status": "q.bedrock_stateful('guts_lucario_mega', 'cry')",
+	"recoil": "q.bedrock_stateful('guts_lucario_mega', 'recoil')",
+	"faint": "q.bedrock_primary('guts_lucario_mega', 'faint', q.curve('one'))",
+	"physical": "q.bedrock_primary('guts_lucario_mega', 'physical', q.curve('symmetrical_wide'))",
+	"special": "q.bedrock_primary('guts_lucario_mega', 'special', q.curve('symmetrical_wide'))"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('guts_lucario_mega', 'battle_idle')"
+      ],
+      "quirks": ["q.bedrock_quirk('guts_lucario_mega', 'blink')"]
+    },
+    "standing": {
+      "poseTypes": ["STAND", "FLOAT", "NONE", "PORTRAIT", "PROFILE"],
+      "isBattle": false,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('guts_lucario_mega', 'ground_idle')"
+      ],
+      "quirks": ["q.bedrock_quirk('guts_lucario_mega', 'blink')"]
+    },
+    "walking": {
+      "poseTypes": ["WALK", "SWIM"],
+      "isBattle": false,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('guts_lucario_mega', 'ground_walk')"
+      ],
+      "quirks": ["q.bedrock_quirk('guts_lucario_mega', 'blink')"]
+    }
+  }
+}

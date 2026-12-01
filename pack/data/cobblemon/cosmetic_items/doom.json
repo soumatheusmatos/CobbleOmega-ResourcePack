@@ -1,0 +1,9 @@
+{
+  "pokemon": ["rillaboom"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:rabbit",
+      "aspects": ["doom"]
+    }
+  ]
+}

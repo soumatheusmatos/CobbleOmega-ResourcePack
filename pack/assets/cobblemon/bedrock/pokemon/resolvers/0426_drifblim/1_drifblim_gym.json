@@ -1,0 +1,19 @@
+{
+  "species": "cobblemon:drifblim",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["ripped"],
+      "model": "cobblemon:drifblim_gym.geo",
+      "poser": "cobblemon:drifblim_gym",
+      "texture": "cobblemon:textures/pokemon/0426_drifblim/drifblim_gym.png",
+      "layers": []
+    },
+   {
+      "aspects": ["ripped","shiny"],
+      "texture": "cobblemon:textures/pokemon/0426_drifblim/drifblim_gym_shiny.png",
+      "layers": []
+    }
+  ]
+}
+ 

@@ -1,0 +1,36 @@
+{
+  "species": "cobblemon:greninja",
+  "order": 3,
+  "variations": [
+    {
+      "aspects": [
+        "mega",
+        "dc"
+      ],
+      "model": "cobblemon:batman_greninja_mega.geo",
+      "poser": "cobblemon:skin_greninja_mega",
+      "texture": "cobblemon:textures/pokemon/batman_greninja/batman_greninja_mega.png"
+    },
+    {
+      "aspects": [
+        "mega",
+        "shiny",
+        "dc"
+      ],
+      "texture": "cobblemon:textures/pokemon/batman_greninja/batman_greninja_mega_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "dc"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/batman_greninja/batman_greninja_mega_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

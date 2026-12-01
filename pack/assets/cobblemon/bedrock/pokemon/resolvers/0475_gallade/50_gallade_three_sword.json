@@ -1,0 +1,33 @@
+{
+  "species": "cobblemon:gallade",
+  "order": 50,
+  "variations": [
+    {
+      "aspects": [
+        "three_sword"
+      ],
+      "model": "cobblemon:gallade_three_sword.geo",
+      "texture": "cobblemon:textures/pokemon/0475_gallade/gallade_three_sword.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "three_sword"
+      ],
+      "texture": "cobblemon:textures/pokemon/0475_gallade/gallade_three_sword_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "three_sword"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0475_gallade/gallade_three_sword_layer_alpha_eyes_alpha_eyes.png"
+        }
+      ]
+    }
+  ]
+}

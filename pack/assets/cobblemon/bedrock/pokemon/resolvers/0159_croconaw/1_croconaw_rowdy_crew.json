@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:croconaw",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["rowdy_crew"],
+      "model": "cobblemon:croconaw_rowdy_crew.geo",
+      "texture": "cobblemon:textures/pokemon/0159_croconaw/croconaw_rowdy_crew.png"
+    },
+    {
+      "aspects": ["shiny", "rowdy_crew"],
+      "texture": "cobblemon:textures/pokemon/0159_croconaw/croconaw_rowdy_crew_shiny.png"
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:skarmory",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["samurai_style"],
+      "model": "cobblemon:skarmory_samurai.geo",
+      "texture": "cobblemon:textures/pokemon/0227_skarmory/skarmory_samurai.png"
+    },
+    {
+      "aspects": ["shiny", "samurai_style"],
+      "texture": "cobblemon:textures/pokemon/0227_skarmory/skarmory_samurai_shiny.png"
+    }
+  ]
+}

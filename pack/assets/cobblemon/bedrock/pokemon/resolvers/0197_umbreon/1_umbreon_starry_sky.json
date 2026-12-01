@@ -1,0 +1,31 @@
+{
+  "species": "cobblemon:umbreon",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["starry_sky_style"],
+      "model": "cobblemon:umbreon_starry_sky.geo",
+      "texture": "cobblemon:textures/pokemon/0197_umbreon/umbreon_starry_sky.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0197_umbreon/umbreon_starry_sky_emissive.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": ["shiny", "starry_sky_style"],
+      "texture": "cobblemon:textures/pokemon/0197_umbreon/umbreon_starry_sky_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0197_umbreon/umbreon_starry_sky_emissive_shiny.png",
+          "translucent": true
+        }
+      ]
+    }
+  ]
+}

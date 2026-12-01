@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:inteleon",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "sxf"
+      ],
+      "poser": "cobblemon:inteleon",
+      "model": "cobblemon:loid_inteleon.geo",
+      "texture": "cobblemon:textures/pokemon/loid_inteleon/loid_inteleon.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "sxf"
+      ],
+      "texture": "cobblemon:textures/pokemon/loid_inteleon/loid_inteleon_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "sxf"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/loid_inteleon/loid_inteleon_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

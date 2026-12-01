@@ -1,0 +1,88 @@
+{
+  "species": "cobblemon:deoxys",
+  "order": 8,
+  "variations": [
+    {
+      "aspects": [
+        "defense-forme",
+        "jojo"
+      ],
+      "poser": "cobblemon:softwet_deoxys_defense",
+      "model": "cobblemon:softwet_deoxys_defense.geo",
+      "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_defense.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_defense.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "defense-forme",
+        "jojo"
+      ],
+      "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_defense_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_defense_shiny.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "defense-forme",
+        "green-color",
+        "jojo"
+      ],
+      "poser": "cobblemon:softwet_deoxys_defense",
+      "model": "cobblemon:softwet_deoxys_defense.geo",
+      "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_defense.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_defense.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "defense-forme",
+        "green-color",
+        "jojo"
+      ],
+      "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_defense_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_defense_shiny.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "defense-forme",
+        "jojo"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_defense_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

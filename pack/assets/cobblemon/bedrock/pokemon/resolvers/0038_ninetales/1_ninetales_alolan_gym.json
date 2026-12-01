@@ -1,0 +1,42 @@
+{
+  "species": "cobblemon:ninetales",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["alolan","ice"],
+      "model": "cobblemon:ninetales_alolan.geo",
+      "poser": "cobblemon:ninetales_alolan",
+      "texture": "cobblemon:textures/pokemon/0038_ninetales/ninetales_alolan_gym_emissive.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0038_ninetales/ninetales_alolan_gym_emissive.png"
+        },
+                {
+          "name": "transparency",
+          "texture": "cobblemon:textures/pokemon/0038_ninetales/ninetales_alolan_gym.png",
+          "translucent": true,
+          "translucent_cull": true
+        }
+            ]
+    },
+    {
+      "aspects": ["alolan","ice","shiny"],
+      "texture": "cobblemon:textures/pokemon/0038_ninetales/ninetales_alolan_gym_shiny_emissive.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0038_ninetales/ninetales_alolan_gym_shiny_emissive.png"
+        },
+                {
+          "name": "transparency",
+          "texture": "cobblemon:textures/pokemon/0038_ninetales/ninetales_alolan_gym_shiny.png",
+          "translucent": true,
+          "translucent_cull": true
+        }
+            ]
+    }
+  ]
+}

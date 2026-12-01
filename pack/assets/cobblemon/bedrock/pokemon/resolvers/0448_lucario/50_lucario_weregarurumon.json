@@ -1,0 +1,33 @@
+{
+  "species": "cobblemon:lucario",
+  "order": 50,
+  "variations": [
+    {
+      "aspects": [
+        "weregarurumon"
+      ],
+      "model": "cobblemon:lucario_weregarurumon.geo",
+      "texture": "cobblemon:textures/pokemon/0448_lucario/lucario_weregarurumon.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "weregarurumon"
+      ],
+      "texture": "cobblemon:textures/pokemon/0448_lucario/lucario_weregarurumon_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "weregarurumon"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0448_lucario/lucario_weregarurumon_layer_alpha_eyes_alpha_eyes.png"
+        }
+      ]
+    }
+  ]
+}

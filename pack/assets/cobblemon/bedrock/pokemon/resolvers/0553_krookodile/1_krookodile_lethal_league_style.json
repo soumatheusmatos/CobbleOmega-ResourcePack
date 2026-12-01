@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:krookodile",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["lethal_league_style"],
+      "model": "cobblemon:lethal_league_krookodile.geo",
+      "texture": "cobblemon:textures/pokemon/0553_krookodile/lethal_league_krookodile.png"
+    },
+    {
+      "aspects": ["shiny", "lethal_league_style"],
+      "texture": "cobblemon:textures/pokemon/0553_krookodile/lethal_league_krookodile_shiny.png"
+    }
+  ]
+}

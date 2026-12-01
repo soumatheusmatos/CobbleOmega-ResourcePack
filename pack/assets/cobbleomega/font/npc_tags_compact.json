@@ -1,0 +1,886 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/npc.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/trainer.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/merchant.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/banker.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/gym_trainer.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/elite_four.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/gym_leader.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/professor.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/healer.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/blacksmith.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/quest_giver.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/mission_npc.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/event_npc.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/guard.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/jeweler.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/cosmetics.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/pet_trainer.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/exchange.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/storage.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/mailbox.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/teleporter.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/guild_master.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/faction_leader.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/bounty_hunter.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/ranger.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/miner.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/fishing.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/cook.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/alchemist.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/relationship.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/skill_master.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/crafting.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/game_master.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/mystery_npc.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/trainer_weak.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/trainer_medium.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/trainer_strong.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/trainer_insane.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/trainer_mega.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/captain.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/guide.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/herald.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/auctioneer.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/quartermaster.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/foreman.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/trainer_hard.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/quest_available.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/quest_in_progress.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags/quest_ready.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/npc.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/trainer.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/merchant.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/banker.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/gym_trainer.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/elite_four.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/gym_leader.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/professor.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/healer.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/blacksmith.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/quest_giver.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/mission_npc.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/event_npc.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/guard.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/jeweler.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/cosmetics.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/pet_trainer.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/exchange.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/storage.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/mailbox.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/teleporter.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/guild_master.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/faction_leader.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/bounty_hunter.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/ranger.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/miner.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/fishing.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/cook.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/alchemist.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/relationship.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/skill_master.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/crafting.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/game_master.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/mystery_npc.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/trainer_weak.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/trainer_medium.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/trainer_strong.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/trainer_insane.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/trainer_mega.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/captain.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/guide.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/herald.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/auctioneer.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/quartermaster.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/foreman.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/trainer_hard.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/quest_available.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/quest_in_progress.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cobbleomega:font/npc_tags_pt/quest_ready.png",
+      "ascent": 21,
+      "height": 24,
+      "chars": [
+        ""
+      ]
+    }
+  ]
+}

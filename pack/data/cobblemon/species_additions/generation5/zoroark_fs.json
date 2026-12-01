@@ -1,0 +1,18 @@
+{
+  "target": "zoroark",
+  "forms":[
+    {
+      "name": "Gmax",
+      "primaryType": "dark",
+      "maleRatio": 0.875,
+      "height": 240,
+      "weight": 0,
+      "pokedex": ["cobblemon.species.zoroark-gmax.desc"],
+      "labels": ["gen5","gmax"],
+      "aspects": ["gmax"],
+      "evolutions": [],
+      "battleOnly": true,
+      "dynamaxBlocked": true
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:kirlia",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["hula"],
+      "model": "cobblemon:kirlia_hula.geo",
+      "texture": "cobblemon:textures/pokemon/0281_kirlia/kirlia_hula.png"
+    },
+    {
+      "aspects": ["shiny", "hula"],
+      "texture": "cobblemon:textures/pokemon/0281_kirlia/kirlia_hula_shiny.png"
+    }
+  ]
+}

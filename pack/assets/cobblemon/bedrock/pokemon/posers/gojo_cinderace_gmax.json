@@ -1,0 +1,85 @@
+{
+  "head": "head",
+  "portraitScale": 1.25,
+  "portraitTranslation": [
+    0,
+    2.8,
+    0
+  ],
+  "profileScale": 0.4,
+  "profileTranslation": [
+    0,
+    1.2,
+    0
+  ],
+  "rootBone": "gojo_cinderace_gmax",
+  "animations": {
+    "cry": "q.bedrock_stateful('gojo_cinderace_gmax', 'cry')",
+    "physical": "q.bedrock_primary('gojo_cinderace_gmax', 'signature', q.curve('symmetrical'))",
+      "special": "q.bedrock_primary('gojo_cinderace_gmax', 'signature', q.curve('symmetrical'))"
+  },
+"poses": {
+    "battle-idle": {
+      "poseName": "battle-idle",
+      "poseTypes": [
+        "STAND",
+        "PROFILE"
+      ],
+      "isBattle": true,
+      "animations": [
+        "look",
+        "bedrock(gojo_cinderace_gmax, ground_idle)"
+      ],
+      "quirks": [
+        {
+          "name": "blink",
+          "animations": [
+            "bedrock(gojo_cinderace_gmax, blink)"
+          ]
+        }
+      ]
+    },
+    "standing": {
+      "poseName": "standing",
+      "transformTicks": 10,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "HOVER",
+        "FLY"
+      ],
+      "isBattle": false,
+      "animations": [
+        "look",
+        "q.bedrock(gojo_cinderace_gmax, ground_idle)"
+      ],
+      "quirks": [
+        {
+          "name": "blink",
+          "animations": [
+            "q.bedrock_quirk('gojo_cinderace_gmax', 'blink')"
+          ]
+        }
+      ]
+    },
+    "walking": {
+      "poseName": "walking",
+      "transformTicks": 10,
+      "poseTypes": [
+        "WALK"
+      ],
+      "animations": [
+        "q.bedrock('gojo_cinderace_gmax', 'ground_walk')"
+      ],
+      "quirks": [
+        {
+          "name": "blink",
+          "animations": [
+            "q.bedrock_quirk('gojo_cinderace_gmax', 'blink')"
+          ]
+        }
+      ]
+    }
+  }
+}

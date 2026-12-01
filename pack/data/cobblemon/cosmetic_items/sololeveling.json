@@ -1,0 +1,9 @@
+{
+  "pokemon": ["durant","ceruledge","beartic","chesnaught","aerodactyl","emboar"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:black_wool",
+      "aspects": ["sololeveling"]
+    }
+  ]
+}

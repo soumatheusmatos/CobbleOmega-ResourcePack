@@ -1,0 +1,16 @@
+{
+  "species": "cobblemon:feraligatr",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["assault"],
+      "poser": "cobblemon:feraligatr_assault",
+      "model": "cobblemon:feraligatr_assault.geo",
+      "texture": "cobblemon:textures/pokemon/0160_feraligatr/feraligatr_assault.png"
+    },
+    {
+      "aspects": ["shiny", "assault"],
+      "texture": "cobblemon:textures/pokemon/0160_feraligatr/feraligatr_assault_shiny.png"
+    }
+  ]
+}

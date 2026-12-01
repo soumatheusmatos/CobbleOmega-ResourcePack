@@ -1,0 +1,9 @@
+{
+  "pokemon": ["zoroark"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:melon_slice",
+      "aspects": ["summer"]
+    }
+  ]
+}

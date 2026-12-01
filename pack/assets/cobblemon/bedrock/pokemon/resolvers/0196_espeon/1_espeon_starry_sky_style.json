@@ -1,0 +1,31 @@
+{
+  "species": "cobblemon:espeon",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["starry_sky_style"],
+      "model": "cobblemon:starry_sky_espeon.geo",
+      "texture": "cobblemon:textures/pokemon/0196_espeon/espeon_starry_sky.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0196_espeon/espeon_starry_sky_emissive.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": ["shiny", "starry_sky_style"],
+      "texture": "cobblemon:textures/pokemon/0196_espeon/espeon_starry_sky_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0196_espeon/espeon_starry_sky_emissive.png",
+          "translucent": true
+        }
+      ]
+    }
+  ]
+}

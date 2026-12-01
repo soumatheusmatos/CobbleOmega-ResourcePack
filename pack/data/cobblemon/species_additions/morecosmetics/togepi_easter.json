@@ -1,0 +1,9 @@
+{
+  "target": "cobblemon:togepi",
+  "forms": [
+    {
+      "name": "Easter",
+      "aspects": [ "easter" ]
+    }
+  ]
+}

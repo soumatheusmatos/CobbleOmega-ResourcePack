@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:dedenne",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["beach"],
+      "model": "cobblemon:dedenne_beach.geo",
+      "texture": "cobblemon:textures/pokemon/0702_dedenne/dedenne_beach.png"
+    },
+    {
+      "aspects": ["shiny", "beach"],
+      "texture": "cobblemon:textures/pokemon/0702_dedenne/dedenne_beach_shiny.png"
+    }
+  ]
+}

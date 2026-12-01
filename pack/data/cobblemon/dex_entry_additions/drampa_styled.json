@@ -1,0 +1,9 @@
+{
+  "entryId": "cobblemon:drampa",
+  "forms": [
+    {
+      "displayForm": "Newyear",
+      "unlockForms": ["Newyear"]
+    }
+  ]
+}

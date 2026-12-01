@@ -1,0 +1,52 @@
+{
+  "species": "cobblemon:emboar",
+  "order": 4,
+  "variations": [
+    {
+      "aspects": [
+        "mega",
+        "sololeveling"
+      ],
+      "poser": "cobblemon:tusk_emboar_mega",
+      "model": "cobblemon:tusk_emboar_mega.geo",
+      "texture": "cobblemon:textures/pokemon/tusk_emboar/tusk_emboar_mega.png",
+      "layers": [
+        {
+          "name": "glow",
+          "texture": "cobblemon:textures/pokemon/tusk_emboar/tusk_emboar_mega.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "mega",
+        "shiny",
+        "sololeveling"
+      ],
+      "texture": "cobblemon:textures/pokemon/tusk_emboar/tusk_emboar_mega_shiny.png",
+      "layers": [
+        {
+          "name": "glow",
+          "texture": "cobblemon:textures/pokemon/tusk_emboar/tusk_emboar_mega_shiny.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "sololeveling"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/tusk_emboar/tusk_emboar_mega_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "species": "cobblemon:cinderace",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "sonic"
+      ],
+      "poser": "cobblemon:sonic_cinderace",
+      "model": "cobblemon:sonic_cinderace.geo",
+      "texture": "cobblemon:textures/pokemon/sonic_cinderace/sonic_cinderace.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": false,
+          "texture": "cobblemon:textures/pokemon/sonic_cinderace/sonic_cinderace.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "sonic"
+      ],
+      "texture": "cobblemon:textures/pokemon/sonic_cinderace/sonic_cinderace_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": false,
+          "texture": "cobblemon:textures/pokemon/sonic_cinderace/sonic_cinderace_shiny.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "sonicexe"
+      ],
+      "poser": "cobblemon:sonic_cinderace",
+      "model": "cobblemon:sonic_cinderace.geo",
+      "texture": "cobblemon:textures/pokemon/sonic_cinderace/sonic_cinderace_exe.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/sonic_cinderace/sonic_cinderace_exe_eyes.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "sonicexe"
+      ],
+      "texture": "cobblemon:textures/pokemon/sonic_cinderace/sonic_cinderace_exe_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/sonic_cinderace/sonic_cinderace_exe_eyes.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "sonic"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/sonic_cinderace/sonic_cinderace_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "pokemon": ["ninetales"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:blue_ice",
+      "aspects": ["ice"]
+    }
+  ]
+}

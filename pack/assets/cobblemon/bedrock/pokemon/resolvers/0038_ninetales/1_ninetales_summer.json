@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:ninetales",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["summer"],
+      "model": "cobblemon:ninetales_summer.geo",
+      "texture": "cobblemon:textures/pokemon/0038_ninetales/ninetales_summer.png"
+    },
+    {
+      "aspects": ["shiny", "summer"],
+      "texture": "cobblemon:textures/pokemon/0038_ninetales/ninetales_summer_shiny.png"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "species": "cobblemon:electivire",
+  "order": 50,
+  "variations": [
+    {
+      "aspects": [
+        "storm_shogun"
+      ],
+      "model": "cobblemon:electivire_storm_shogun.geo",
+      "texture": "cobblemon:textures/pokemon/0466_electivire/electivire_storm_shogun.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "storm_shogun"
+      ],
+      "texture": "cobblemon:textures/pokemon/0466_electivire/electivire_storm_shogun_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "storm_shogun"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0466_electivire/electivire_storm_shogun_layer_alpha_eyes_alpha_eyes.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2048 @@
+{
+ "parent": "minecraft:item/generated",
+ "textures": {
+  "layer0": "minecraft:item/paper"
+ },
+ "overrides": [
+  {
+   "predicate": {
+    "custom_model_data": 740001
+   },
+   "model": "cobblecore:item/kanto_league_trophy"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 740002
+   },
+   "model": "cobblecore:item/johto_league_trophy"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 740003
+   },
+   "model": "cobblecore:item/hoenn_league_trophy"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 740004
+   },
+   "model": "cobblecore:item/sinnoh_league_trophy"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 740005
+   },
+   "model": "cobblecore:item/champion_trophy_gold"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 740006
+   },
+   "model": "cobblecore:item/runnerup_trophy_silver"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 740007
+   },
+   "model": "cobblecore:item/semifinal_trophy_bronze"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 760001
+   },
+   "model": "cobblecore:item/mission_repeatable"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 760002
+   },
+   "model": "cobblecore:item/mission_main"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 760003
+   },
+   "model": "cobblecore:item/mission_active"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 760004
+   },
+   "model": "cobblecore:item/mission_ready"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 760005
+   },
+   "model": "cobblecore:item/mission_available"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 770001
+   },
+   "model": "cobblecore:item/rumor_chat"
+  },
+  {
+   "model": "cobblecore:item/mayor_crown",
+   "predicate": {
+    "custom_model_data": 770002
+   }
+  },
+  {
+   "predicate": {
+    "custom_model_data": 770003
+   },
+   "model": "cobblecore:item/rumor_news"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 780001
+   },
+   "model": "cobblecore:item/ess_overworld"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 780002
+   },
+   "model": "cobblecore:item/ess_nether"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 780003
+   },
+   "model": "cobblecore:item/ess_end"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 781001
+   },
+   "model": "item/scrolls/generic"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 781002
+   },
+   "model": "item/scrolls/green"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 781003
+   },
+   "model": "item/scrolls/blue"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 781004
+   },
+   "model": "item/scrolls/purple"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 781005
+   },
+   "model": "item/scrolls/yellow"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 781006
+   },
+   "model": "item/scrolls/ancient"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 790001
+   },
+   "model": "cobblecrates:item/type_normal"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 790002
+   },
+   "model": "cobblecrates:item/type_fire"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 790003
+   },
+   "model": "cobblecrates:item/type_water"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 790004
+   },
+   "model": "cobblecrates:item/type_grass"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 790005
+   },
+   "model": "cobblecrates:item/type_electric"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 790006
+   },
+   "model": "cobblecrates:item/type_ice"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 790007
+   },
+   "model": "cobblecrates:item/type_fighting"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 790008
+   },
+   "model": "cobblecrates:item/type_poison"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 790009
+   },
+   "model": "cobblecrates:item/type_ground"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 790010
+   },
+   "model": "cobblecrates:item/type_flying"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 790011
+   },
+   "model": "cobblecrates:item/type_psychic"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 790012
+   },
+   "model": "cobblecrates:item/type_bug"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 790013
+   },
+   "model": "cobblecrates:item/type_rock"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 790014
+   },
+   "model": "cobblecrates:item/type_ghost"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 790015
+   },
+   "model": "cobblecrates:item/type_dragon"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 790016
+   },
+   "model": "cobblecrates:item/type_dark"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 790017
+   },
+   "model": "cobblecrates:item/type_steel"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 790018
+   },
+   "model": "cobblecrates:item/type_fairy"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100000
+   },
+   "model": "cobbleitems:item/cosmetic/mega_charizard_x/mcx_horns"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100001
+   },
+   "model": "cobbleitems:item/cosmetic/mega_charizard_x/mcx_tail"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100002
+   },
+   "model": "cobbleitems:item/cosmetic/mega_charizard_x/mcx_bone_wings_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100003
+   },
+   "model": "cobbleitems:item/cosmetic/mega_charizard_x/mcx_bone_wings_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100004
+   },
+   "model": "cobbleitems:item/cosmetic/mega_charizard_x/mcx_bone_wings_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100005
+   },
+   "model": "cobbleitems:item/cosmetic/mega_charizard_x/mcx_bone_wings_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100006
+   },
+   "model": "cobbleitems:item/cosmetic/mega_charizard_x/mcx_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100007
+   },
+   "model": "cobbleitems:item/cosmetic/mega_charizard_x/mcx_flame_wings_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100008
+   },
+   "model": "cobbleitems:item/cosmetic/mega_charizard_x/mcx_flame_wings_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100009
+   },
+   "model": "cobbleitems:item/cosmetic/mega_charizard_x/mcx_flame_wings_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100010
+   },
+   "model": "cobbleitems:item/cosmetic/mega_charizard_x/mcx_flame_wings_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100011
+   },
+   "model": "cobbleitems:item/cosmetic/mega_charizard_y/mcy_crown"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100012
+   },
+   "model": "cobbleitems:item/cosmetic/mega_charizard_y/mcy_pauldrons"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100013
+   },
+   "model": "cobbleitems:item/cosmetic/mega_charizard_y/mcy_tail"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100014
+   },
+   "model": "cobbleitems:item/cosmetic/mega_charizard_y/mcy_sun_wings_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100015
+   },
+   "model": "cobbleitems:item/cosmetic/mega_charizard_y/mcy_sun_wings_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100016
+   },
+   "model": "cobbleitems:item/cosmetic/mega_charizard_y/mcy_sun_wings_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100017
+   },
+   "model": "cobbleitems:item/cosmetic/mega_charizard_y/mcy_sun_wings_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100018
+   },
+   "model": "cobbleitems:item/cosmetic/mega_charizard_y/mcy_sun_halo"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100019
+   },
+   "model": "cobbleitems:item/cosmetic/mega_lucario/ml_aura_ears"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100020
+   },
+   "model": "cobbleitems:item/cosmetic/mega_lucario/ml_bracers"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100021
+   },
+   "model": "cobbleitems:item/cosmetic/mega_lucario/ml_spike_pads"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100022
+   },
+   "model": "cobbleitems:item/cosmetic/mega_lucario/ml_aura_ribbons"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100023
+   },
+   "model": "cobbleitems:item/cosmetic/mega_lucario/ml_aura_spheres_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100024
+   },
+   "model": "cobbleitems:item/cosmetic/mega_lucario/ml_aura_spheres_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100025
+   },
+   "model": "cobbleitems:item/cosmetic/mega_lucario/ml_aura_spheres_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100026
+   },
+   "model": "cobbleitems:item/cosmetic/mega_lucario/ml_aura_spheres_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100027
+   },
+   "model": "cobbleitems:item/cosmetic/mega_gengar/mg_ears"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100028
+   },
+   "model": "cobbleitems:item/cosmetic/mega_gengar/mg_grin"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100029
+   },
+   "model": "cobbleitems:item/cosmetic/mega_gengar/mg_spikes"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100030
+   },
+   "model": "cobbleitems:item/cosmetic/mega_gengar/mg_void_portal"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100031
+   },
+   "model": "cobbleitems:item/cosmetic/mega_gengar/mg_signature"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100032
+   },
+   "model": "cobbleitems:item/cosmetic/mega_absol/mab_horn"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100033
+   },
+   "model": "cobbleitems:item/cosmetic/mega_absol/mab_fur_tail"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100034
+   },
+   "model": "cobbleitems:item/cosmetic/mega_absol/mab_side_wing"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100035
+   },
+   "model": "cobbleitems:item/cosmetic/mega_absol/mab_cloak"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100036
+   },
+   "model": "cobbleitems:item/cosmetic/mega_absol/mab_giant_wing_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100037
+   },
+   "model": "cobbleitems:item/cosmetic/mega_absol/mab_giant_wing_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100038
+   },
+   "model": "cobbleitems:item/cosmetic/mega_absol/mab_giant_wing_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100039
+   },
+   "model": "cobbleitems:item/cosmetic/mega_absol/mab_giant_wing_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100040
+   },
+   "model": "cobbleitems:item/cosmetic/mega_gardevoir/mgv_tiara"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100041
+   },
+   "model": "cobbleitems:item/cosmetic/mega_gardevoir/mgv_veil"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100042
+   },
+   "model": "cobbleitems:item/cosmetic/mega_gardevoir/mgv_gown"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100043
+   },
+   "model": "cobbleitems:item/cosmetic/mega_gardevoir/mgv_petal_aura_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100044
+   },
+   "model": "cobbleitems:item/cosmetic/mega_gardevoir/mgv_petal_aura_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100045
+   },
+   "model": "cobbleitems:item/cosmetic/mega_gardevoir/mgv_petal_aura_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100046
+   },
+   "model": "cobbleitems:item/cosmetic/mega_gardevoir/mgv_petal_aura_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100047
+   },
+   "model": "cobbleitems:item/cosmetic/mega_gardevoir/mgv_spectral_gown_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100048
+   },
+   "model": "cobbleitems:item/cosmetic/mega_gardevoir/mgv_spectral_gown_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100049
+   },
+   "model": "cobbleitems:item/cosmetic/mega_gallade/mgl_helm"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100050
+   },
+   "model": "cobbleitems:item/cosmetic/mega_gallade/mgl_arm_blades"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100051
+   },
+   "model": "cobbleitems:item/cosmetic/mega_gallade/mgl_cloak"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100052
+   },
+   "model": "cobbleitems:item/cosmetic/mega_gallade/mgl_blade_wings_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100053
+   },
+   "model": "cobbleitems:item/cosmetic/mega_gallade/mgl_blade_wings_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100054
+   },
+   "model": "cobbleitems:item/cosmetic/mega_gallade/mgl_blade_wings_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100055
+   },
+   "model": "cobbleitems:item/cosmetic/mega_gallade/mgl_blade_wings_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100056
+   },
+   "model": "cobbleitems:item/cosmetic/mega_gallade/mgl_psy_blades"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100057
+   },
+   "model": "cobbleitems:item/cosmetic/mega_sceptile/msc_crest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100058
+   },
+   "model": "cobbleitems:item/cosmetic/mega_sceptile/msc_seeds"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100059
+   },
+   "model": "cobbleitems:item/cosmetic/mega_sceptile/msc_heavy_tail"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100060
+   },
+   "model": "cobbleitems:item/cosmetic/mega_sceptile/msc_vines"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100061
+   },
+   "model": "cobbleitems:item/cosmetic/mega_sceptile/msc_jungle_tail"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100062
+   },
+   "model": "cobbleitems:item/cosmetic/mega_blaziken/mbz_plume"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100063
+   },
+   "model": "cobbleitems:item/cosmetic/mega_blaziken/mbz_bracers"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100064
+   },
+   "model": "cobbleitems:item/cosmetic/mega_blaziken/mbz_greaves"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100065
+   },
+   "model": "cobbleitems:item/cosmetic/mega_blaziken/mbz_flame_cape_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100066
+   },
+   "model": "cobbleitems:item/cosmetic/mega_blaziken/mbz_flame_cape_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100067
+   },
+   "model": "cobbleitems:item/cosmetic/mega_blaziken/mbz_fists_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100068
+   },
+   "model": "cobbleitems:item/cosmetic/mega_blaziken/mbz_fists_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100069
+   },
+   "model": "cobbleitems:item/cosmetic/mega_metagross/mmg_x_visor"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100070
+   },
+   "model": "cobbleitems:item/cosmetic/mega_metagross/mmg_shoulders"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100071
+   },
+   "model": "cobbleitems:item/cosmetic/mega_metagross/mmg_claws_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100072
+   },
+   "model": "cobbleitems:item/cosmetic/mega_metagross/mmg_claws_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100073
+   },
+   "model": "cobbleitems:item/cosmetic/mega_metagross/mmg_core"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100074
+   },
+   "model": "cobbleitems:item/cosmetic/mega_metagross/mmg_orbital_arms_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100075
+   },
+   "model": "cobbleitems:item/cosmetic/mega_metagross/mmg_orbital_arms_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100076
+   },
+   "model": "cobbleitems:item/cosmetic/rayquaza/ray_horns"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100077
+   },
+   "model": "cobbleitems:item/cosmetic/rayquaza/ray_rune_belt"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100078
+   },
+   "model": "cobbleitems:item/cosmetic/rayquaza/ray_serpent_tail"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100079
+   },
+   "model": "cobbleitems:item/cosmetic/rayquaza/ray_spiral_dragon_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100080
+   },
+   "model": "cobbleitems:item/cosmetic/rayquaza/ray_spiral_dragon_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100081
+   },
+   "model": "cobbleitems:item/cosmetic/rayquaza/ray_spiral_dragon_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100082
+   },
+   "model": "cobbleitems:item/cosmetic/rayquaza/ray_spiral_dragon_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100083
+   },
+   "model": "cobbleitems:item/cosmetic/rayquaza/ray_emerald_rings_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100084
+   },
+   "model": "cobbleitems:item/cosmetic/rayquaza/ray_emerald_rings_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100085
+   },
+   "model": "cobbleitems:item/cosmetic/rayquaza/ray_emerald_rings_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100086
+   },
+   "model": "cobbleitems:item/cosmetic/rayquaza/ray_emerald_rings_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100087
+   },
+   "model": "cobbleitems:item/cosmetic/giratina/gir_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100088
+   },
+   "model": "cobbleitems:item/cosmetic/giratina/gir_claws"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100089
+   },
+   "model": "cobbleitems:item/cosmetic/giratina/gir_wings_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100090
+   },
+   "model": "cobbleitems:item/cosmetic/giratina/gir_wings_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100091
+   },
+   "model": "cobbleitems:item/cosmetic/giratina/gir_wings_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100092
+   },
+   "model": "cobbleitems:item/cosmetic/giratina/gir_wings_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100093
+   },
+   "model": "cobbleitems:item/cosmetic/giratina/gir_torn_halo"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100094
+   },
+   "model": "cobbleitems:item/cosmetic/giratina/gir_distortion_wings_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100095
+   },
+   "model": "cobbleitems:item/cosmetic/giratina/gir_distortion_wings_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100096
+   },
+   "model": "cobbleitems:item/cosmetic/giratina/gir_distortion_wings_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100097
+   },
+   "model": "cobbleitems:item/cosmetic/giratina/gir_distortion_wings_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100098
+   },
+   "model": "cobbleitems:item/cosmetic/dialga/dia_crown"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100099
+   },
+   "model": "cobbleitems:item/cosmetic/dialga/dia_chest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100100
+   },
+   "model": "cobbleitems:item/cosmetic/dialga/dia_crystals"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100101
+   },
+   "model": "cobbleitems:item/cosmetic/dialga/dia_clock_ring_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100102
+   },
+   "model": "cobbleitems:item/cosmetic/dialga/dia_clock_ring_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100103
+   },
+   "model": "cobbleitems:item/cosmetic/dialga/dia_clock_ring_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100104
+   },
+   "model": "cobbleitems:item/cosmetic/dialga/dia_clock_ring_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100105
+   },
+   "model": "cobbleitems:item/cosmetic/dialga/dia_time_halo"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100106
+   },
+   "model": "cobbleitems:item/cosmetic/palkia/pal_tiara"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100107
+   },
+   "model": "cobbleitems:item/cosmetic/palkia/pal_shoulders"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100108
+   },
+   "model": "cobbleitems:item/cosmetic/palkia/pal_wings_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100109
+   },
+   "model": "cobbleitems:item/cosmetic/palkia/pal_wings_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100110
+   },
+   "model": "cobbleitems:item/cosmetic/palkia/pal_wings_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100111
+   },
+   "model": "cobbleitems:item/cosmetic/palkia/pal_wings_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100112
+   },
+   "model": "cobbleitems:item/cosmetic/palkia/pal_rifts"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100113
+   },
+   "model": "cobbleitems:item/cosmetic/palkia/pal_arcs"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100114
+   },
+   "model": "cobbleitems:item/cosmetic/arceus/arc_crown"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100115
+   },
+   "model": "cobbleitems:item/cosmetic/arceus/arc_small_rings"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100116
+   },
+   "model": "cobbleitems:item/cosmetic/arceus/arc_mantle"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100117
+   },
+   "model": "cobbleitems:item/cosmetic/arceus/arc_sacred_ring"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100118
+   },
+   "model": "cobbleitems:item/cosmetic/arceus/arc_signature_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100119
+   },
+   "model": "cobbleitems:item/cosmetic/arceus/arc_signature_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100120
+   },
+   "model": "cobbleitems:item/cosmetic/arceus/arc_signature_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100121
+   },
+   "model": "cobbleitems:item/cosmetic/arceus/arc_signature_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100122
+   },
+   "model": "cobbleitems:item/cosmetic/darkrai/drk_collar"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100123
+   },
+   "model": "cobbleitems:item/cosmetic/darkrai/drk_hood"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100124
+   },
+   "model": "cobbleitems:item/cosmetic/darkrai/drk_smoke_shoulders"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100125
+   },
+   "model": "cobbleitems:item/cosmetic/darkrai/drk_nightmare_cloak_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100126
+   },
+   "model": "cobbleitems:item/cosmetic/darkrai/drk_nightmare_cloak_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100127
+   },
+   "model": "cobbleitems:item/cosmetic/darkrai/drk_night_fog"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100128
+   },
+   "model": "cobbleitems:item/cosmetic/lugia/lug_crest"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100129
+   },
+   "model": "cobbleitems:item/cosmetic/lugia/lug_wave_bracers"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100130
+   },
+   "model": "cobbleitems:item/cosmetic/lugia/lug_wings_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100131
+   },
+   "model": "cobbleitems:item/cosmetic/lugia/lug_wings_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100132
+   },
+   "model": "cobbleitems:item/cosmetic/lugia/lug_wings_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100133
+   },
+   "model": "cobbleitems:item/cosmetic/lugia/lug_wings_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100134
+   },
+   "model": "cobbleitems:item/cosmetic/lugia/lug_current_halo_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100135
+   },
+   "model": "cobbleitems:item/cosmetic/lugia/lug_current_halo_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100136
+   },
+   "model": "cobbleitems:item/cosmetic/lugia/lug_current_halo_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100137
+   },
+   "model": "cobbleitems:item/cosmetic/lugia/lug_current_halo_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100138
+   },
+   "model": "cobbleitems:item/cosmetic/lugia/lug_guardian_wings_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100139
+   },
+   "model": "cobbleitems:item/cosmetic/lugia/lug_guardian_wings_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100140
+   },
+   "model": "cobbleitems:item/cosmetic/lugia/lug_guardian_wings_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100141
+   },
+   "model": "cobbleitems:item/cosmetic/lugia/lug_guardian_wings_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100142
+   },
+   "model": "cobbleitems:item/cosmetic/ho_oh/hoh_crown"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100143
+   },
+   "model": "cobbleitems:item/cosmetic/ho_oh/hoh_tail"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100144
+   },
+   "model": "cobbleitems:item/cosmetic/ho_oh/hoh_mantle"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100145
+   },
+   "model": "cobbleitems:item/cosmetic/ho_oh/hoh_phoenix_wings_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100146
+   },
+   "model": "cobbleitems:item/cosmetic/ho_oh/hoh_phoenix_wings_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100147
+   },
+   "model": "cobbleitems:item/cosmetic/ho_oh/hoh_phoenix_wings_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100148
+   },
+   "model": "cobbleitems:item/cosmetic/ho_oh/hoh_phoenix_wings_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100149
+   },
+   "model": "cobbleitems:item/cosmetic/ho_oh/hoh_seven_plumes_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100150
+   },
+   "model": "cobbleitems:item/cosmetic/ho_oh/hoh_seven_plumes_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100151
+   },
+   "model": "cobbleitems:item/cosmetic/ho_oh/hoh_seven_plumes_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100152
+   },
+   "model": "cobbleitems:item/cosmetic/ho_oh/hoh_seven_plumes_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100153
+   },
+   "model": "cobbleitems:item/cosmetic/xerneas/xer_small_horns"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100154
+   },
+   "model": "cobbleitems:item/cosmetic/xerneas/xer_floral_shoulders"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100155
+   },
+   "model": "cobbleitems:item/cosmetic/xerneas/xer_branches"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100156
+   },
+   "model": "cobbleitems:item/cosmetic/xerneas/xer_divine_antlers"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100157
+   },
+   "model": "cobbleitems:item/cosmetic/xerneas/xer_shining_antlers"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100158
+   },
+   "model": "cobbleitems:item/cosmetic/yveltal/yve_claws"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100159
+   },
+   "model": "cobbleitems:item/cosmetic/yveltal/yve_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100160
+   },
+   "model": "cobbleitems:item/cosmetic/yveltal/yve_y_wings_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100161
+   },
+   "model": "cobbleitems:item/cosmetic/yveltal/yve_y_wings_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100162
+   },
+   "model": "cobbleitems:item/cosmetic/yveltal/yve_y_wings_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100163
+   },
+   "model": "cobbleitems:item/cosmetic/yveltal/yve_y_wings_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100164
+   },
+   "model": "cobbleitems:item/cosmetic/yveltal/yve_destruction"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100165
+   },
+   "model": "cobbleitems:item/cosmetic/yveltal/yve_demon_wings_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100166
+   },
+   "model": "cobbleitems:item/cosmetic/yveltal/yve_demon_wings_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100167
+   },
+   "model": "cobbleitems:item/cosmetic/yveltal/yve_demon_wings_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100168
+   },
+   "model": "cobbleitems:item/cosmetic/yveltal/yve_demon_wings_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100169
+   },
+   "model": "cobbleitems:item/cosmetic/ghost_type/gho_hat"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100170
+   },
+   "model": "cobbleitems:item/cosmetic/ghost_type/gho_hands"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100171
+   },
+   "model": "cobbleitems:item/cosmetic/ghost_type/gho_tail"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100172
+   },
+   "model": "cobbleitems:item/cosmetic/ghost_type/gho_veil_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100173
+   },
+   "model": "cobbleitems:item/cosmetic/ghost_type/gho_veil_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100174
+   },
+   "model": "cobbleitems:item/cosmetic/ghost_type/gho_eyes_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100175
+   },
+   "model": "cobbleitems:item/cosmetic/ghost_type/gho_eyes_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100176
+   },
+   "model": "cobbleitems:item/cosmetic/ghost_type/gho_eyes_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100177
+   },
+   "model": "cobbleitems:item/cosmetic/ghost_type/gho_eyes_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100178
+   },
+   "model": "cobbleitems:item/cosmetic/dragon_type/drg_horns"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100179
+   },
+   "model": "cobbleitems:item/cosmetic/dragon_type/drg_scaled_pads"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100180
+   },
+   "model": "cobbleitems:item/cosmetic/dragon_type/drg_tail"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100181
+   },
+   "model": "cobbleitems:item/cosmetic/dragon_type/drg_giant_wings_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100182
+   },
+   "model": "cobbleitems:item/cosmetic/dragon_type/drg_giant_wings_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100183
+   },
+   "model": "cobbleitems:item/cosmetic/dragon_type/drg_giant_wings_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100184
+   },
+   "model": "cobbleitems:item/cosmetic/dragon_type/drg_giant_wings_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100185
+   },
+   "model": "cobbleitems:item/cosmetic/dragon_type/drg_scale_spine"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100186
+   },
+   "model": "cobbleitems:item/cosmetic/fairy_type/fai_tiara"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100187
+   },
+   "model": "cobbleitems:item/cosmetic/fairy_type/fai_small_wings_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100188
+   },
+   "model": "cobbleitems:item/cosmetic/fairy_type/fai_small_wings_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100189
+   },
+   "model": "cobbleitems:item/cosmetic/fairy_type/fai_small_wings_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100190
+   },
+   "model": "cobbleitems:item/cosmetic/fairy_type/fai_small_wings_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100191
+   },
+   "model": "cobbleitems:item/cosmetic/fairy_type/fai_ribbons"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100192
+   },
+   "model": "cobbleitems:item/cosmetic/fairy_type/fai_star_aura_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100193
+   },
+   "model": "cobbleitems:item/cosmetic/fairy_type/fai_star_aura_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100194
+   },
+   "model": "cobbleitems:item/cosmetic/fairy_type/fai_star_aura_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100195
+   },
+   "model": "cobbleitems:item/cosmetic/fairy_type/fai_star_aura_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100196
+   },
+   "model": "cobbleitems:item/cosmetic/fairy_type/fai_fairy_wings_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100197
+   },
+   "model": "cobbleitems:item/cosmetic/fairy_type/fai_fairy_wings_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100198
+   },
+   "model": "cobbleitems:item/cosmetic/fairy_type/fai_fairy_wings_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100199
+   },
+   "model": "cobbleitems:item/cosmetic/fairy_type/fai_fairy_wings_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100200
+   },
+   "model": "cobbleitems:item/cosmetic/dark_type/drk_half_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100201
+   },
+   "model": "cobbleitems:item/cosmetic/dark_type/drt_short_cloak"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100202
+   },
+   "model": "cobbleitems:item/cosmetic/dark_type/drt_shadow_claws"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100203
+   },
+   "model": "cobbleitems:item/cosmetic/dark_type/drt_shard_wings_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100204
+   },
+   "model": "cobbleitems:item/cosmetic/dark_type/drt_shard_wings_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100205
+   },
+   "model": "cobbleitems:item/cosmetic/dark_type/drt_shard_wings_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100206
+   },
+   "model": "cobbleitems:item/cosmetic/dark_type/drt_shard_wings_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100207
+   },
+   "model": "cobbleitems:item/cosmetic/dark_type/drt_eclipse"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100208
+   },
+   "model": "cobbleitems:item/cosmetic/psychic_type/psy_band"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100209
+   },
+   "model": "cobbleitems:item/cosmetic/psychic_type/psy_gems_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100210
+   },
+   "model": "cobbleitems:item/cosmetic/psychic_type/psy_gems_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100211
+   },
+   "model": "cobbleitems:item/cosmetic/psychic_type/psy_hood"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100212
+   },
+   "model": "cobbleitems:item/cosmetic/psychic_type/psy_symbols_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100213
+   },
+   "model": "cobbleitems:item/cosmetic/psychic_type/psy_symbols_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100214
+   },
+   "model": "cobbleitems:item/cosmetic/psychic_type/psy_symbols_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100215
+   },
+   "model": "cobbleitems:item/cosmetic/psychic_type/psy_symbols_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100216
+   },
+   "model": "cobbleitems:item/cosmetic/psychic_type/psy_tk_crown"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100217
+   },
+   "model": "cobbleitems:item/cosmetic/ice_type/ice_horns"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100218
+   },
+   "model": "cobbleitems:item/cosmetic/ice_type/ice_crystal_pads"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100219
+   },
+   "model": "cobbleitems:item/cosmetic/ice_type/ice_frozen_cloak"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100220
+   },
+   "model": "cobbleitems:item/cosmetic/ice_type/ice_wings_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100221
+   },
+   "model": "cobbleitems:item/cosmetic/ice_type/ice_wings_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100222
+   },
+   "model": "cobbleitems:item/cosmetic/ice_type/ice_wings_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100223
+   },
+   "model": "cobbleitems:item/cosmetic/ice_type/ice_wings_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100224
+   },
+   "model": "cobbleitems:item/cosmetic/ice_type/ice_snow_crown"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100225
+   },
+   "model": "cobbleitems:item/cosmetic/villain_team/vil_visor"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100226
+   },
+   "model": "cobbleitems:item/cosmetic/villain_team/vil_shoulders"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100227
+   },
+   "model": "cobbleitems:item/cosmetic/villain_team/vil_jetpack"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100228
+   },
+   "model": "cobbleitems:item/cosmetic/villain_team/vil_command_cape"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100229
+   },
+   "model": "cobbleitems:item/cosmetic/villain_team/vil_boss_headset"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100230
+   },
+   "model": "cobbleitems:item/cosmetic/ancient_ruins/rui_rune_band"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100231
+   },
+   "model": "cobbleitems:item/cosmetic/ancient_ruins/rui_stone_pads"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100232
+   },
+   "model": "cobbleitems:item/cosmetic/ancient_ruins/rui_ritual_mask"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100233
+   },
+   "model": "cobbleitems:item/cosmetic/ancient_ruins/rui_relics_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100234
+   },
+   "model": "cobbleitems:item/cosmetic/ancient_ruins/rui_relics_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100235
+   },
+   "model": "cobbleitems:item/cosmetic/ancient_ruins/rui_ancient_halo"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100236
+   },
+   "model": "cobbleitems:item/cosmetic/halloween/hal_witch_hat"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100237
+   },
+   "model": "cobbleitems:item/cosmetic/halloween/hal_ghost_buddy_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100238
+   },
+   "model": "cobbleitems:item/cosmetic/halloween/hal_ghost_buddy_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100239
+   },
+   "model": "cobbleitems:item/cosmetic/halloween/hal_ghost_buddy_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100240
+   },
+   "model": "cobbleitems:item/cosmetic/halloween/hal_ghost_buddy_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100241
+   },
+   "model": "cobbleitems:item/cosmetic/halloween/hal_smoke_tail"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100242
+   },
+   "model": "cobbleitems:item/cosmetic/halloween/hal_bat_wings_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100243
+   },
+   "model": "cobbleitems:item/cosmetic/halloween/hal_bat_wings_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100244
+   },
+   "model": "cobbleitems:item/cosmetic/halloween/hal_bat_wings_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100245
+   },
+   "model": "cobbleitems:item/cosmetic/halloween/hal_bat_wings_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100246
+   },
+   "model": "cobbleitems:item/cosmetic/halloween/hal_cursed_lantern"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100247
+   },
+   "model": "cobbleitems:item/cosmetic/champion/cha_sash"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100248
+   },
+   "model": "cobbleitems:item/cosmetic/champion/cha_short_cape"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100249
+   },
+   "model": "cobbleitems:item/cosmetic/champion/cha_crown"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100250
+   },
+   "model": "cobbleitems:item/cosmetic/champion/cha_laurels_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100251
+   },
+   "model": "cobbleitems:item/cosmetic/champion/cha_laurels_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100252
+   },
+   "model": "cobbleitems:item/cosmetic/champion/cha_laurels_f2"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100253
+   },
+   "model": "cobbleitems:item/cosmetic/champion/cha_laurels_f3"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100254
+   },
+   "model": "cobbleitems:item/cosmetic/champion/cha_legend_cape_f0"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7100255
+   },
+   "model": "cobbleitems:item/cosmetic/champion/cha_legend_cape_f1"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300000
+   },
+   "model": "cobblecrates:item/crate_chest/normal_base"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300001
+   },
+   "model": "cobblecrates:item/crate_chest/normal_lid"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300002
+   },
+   "model": "cobblecrates:item/crate_chest/fire_base"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300003
+   },
+   "model": "cobblecrates:item/crate_chest/fire_lid"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300004
+   },
+   "model": "cobblecrates:item/crate_chest/water_base"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300005
+   },
+   "model": "cobblecrates:item/crate_chest/water_lid"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300006
+   },
+   "model": "cobblecrates:item/crate_chest/electric_base"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300007
+   },
+   "model": "cobblecrates:item/crate_chest/electric_lid"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300008
+   },
+   "model": "cobblecrates:item/crate_chest/grass_base"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300009
+   },
+   "model": "cobblecrates:item/crate_chest/grass_lid"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300010
+   },
+   "model": "cobblecrates:item/crate_chest/ice_base"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300011
+   },
+   "model": "cobblecrates:item/crate_chest/ice_lid"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300012
+   },
+   "model": "cobblecrates:item/crate_chest/fighting_base"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300013
+   },
+   "model": "cobblecrates:item/crate_chest/fighting_lid"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300014
+   },
+   "model": "cobblecrates:item/crate_chest/poison_base"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300015
+   },
+   "model": "cobblecrates:item/crate_chest/poison_lid"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300016
+   },
+   "model": "cobblecrates:item/crate_chest/ground_base"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300017
+   },
+   "model": "cobblecrates:item/crate_chest/ground_lid"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300018
+   },
+   "model": "cobblecrates:item/crate_chest/flying_base"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300019
+   },
+   "model": "cobblecrates:item/crate_chest/flying_lid"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300020
+   },
+   "model": "cobblecrates:item/crate_chest/psychic_base"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300021
+   },
+   "model": "cobblecrates:item/crate_chest/psychic_lid"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300022
+   },
+   "model": "cobblecrates:item/crate_chest/bug_base"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300023
+   },
+   "model": "cobblecrates:item/crate_chest/bug_lid"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300024
+   },
+   "model": "cobblecrates:item/crate_chest/rock_base"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300025
+   },
+   "model": "cobblecrates:item/crate_chest/rock_lid"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300026
+   },
+   "model": "cobblecrates:item/crate_chest/ghost_base"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300027
+   },
+   "model": "cobblecrates:item/crate_chest/ghost_lid"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300028
+   },
+   "model": "cobblecrates:item/crate_chest/dragon_base"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300029
+   },
+   "model": "cobblecrates:item/crate_chest/dragon_lid"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300030
+   },
+   "model": "cobblecrates:item/crate_chest/dark_base"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300031
+   },
+   "model": "cobblecrates:item/crate_chest/dark_lid"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300032
+   },
+   "model": "cobblecrates:item/crate_chest/steel_base"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300033
+   },
+   "model": "cobblecrates:item/crate_chest/steel_lid"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300034
+   },
+   "model": "cobblecrates:item/crate_chest/fairy_base"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300035
+   },
+   "model": "cobblecrates:item/crate_chest/fairy_lid"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300036
+   },
+   "model": "cobblecrates:item/crate_chest/cosmetic_base"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300037
+   },
+   "model": "cobblecrates:item/crate_chest/cosmetic_lid"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300038
+   },
+   "model": "cobblecrates:item/crate_chest/failskins_base"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300039
+   },
+   "model": "cobblecrates:item/crate_chest/failskins_lid"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300040
+   },
+   "model": "cobblecrates:item/crate_chest/default_base"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7300041
+   },
+   "model": "cobblecrates:item/crate_chest/default_lid"
+  }
+ ]
+}

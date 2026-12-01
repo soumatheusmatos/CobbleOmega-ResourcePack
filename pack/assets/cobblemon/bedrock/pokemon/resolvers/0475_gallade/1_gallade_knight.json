@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:gallade",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["knight"],
+      "model": "cobblemon:gallade_knight.geo",
+      "texture": "cobblemon:textures/pokemon/0475_gallade/gallade_knight.png"
+    },
+    {
+      "aspects": ["shiny", "knight"],
+      "texture": "cobblemon:textures/pokemon/0475_gallade/gallade_knight_shiny.png"
+    }
+  ]
+}

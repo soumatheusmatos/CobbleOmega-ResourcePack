@@ -1,0 +1,8 @@
+{
+  "keys": [
+    "burger_crew"
+  ],
+  "type": "flag",
+  "isAspect": true,
+  "default": false
+}

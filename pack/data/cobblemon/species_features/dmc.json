@@ -1,0 +1,6 @@
+{
+  "keys": [ "dmc" ],
+  "type": "flag",
+  "isAspect": true,
+  "default": false
+}

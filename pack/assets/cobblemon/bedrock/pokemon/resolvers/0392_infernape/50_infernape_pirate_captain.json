@@ -1,0 +1,46 @@
+{
+  "species": "cobblemon:infernape",
+  "order": 50,
+  "variations": [
+    {
+      "aspects": [
+        "pirate_captain"
+      ],
+      "model": "cobblemon:infernape_pirate_captain.geo",
+      "texture": "cobblemon:textures/pokemon/0392_infernape/infernape_pirate_captain.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "pirate_captain"
+      ],
+      "texture": "cobblemon:textures/pokemon/0392_infernape/infernape_pirate_captain_shiny.png"
+    },
+    {
+      "aspects": [
+        "pirate_captain"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/0392_infernape/infernape_pirate_captain_layer_emissive_base.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "pirate_captain"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0392_infernape/infernape_pirate_captain_layer_alpha_eyes_alpha_eyes.png"
+        }
+      ]
+    }
+  ]
+}

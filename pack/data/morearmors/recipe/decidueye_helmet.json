@@ -1,0 +1,18 @@
+{
+  "type": "cobblemonarmory:armory_smithing",
+  "template": { "item": "cobblemonarmory:cobblemon_smithing_upgrade" },
+
+  "base": {
+    "item": "minecraft:leather_helmet"
+  },
+
+  "addition": {
+    "item": "cobblemonarmory:decidueye_feathers"
+  },
+
+  "result": {
+    "item": "cobblemonarmory:dp_helmet",
+    "armor_set_id": "morearmors:decidueye",
+    "custom_model_data": 7241
+  }
+}

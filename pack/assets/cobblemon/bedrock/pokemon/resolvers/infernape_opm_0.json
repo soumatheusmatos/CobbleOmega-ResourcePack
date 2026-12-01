@@ -1,0 +1,50 @@
+{
+  "species": "cobblemon:infernape",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "opm"
+      ],
+      "poser": "cobblemon:opm_infernape",
+      "model": "cobblemon:opm_infernape.geo",
+      "texture": "cobblemon:textures/pokemon/opm_infernape/opm_infernape.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/opm_infernape/opm_infernape_emissive.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "opm"
+      ],
+      "texture": "cobblemon:textures/pokemon/opm_infernape/opm_infernape_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/opm_infernape/opm_infernape_shiny_emissive.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "opm"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/opm_infernape/opm_infernape_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

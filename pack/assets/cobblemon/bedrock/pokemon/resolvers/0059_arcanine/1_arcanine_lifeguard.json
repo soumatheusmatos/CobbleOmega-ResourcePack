@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:arcanine",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["summer"],
+      "model": "cobblemon:arcanine_lifeguard.geo",
+      "texture": "cobblemon:textures/pokemon/0059_arcanine/arcanine_lifeguard.png"
+    },
+    {
+      "aspects": ["shiny", "summer"],
+      "texture": "cobblemon:textures/pokemon/0059_arcanine/arcanine_lifeguard_shiny.png"
+    }
+  ]
+}

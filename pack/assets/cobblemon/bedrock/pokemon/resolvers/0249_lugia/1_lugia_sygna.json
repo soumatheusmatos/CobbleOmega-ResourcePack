@@ -1,0 +1,36 @@
+{
+  "species": "cobblemon:lugia",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "sygna"
+      ],
+      "model": "cobblemon:lugia_sygna.geo",
+      "texture": "cobblemon:textures/pokemon/0249_lugia/lugia_sygna.png",
+      "layers": [
+        {
+          "name": "transparency",
+          "texture": "cobblemon:textures/pokemon/0249_lugia/lugia_sygna_transparency.png",
+          "translucent": true
+        }
+      ],
+      "poser": "cobblemon:lugia_sygna"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "sygna"
+      ],
+      "texture": "cobblemon:textures/pokemon/0249_lugia/lugia_sygna_shiny.png",
+      "layers": [
+        {
+          "name": "transparency",
+          "texture": "cobblemon:textures/pokemon/0249_lugia/lugia_sygna_transparency.png",
+          "translucent": true
+        }
+      ],
+      "poser": "cobblemon:lugia_sygna"
+    }
+  ]
+}

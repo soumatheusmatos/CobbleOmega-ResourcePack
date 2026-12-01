@@ -1,0 +1,50 @@
+{
+  "species": "cobblemon:gardevoir",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [
+        "nier"
+      ],
+      "poser": "cobblemon:2b_gardevoir",
+      "model": "cobblemon:2b_gardevoir.geo",
+      "texture": "cobblemon:textures/pokemon/2b_gardevoir/2b_gardevoir.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/2b_gardevoir/2b_gardevoir_emissive.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "nier"
+      ],
+      "texture": "cobblemon:textures/pokemon/2b_gardevoir/2b_gardevoir_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/2b_gardevoir/2b_gardevoir_emissive.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "nier"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/2b_gardevoir/2b_gardevoir_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

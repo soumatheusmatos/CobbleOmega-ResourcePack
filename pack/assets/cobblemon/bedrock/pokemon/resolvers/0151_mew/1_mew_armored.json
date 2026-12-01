@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:mew",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["armored"],
+      "model": "cobblemon:mew_armored.geo",
+      "texture": "cobblemon:textures/pokemon/0151_mew/mew_armored.png"
+    },
+    {
+      "aspects": ["shiny", "armored"],
+      "texture": "cobblemon:textures/pokemon/0151_mew/mew_armored_shiny.png"
+    }
+  ]
+}

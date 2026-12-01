@@ -1,0 +1,34 @@
+{
+  "species": "cobblemon:lopunny",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "exp33"
+      ],
+      "poser": "cobblemon:sciel_lopunny",
+      "model": "cobblemon:sciel_lopunny.geo",
+      "texture": "cobblemon:textures/pokemon/sciel_lopunny/sciel_lopunny.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "exp33"
+      ],
+      "texture": "cobblemon:textures/pokemon/sciel_lopunny/sciel_lopunny_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "exp33"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/sciel_lopunny/sciel_lopunny_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

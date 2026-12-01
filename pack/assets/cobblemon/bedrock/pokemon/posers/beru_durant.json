@@ -1,0 +1,123 @@
+{
+  "portraitScale": 2.07,
+  "portraitTranslation": [-0.2, 3.2, 0],
+  "profileScale": 0.5,
+  "profileTranslation": [0, 1.12, -6],
+  "rootBone": "scyther",
+  "transformedParts": [
+  ],
+  "animations": {
+    "cry": "q.bedrock_stateful('beru_durant', 'cry')",
+    "physical": "q.bedrock_primary('beru_durant', 'physical', q.curve('symmetrical_wide'))"
+  },
+  "poses": {
+    "battle-idle": {
+      "poseName": "battle-idle",
+      "isBattle": true,
+      "poseTypes": [
+        "STAND"
+      ],
+      "animations": [
+        "q.look('head2')",
+        "q.bedrock('beru_durant', 'battle_idle')",
+        {
+          "condition": "q.is_holding_item",
+          "animation": "q.bedrock('beru_durant', 'hold_item')"
+        }
+      ],
+      "quirks": [
+        "q.bedrock_quirk('beru_durant', 'blink')",
+        "q.bedrock_quirk('beru_durant', 'wing_quirk', 5, 10, 1)"
+      ]
+    },
+    "standing": {
+      "poseName": "standing",
+      "isBattle": false,
+      "poseTypes": [
+        "STAND",
+        "PORTRAIT",
+        "PROFILE",
+        "NONE"
+      ],
+      "animations": [
+        "q.look('head2')",
+        "q.bedrock('beru_durant', 'ground_idle')",
+        {
+          "condition": "q.is_holding_item",
+          "animation": "q.bedrock('beru_durant', 'hold_item')"
+        }
+      ],
+      "quirks": [
+        "q.bedrock_quirk('beru_durant', 'blink')",
+        "q.bedrock_quirk('beru_durant', 'wing_quirk', 8, 30, 1)"
+      ],
+      "transitions": {
+        }
+    },
+    "walk": {
+      "poseName": "walk",
+      "poseTypes": [
+        "WALK"
+      ],
+      "animations": [
+        "q.look('head2')",
+        "q.biped_walk(0.7, 0.85, 'left_upper_leg', 'right_upper_leg')",
+        "q.bedrock('beru_durant', 'ground_idle')",
+        {
+          "condition": "q.is_holding_item",
+          "animation": "q.bedrock('beru_durant', 'hold_item')"
+        }
+      ],
+      "quirks": [
+        "q.bedrock_quirk('beru_durant', 'blink')",
+        "q.bedrock_quirk('beru_durant', 'wing_quirk', 5, 10, 1)"
+      ]
+    },
+    "hover": {
+      "poseName": "hover",
+      "poseTypes": [
+        "HOVER",
+        "FLOAT"
+      ],
+      "animations": [
+        "q.bedrock('beru_durant', 'air_idle')",
+        {
+          "condition": "q.is_holding_item",
+          "animation": "q.bedrock('beru_durant', 'hold_item')"
+        }
+      ],
+      "transformTicks": 10,
+      "quirks": [
+        "q.bedrock_quirk('beru_durant', 'blink')"
+      ],
+      "transitions": {
+        }
+    },
+    "fly": {
+      "poseName": "fly",
+      "poseTypes": [
+        "FLY",
+        "SWIM"
+      ],
+      "animations": [
+        "q.bedrock('beru_durant', 'air_idle')",
+        {
+          "condition": "q.is_holding_item",
+          "animation": "q.bedrock('beru_durant', 'hold_item')"
+        }
+      ],
+      "transformTicks": 10,
+      "quirks": [
+        "q.bedrock_quirk('beru_durant', 'blink')"
+      ],
+      "transitions": {
+        },
+      "transformedParts": [
+        {
+          "part": "body",
+          "rotation": [30, -0.65, 0]
+        }
+      ]
+    }
+  }
+}

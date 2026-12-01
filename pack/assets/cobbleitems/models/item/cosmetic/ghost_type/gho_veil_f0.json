@@ -1,0 +1,63 @@
+{
+ "credit": "cobbleomega - CobbleItems",
+ "texture_size": [
+  64,
+  64
+ ],
+ "textures": {
+  "0": "cobbleitems:item/cosmetic/ghost_type/gho_veil_f0",
+  "particle": "cobbleitems:item/cosmetic/ghost_type/gho_veil_f0"
+ },
+ "elements": [
+  {
+   "from": [
+    3.0,
+    2.0,
+    12.8
+   ],
+   "to": [
+    13.0,
+    16.0,
+    12.8
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0.0,
+      0.0,
+      7.5,
+      10.5
+     ],
+     "texture": "#0"
+    },
+    "south": {
+     "uv": [
+      7.5,
+      0.0,
+      15.0,
+      10.5
+     ],
+     "texture": "#0"
+    }
+   },
+   "rotation": {
+    "angle": -22.5,
+    "axis": "x",
+    "origin": [
+     8.0,
+     16.0,
+     12.8
+    ]
+   }
+  }
+ ],
+ "display": {
+  "fixed": {
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  }
+ }
+}

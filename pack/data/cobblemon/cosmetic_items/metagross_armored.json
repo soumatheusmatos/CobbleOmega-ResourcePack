@@ -1,0 +1,13 @@
+{
+  "pokemon": [
+    "metagross"
+  ],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:protective_pads",
+      "aspects": [
+        "armored"
+      ]
+    }
+  ]
+}

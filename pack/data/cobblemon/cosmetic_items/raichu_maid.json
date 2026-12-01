@@ -1,0 +1,9 @@
+{
+  "pokemon": ["raichu"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:utility_umbrella",
+      "aspects": ["maid"]
+    }
+  ]
+}

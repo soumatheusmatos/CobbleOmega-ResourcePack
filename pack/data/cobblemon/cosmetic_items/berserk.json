@@ -1,0 +1,9 @@
+{
+  "pokemon": ["lucario","ribombee"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:iron_sword",
+      "aspects": ["berserk"]
+    }
+  ]
+}

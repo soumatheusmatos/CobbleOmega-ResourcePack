@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:ursaluna",
+  "order": 3,
+  "variations": [
+    {
+      "aspects": [
+        "sanrio"
+      ],
+      "poser": "cobblemon:usahana_ursaluna",
+      "model": "cobblemon:usahana_ursaluna.geo",
+      "texture": "cobblemon:textures/pokemon/usahana_ursaluna/usahana_ursaluna.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "sanrio"
+      ],
+      "texture": "cobblemon:textures/pokemon/usahana_ursaluna/usahana_ursaluna_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "sanrio"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/usahana_ursaluna/usahana_ursaluna_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

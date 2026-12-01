@@ -1,0 +1,60 @@
+{
+  "species": "cobblemon:mismagius",
+  "order": 50,
+  "variations": [
+    {
+      "aspects": [
+        "death_mage"
+      ],
+      "model": "cobblemon:mismagius_death_mage.geo",
+      "texture": "cobblemon:textures/pokemon/0429_mismagius/mismagius_death_mage.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "death_mage"
+      ],
+      "texture": "cobblemon:textures/pokemon/0429_mismagius/mismagius_death_mage_shiny.png"
+    },
+    {
+      "aspects": [
+        "death_mage"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/0429_mismagius/mismagius_death_mage_layer_emissive_base.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "death_mage",
+        "shiny"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/0429_mismagius/mismagius_death_mage_layer_emissive_shiny.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "death_mage"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0429_mismagius/mismagius_death_mage_layer_alpha_eyes_alpha_eyes.png"
+        }
+      ]
+    }
+  ]
+}

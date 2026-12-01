@@ -1,0 +1,28 @@
+{
+  "portraitScale": 1.5,
+  "portraitTranslation": [0, 0.1, 0],
+  "profileScale": 0.68,
+  "profileTranslation": [0, 0.74, 0],
+  "rootBone": "hollow_knight_mimikyu",
+  "animations": {
+    "physical": "q.bedrock_primary('hollow_knight_mimikyu', 'physical', q.curve('symmetrical'))",
+    "special": "q.bedrock_primary('hollow_knight_mimikyu', 'physical', q.curve('symmetrical'))"
+  },
+  "poses": {
+    "standing": {
+      "poseTypes": ["STAND", "FLOAT", "NONE", "PORTRAIT", "PROFILE"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('hollow_knight_mimikyu', 'ground_idle')"
+      ]
+    },
+    "walking": {
+      "poseTypes": ["WALK", "SWIM"],
+      "isBattle": false,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('hollow_knight_mimikyu', 'ground_walk')"
+      ]
+    }
+  }
+}

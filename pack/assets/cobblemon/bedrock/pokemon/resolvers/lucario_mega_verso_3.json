@@ -1,0 +1,39 @@
+{
+  "species": "cobblemon:lucario",
+  "order": 3,
+  "variations": [
+    {
+      "aspects": [
+        "mega",
+        "exp33"
+      ],
+      "model": "cobblemon:verso_lucario_mega.geo",
+      "poser": "cobblemon:verso_lucario",
+      "texture": "cobblemon:textures/pokemon/verso_lucario/verso_lucario_mega.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "mega",
+        "shiny",
+        "exp33"
+      ],
+      "model": "cobblemon:verso_lucario_mega.geo",
+      "texture": "cobblemon:textures/pokemon/verso_lucario/verso_lucario_mega_shiny.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "exp33"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/verso_lucario/verso_lucario_mega_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

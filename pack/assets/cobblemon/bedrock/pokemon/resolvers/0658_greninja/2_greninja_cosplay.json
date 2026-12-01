@@ -1,0 +1,14 @@
+{
+  "species": "cobblemon:greninja",
+  "order": 2,
+  "variations": [
+    {
+      "aspects": ["cosplay-naruto"],
+      "texture": "cobbleomega:textures/pokemon/0658_greninja/naruto.png"
+    },
+    {
+      "aspects": ["cosplay-naruto", "shiny"],
+      "texture": "cobbleomega:textures/pokemon/0658_greninja/naruto_shiny.png"
+    }
+  ]
+}

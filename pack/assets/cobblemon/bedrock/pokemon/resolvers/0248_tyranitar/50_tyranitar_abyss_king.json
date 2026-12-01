@@ -1,0 +1,33 @@
+{
+  "species": "cobblemon:tyranitar",
+  "order": 50,
+  "variations": [
+    {
+      "aspects": [
+        "abyss_king"
+      ],
+      "model": "cobblemon:tyranitar_abyss_king.geo",
+      "texture": "cobblemon:textures/pokemon/0248_tyranitar/tyranitar_abyss_king.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "abyss_king"
+      ],
+      "texture": "cobblemon:textures/pokemon/0248_tyranitar/tyranitar_abyss_king_shiny.png"
+    },
+    {
+      "aspects": [
+        "abyss_king",
+        "alpha_eyes"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0248_tyranitar/tyranitar_abyss_king_layer_alpha_eyes_alpha_eyes.png"
+        }
+      ]
+    }
+  ]
+}

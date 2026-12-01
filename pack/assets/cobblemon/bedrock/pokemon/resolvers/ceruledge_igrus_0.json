@@ -1,0 +1,52 @@
+{
+  "species": "cobblemon:ceruledge",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [
+        "sololeveling"
+      ],
+      "poser": "cobblemon:igris_ceruledge",
+      "model": "cobblemon:igris_ceruledge.geo",
+      "texture": "cobblemon:textures/pokemon/igris_ceruledge/igris_ceruledge.png",
+      "layers": [
+        {
+          "name": "flame",
+          "texture": "cobblemon:textures/pokemon/igris_ceruledge/igris_ceruledge.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "sololeveling"
+      ],
+      "texture": "cobblemon:textures/pokemon/igris_ceruledge/igris_ceruledge_shiny.png",
+      "layers": [
+        {
+          "name": "flame",
+          "texture": "cobblemon:textures/pokemon/igris_ceruledge/igris_ceruledge_shiny.png",
+          "fps": 8,
+          "loop": true,
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "sololeveling"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/igris_ceruledge/igris_ceruledge_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "species": "cobblemon:garchomp",
+  "order": 50,
+  "variations": [
+    {
+      "aspects": [
+        "dragon_emperor"
+      ],
+      "model": "cobblemon:garchomp_dragon_emperor.geo",
+      "texture": "cobblemon:textures/pokemon/0445_garchomp/garchomp_dragon_emperor.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "dragon_emperor"
+      ],
+      "texture": "cobblemon:textures/pokemon/0445_garchomp/garchomp_dragon_emperor_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "dragon_emperor"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0445_garchomp/garchomp_dragon_emperor_layer_alpha_eyes_alpha_eyes.png"
+        }
+      ]
+    }
+  ]
+}

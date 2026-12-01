@@ -1,0 +1,46 @@
+{
+  "portraitScale": 2,
+  "portraitTranslation": [-0.1, 4, 0],
+  "profileScale": 0.53,
+  "profileTranslation": [0.0, 1.3, 0.0],
+  "rootBone": "messiah_blaziken_mega",
+  "animations": {
+    "cry": "q.bedrock_stateful('messiah_blaziken_mega', 'cry')",
+	"status": "q.bedrock_stateful('messiah_blaziken_mega', 'battle_cry')",
+	"recoil": "q.bedrock_stateful('messiah_blaziken_mega', 'recoil')",
+	"physical": "q.bedrock_primary('messiah_blaziken_mega', 'physical', q.curve('symmetrical_wide'))",
+	"special": "q.bedrock_stateful('messiah_blaziken_mega', 'special', q.curve('symmetrical_wide'))",
+	"faint": "q.bedrock_primary('messiah_blaziken_mega', 'faint', q.curve('one'))"
+  },
+  "poses": {
+    "battle-idle": {
+      "poseName": "battle-idle",
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "animations": ["q.look('head')", "q.bedrock('messiah_blaziken_mega', 'battle_idle')"],
+	  "namedAnimations": {
+            "cry": "q.bedrock_stateful('messiah_blaziken_mega', 'battle_cry')"
+          },
+	  "quirks": [
+        "q.bedrock_quirk('messiah_blaziken_mega', 'blink')"
+		]
+    },
+    "standing": {
+      "poseName": "standing",
+      "poseTypes": ["STAND", "FLOAT", "NONE", "PORTRAIT", "PROFILE"],
+      "isBattle": false,
+      "animations": ["q.look('head')", "q.bedrock('messiah_blaziken_mega', 'ground_idle')"],
+	  "quirks": [
+        "q.bedrock_quirk('messiah_blaziken_mega', 'blink')"
+		]
+	  
+    },
+    "walking": {
+      "poseName": "walking",
+      "poseTypes": ["WALK"],
+      "animations": [
+        "q.bedrock('messiah_blaziken_mega', 'ground_walk')"
+      ]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:plusle",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["summer"],
+      "model": "cobblemon:plusle_summer.geo",
+      "texture": "cobblemon:textures/pokemon/0311_plusle/plusle_summer.png"
+    },
+    {
+      "aspects": ["shiny", "summer"],
+      "texture": "cobblemon:textures/pokemon/0311_plusle/plusle_summer_shiny.png"
+    }
+  ]
+}

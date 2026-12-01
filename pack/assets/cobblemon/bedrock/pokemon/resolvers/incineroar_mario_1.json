@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:incineroar",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "mario"
+      ],
+      "poser": "cobblemon:incineroar",
+      "model": "cobblemon:mario_incineroar.geo",
+      "texture": "cobblemon:textures/pokemon/mario_incineroar/mario_incineroar.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "mario"
+      ],
+      "texture": "cobblemon:textures/pokemon/mario_incineroar/mario_incineroar_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "mario"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/mario_incineroar/mario_incineroar_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

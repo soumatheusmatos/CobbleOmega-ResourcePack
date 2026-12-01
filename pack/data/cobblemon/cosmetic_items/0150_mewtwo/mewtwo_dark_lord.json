@@ -1,0 +1,13 @@
+{
+  "pokemon": ["mewtwo"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:black_wool",
+      "aspects": ["dark_lord"]
+    },
+    {
+      "consumedItem": "minecraft:red_wool",
+      "aspects": ["dark_lord_velvet"]
+    }
+  ]
+}

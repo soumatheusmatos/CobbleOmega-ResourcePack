@@ -1,0 +1,9 @@
+{
+  "pokemon": ["greninja","riolu"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:yellow_wool",
+      "aspects": ["dcyellow"]
+    }
+  ]
+}

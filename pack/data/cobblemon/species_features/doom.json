@@ -1,0 +1,6 @@
+{
+  "keys": [ "doom" ],
+  "type": "flag",
+  "isAspect": true,
+  "default": false
+}

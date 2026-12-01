@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:minun",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "sanrio"
+      ],
+      "poser": "cobblemon:usahana_minun",
+      "model": "cobblemon:usahana_minun.geo",
+      "texture": "cobblemon:textures/pokemon/usahana_minun/usahana_minun.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "sanrio"
+      ],
+      "texture": "cobblemon:textures/pokemon/usahana_minun/usahana_minun_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "sanrio"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/usahana_minun/usahana_minun_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "species": "cobblemon:espurr",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "sanrio"
+      ],
+      "poser": "cobblemon:hello_kitty_espurr",
+      "model": "cobblemon:hello_kitty_espurr.geo",
+      "texture": "cobblemon:textures/pokemon/hello_kitty_espurr/hello_kitty_espurr.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "sanrio"
+      ],
+      "texture": "cobblemon:textures/pokemon/hello_kitty_espurr/hello_kitty_espurr_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "sanrio"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/hello_kitty_espurr/hello_kitty_espurr_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

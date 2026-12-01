@@ -1,0 +1,31 @@
+{
+  "species": "cobblemon:charmander",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["super"],
+      "model": "cobblemon:charmander_super.geo",
+      "texture": "cobblemon:textures/pokemon/0004_charmander/charmander_super.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0004_charmander/charmander_super_emissive.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": ["shiny", "super"],
+      "texture": "cobblemon:textures/pokemon/0004_charmander/charmander_super_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0004_charmander/charmander_super_emissive.png",
+          "translucent": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "pokemon": ["dragapult"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:covert_cloak",
+      "aspects": ["magician"]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "target": "cobblemon:lopunny",
+  "forms": [
+    {
+      "name": "Easter",
+      "aspects": [ "easter" ]
+    }
+  ]
+}

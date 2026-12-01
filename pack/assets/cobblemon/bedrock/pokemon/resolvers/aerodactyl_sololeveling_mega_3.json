@@ -1,0 +1,52 @@
+{
+  "species": "cobblemon:aerodactyl",
+  "order": 3,
+  "variations": [
+    {
+      "aspects": [
+        "mega",
+        "sololeveling"
+      ],
+      "poser": "cobblemon:kaisel_aerodactyl_mega",
+      "model": "cobblemon:kaisel_aerodactyl_mega.geo",
+      "texture": "cobblemon:textures/pokemon/0142_aerodactyl/kaisel_aerodactyl_mega.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/0142_aerodactyl/kaisel_aerodactyl_mega.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "mega",
+        "sololeveling"
+      ],
+      "texture": "cobblemon:textures/pokemon/0142_aerodactyl/kaisel_aerodactyl_mega_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/0142_aerodactyl/kaisel_aerodactyl_mega_shiny.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "sololeveling"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0142_aerodactyl/kaisel_aerodactyl_mega_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

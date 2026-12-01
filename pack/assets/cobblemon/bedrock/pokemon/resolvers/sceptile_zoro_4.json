@@ -1,0 +1,42 @@
+{
+  "species": "cobblemon:sceptile",
+  "order": 4,
+  "variations": [
+    {
+      "aspects": [
+        "op"
+      ],
+      "poser": "cobblemon:zoro_sceptile",
+      "model": "cobblemon:zoro_sceptile.geo",
+      "texture": "cobblemon:textures/pokemon/zoro_sceptile/zoro_sceptile.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/zoro_sceptile/zoro_sceptile_emissive.png",
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "op"
+      ],
+      "texture": "cobblemon:textures/pokemon/zoro_sceptile/zoro_sceptile_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "op"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/zoro_sceptile/zoro_sceptile_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

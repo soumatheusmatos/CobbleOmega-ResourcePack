@@ -1,0 +1,33 @@
+{
+  "species": "cobblemon:greninja",
+  "order": 50,
+  "variations": [
+    {
+      "aspects": [
+        "shadow_assassin"
+      ],
+      "model": "cobblemon:greninja_shadow_assassin.geo",
+      "texture": "cobblemon:textures/pokemon/0658_greninja/greninja_shadow_assassin.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "shadow_assassin"
+      ],
+      "texture": "cobblemon:textures/pokemon/0658_greninja/greninja_shadow_assassin_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "shadow_assassin"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0658_greninja/greninja_shadow_assassin_layer_alpha_eyes_alpha_eyes.png"
+        }
+      ]
+    }
+  ]
+}

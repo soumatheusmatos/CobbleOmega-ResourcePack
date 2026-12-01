@@ -1,0 +1,34 @@
+{
+  "species": "cobblemon:steenee",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "op"
+      ],
+      "poser": "cobblemon:nami_steenee",
+      "model": "cobblemon:nami_steenee.geo",
+      "texture": "cobblemon:textures/pokemon/nami_steenee/nami_steenee.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "op"
+      ],
+      "texture": "cobblemon:textures/pokemon/nami_steenee/nami_steenee_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "op"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/nami_steenee/nami_steenee_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

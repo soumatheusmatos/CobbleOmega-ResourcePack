@@ -1,0 +1,9 @@
+{
+  "pokemon": ["blaziken"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:magma_block",
+      "aspects": ["magma"]
+    }
+  ]
+}

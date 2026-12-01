@@ -1,0 +1,9 @@
+{
+	"name": "cobblemon.mark.mark_fashionista",
+	"title": "cobblemon.mark.mark_fashionista.title",
+	"titleColor": "FA1348",
+	"description": "cobblemon.mark.mark_fashionista.desc",
+	"texture": "cobblemon:textures/gui/mark/mark_fashionista.png",
+	"chance": 0.02,
+	"indexNumber": 116
+}

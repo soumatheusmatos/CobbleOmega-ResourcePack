@@ -1,0 +1,13 @@
+{
+  "pokemon": [
+    "rillaboom"
+  ],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:never_melt_ice",
+      "aspects": [
+        "summer"
+      ]
+    }
+  ]
+}

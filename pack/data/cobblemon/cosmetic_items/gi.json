@@ -1,0 +1,9 @@
+{
+  "pokemon": ["braixen","pheromosa","primarina","delphox"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:yellow_apricorn",
+      "aspects": ["gi"]
+    }
+  ]
+}

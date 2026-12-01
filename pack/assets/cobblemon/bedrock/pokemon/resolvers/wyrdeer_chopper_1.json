@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:wyrdeer",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "op"
+      ],
+      "poser": "cobblemon:chopper",
+      "model": "cobblemon:chopper_wyrdeer.geo",
+      "texture": "cobblemon:textures/pokemon/chopper_wyrdeer/chopper_wyrdeer.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "op"
+      ],
+      "texture": "cobblemon:textures/pokemon/chopper_wyrdeer/chopper_wyrdeer_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "op"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/chopper_wyrdeer/chopper_wyrdeer_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "head": "head",
+  "portraitScale": 1.25,
+  "portraitTranslation": [
+    0,
+    2.8,
+    0
+  ],
+  "profileScale": 0.4,
+  "profileTranslation": [
+    0,
+    1.7,
+    0
+  ],
+  "rootBone": "neo_metal_sonic_cinderace",
+  "animations": {
+    "cry": "q.bedrock_stateful('neo_metal_sonic_cinderace', 'cry')"
+  },
+"poses": {
+    "battle-idle": {
+      "poseName": "battle-idle",
+      "poseTypes": [
+        "STAND",
+        "PROFILE"
+      ],
+      "isBattle": true,
+      "animations": [
+        "look",
+        "bedrock(neo_metal_sonic_cinderace, battle_idle)"
+      ]
+    },
+    "standing": {
+      "poseName": "standing",
+      "transformTicks": 10,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "HOVER",
+        "FLY"
+      ],
+      "isBattle": false,
+      "animations": [
+        "look",
+        "q.bedrock(neo_metal_sonic_cinderace, ground_idle)"
+      ]
+    },
+    "walking": {
+      "poseName": "walking",
+      "transformTicks": 10,
+      "poseTypes": [
+        "WALK"
+      ],
+      "animations": [
+        "q.bedrock('neo_metal_sonic_cinderace', 'ground_walk')"
+      ]
+    }
+  }
+}

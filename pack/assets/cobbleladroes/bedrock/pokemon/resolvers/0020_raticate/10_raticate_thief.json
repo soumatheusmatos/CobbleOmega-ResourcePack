@@ -1,0 +1,10 @@
+{
+  "species": "cobblemon:raticate",
+  "order": 10,
+  "variations": [
+    {
+      "aspects": ["cobbleladroes_thief"],
+      "texture": "cobbleladroes:textures/pokemon/raticate_thief.png"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:meowscarada",
+  "order": 2,
+  "variations": [
+    {
+      "aspects": [
+        "dc"
+      ],
+      "poser": "cobblemon:jokerdc_meowscarada",
+      "model": "cobblemon:jokerdc_meowscarada.geo",
+      "texture": "cobblemon:textures/pokemon/jokerdc_meowscarada/jokerdc_meowscarada.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "dc"
+      ],
+      "texture": "cobblemon:textures/pokemon/jokerdc_meowscarada/jokerdc_meowscarada_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "dc"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/jokerdc_meowscarada/jokerdc_meowscarada_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

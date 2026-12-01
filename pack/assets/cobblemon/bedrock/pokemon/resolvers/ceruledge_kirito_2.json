@@ -1,0 +1,102 @@
+{
+  "species": "cobblemon:ceruledge",
+  "order": 2,
+  "variations": [
+    {
+      "aspects": [
+        "sao"
+      ],
+      "poser": "cobblemon:kirito_ceruledge",
+      "model": "cobblemon:kirito_ceruledge.geo",
+      "texture": {
+        "frames": [
+          "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_1.png",
+          "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_2.png",
+          "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_3.png",
+          "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_4.png",
+          "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_5.png",
+          "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_6.png",
+          "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_7.png",
+          "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_8.png"
+        ],
+        "fps": 8,
+        "loop": true
+      },
+      "layers": [
+        {
+          "name": "flame",
+          "texture": {
+            "frames": [
+              "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_emissive_1.png",
+              "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_emissive_2.png",
+              "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_emissive_3.png",
+              "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_emissive_4.png",
+              "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_emissive_5.png",
+              "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_emissive_6.png",
+              "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_emissive_7.png",
+              "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_emissive_8.png"
+            ],
+            "fps": 8,
+            "loop": true
+          },
+          "emissive": true,
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "sao"
+      ],
+      "texture": {
+        "frames": [
+          "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_1.png",
+          "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_2.png",
+          "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_3.png",
+          "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_4.png",
+          "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_5.png",
+          "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_6.png",
+          "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_7.png",
+          "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_8.png"
+        ],
+        "fps": 8,
+        "loop": true
+      },
+      "layers": [
+        {
+          "name": "flame",
+          "texture": {
+            "frames": [
+              "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_emissive_1.png",
+              "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_emissive_2.png",
+              "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_emissive_3.png",
+              "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_emissive_4.png",
+              "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_emissive_5.png",
+              "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_emissive_6.png",
+              "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_emissive_7.png",
+              "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_emissive_8.png"
+            ],
+            "fps": 8,
+            "loop": true
+          },
+          "emissive": true,
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "sao"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/kirito_ceruledge/kirito_ceruledge_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

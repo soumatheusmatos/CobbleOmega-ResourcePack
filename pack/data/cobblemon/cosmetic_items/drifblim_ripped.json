@@ -1,0 +1,13 @@
+{
+  "pokemon": [
+    "drifblim"
+  ],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:shears",
+      "aspects": [
+        "ripped"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "species": "cobblemon:arcanine",
+  "order": 50,
+  "variations": [
+    {
+      "aspects": [
+        "sun_emperor"
+      ],
+      "model": "cobblemon:arcanine_sun_emperor.geo",
+      "texture": "cobblemon:textures/pokemon/0059_arcanine/arcanine_sun_emperor.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "sun_emperor"
+      ],
+      "texture": "cobblemon:textures/pokemon/0059_arcanine/arcanine_sun_emperor_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "sun_emperor"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0059_arcanine/arcanine_sun_emperor_layer_alpha_eyes_alpha_eyes.png"
+        }
+      ]
+    }
+  ]
+}

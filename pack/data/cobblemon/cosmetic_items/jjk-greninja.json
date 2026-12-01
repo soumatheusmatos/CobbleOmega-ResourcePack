@@ -1,0 +1,9 @@
+{
+  "pokemon": ["greninja"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:ring_target",
+      "aspects": ["jjk"]
+    }
+  ]
+}

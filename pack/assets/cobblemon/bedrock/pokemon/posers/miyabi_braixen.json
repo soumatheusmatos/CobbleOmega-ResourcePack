@@ -1,0 +1,37 @@
+{
+  "portraitScale": 1.98,
+  "portraitTranslation": [-0.14, 1.96, 0],
+  "profileScale": 0.42,
+  "profileTranslation": [0.02, 1.17, 0],
+  "rootBone": "miyabi_braixen",
+  "animations": {
+    "cry": "q.bedrock_stateful('miyabi_braixen', 'cry')",
+    "physical": "q.bedrock_primary('miyabi_braixen', 'attack', q.curve('symmetrical_wide'))",
+    "special": "q.bedrock_primary('miyabi_braixen', 'attack', q.curve('symmetrical_wide'))"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseName": "battle-standing",
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "animations": ["q.look('head')", "q.bedrock('miyabi_braixen', 'battle_idle')"],
+      "quirks": ["q.bedrock_quirk('miyabi_braixen', 'blink')"]
+    },
+    "standing": {
+      "poseName": "standing",
+      "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE", "FLOAT"],
+      "isBattle": false,
+      "animations": ["q.look('head')", "q.bedrock('miyabi_braixen', 'ground_idle')"],
+      "quirks": ["q.bedrock_quirk('miyabi_braixen', 'blink')"]
+    },
+    "walking": {
+      "poseName": "walking",
+      "poseTypes": ["WALK", "SWIM"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('miyabi_braixen', 'ground_walk')"
+      ],
+      "quirks": ["q.bedrock_quirk('miyabi_braixen', 'blink')"]
+    }
+  }
+}

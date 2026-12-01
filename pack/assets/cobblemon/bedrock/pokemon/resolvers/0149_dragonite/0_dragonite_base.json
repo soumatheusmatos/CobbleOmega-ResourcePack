@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:dragonite",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:dragonite",
+      "model": "cobblemon:dragonite.geo",
+      "texture": "cobblemon:textures/pokemon/0149_dragonite/dragonite.png",
+      "layers": []
+    },
+    {
+      "aspects": ["shiny"],
+      "texture": "cobblemon:textures/pokemon/0149_dragonite/dragonite_shiny.png"
+    },
+    {
+      "aspects": ["cosmetic_item-bundle"],
+      "texture": "cobblemon:textures/pokemon/0149_dragonite/dragonite_bundle.png",
+      "layers": [
+        {
+          "texture": "cobblemon:textures/pokemon/0149_dragonite/dragonite_mailbag.png"
+        }
+      ]
+    },
+    {
+      "aspects": ["cosmetic_item-bundle", "shiny"],
+      "texture": "cobblemon:textures/pokemon/0149_dragonite/dragonite_bundle_shiny.png",
+      "layers": [
+        {
+          "texture": "cobblemon:textures/pokemon/0149_dragonite/dragonite_mailbag.png"
+        }
+      ]
+    }
+  ]
+}

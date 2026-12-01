@@ -1,0 +1,9 @@
+{
+  "pokemon": ["operator"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:lever",
+      "aspects": ["operator"]
+    }
+  ]
+}

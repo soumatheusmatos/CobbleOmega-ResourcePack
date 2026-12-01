@@ -1,0 +1,60 @@
+{
+  "species": "cobblemon:espeon",
+  "order": 50,
+  "variations": [
+    {
+      "aspects": [
+        "maid_cafe"
+      ],
+      "model": "cobblemon:espeon_maid.geo",
+      "texture": "cobblemon:textures/pokemon/0196_espeon/espeon_maid.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "maid_cafe"
+      ],
+      "texture": "cobblemon:textures/pokemon/0196_espeon/espeon_maid_shiny.png"
+    },
+    {
+      "aspects": [
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/0196_espeon/espeon_maid_layer_emissive_base.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "maid_cafe",
+        "shiny"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/0196_espeon/espeon_maid_layer_emissive_shiny.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "maid_cafe"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0196_espeon/espeon_maid_layer_alpha_eyes_alpha_eyes.png"
+        }
+      ]
+    }
+  ]
+}

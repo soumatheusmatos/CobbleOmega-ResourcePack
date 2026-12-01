@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:meloetta",
+  "order": 2,
+  "variations": [
+    {
+      "aspects": [
+        "vocaloid"
+      ],
+      "poser": "cobblemon:hatsune_miku_meloetta",
+      "model": "cobblemon:hatsune_miku_meloetta.geo",
+      "texture": "cobblemon:textures/pokemon/hatsune_miku_meloetta/hatsune_miku_meloetta.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "vocaloid"
+      ],
+      "texture": "cobblemon:textures/pokemon/hatsune_miku_meloetta/hatsune_miku_meloetta_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "vocaloid"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/hatsune_miku_meloetta/hatsune_miku_meloetta_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

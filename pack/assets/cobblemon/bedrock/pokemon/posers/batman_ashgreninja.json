@@ -1,0 +1,81 @@
+{
+  "head": "head",
+"portraitScale": 1.5,
+    "portraitTranslation": [ 0, 1.15, 0 ],
+    "profileScale": 0.65,
+    "profileTranslation": [ 0.1, 0.77, 0 ],
+  "animations": {
+    "cry": "q.bedrock_stateful('batman_ashgreninja', 'cry')",
+	"faint": "q.bedrock_primary('batman_ashgreninja', 'faint', q.curve('one'))",
+	"recoil": "q.bedrock_stateful('batman_ashgreninja', 'recoil')",
+	"physical": "q.bedrock_primary('batman_ashgreninja', 'special', q.curve('symmetrical_wide'))",
+    "special": "q.bedrock_primary('batman_ashgreninja', 'special', q.curve('symmetrical_wide'))",
+	"status": "q.bedrock_primary('batman_ashgreninja', 'status', q.curve('symmetrical_wide'))"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": ["STAND", "WALK"],
+      "isBattle": true,
+      "animations": [
+        "q.look('head')",
+		"q.bedrock('batman_ashgreninja', 'battle_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('batman_ashgreninja', 'blink')"
+      ],
+	  "transformedParts": [
+        ]
+    },
+    "standing": {
+      "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
+      "isBattle": false,
+      "animations": [
+        "q.look('head')",
+		"q.bedrock('batman_ashgreninja', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('batman_ashgreninja', 'blink')"
+      ],
+	  "transformedParts": [
+        ]
+    },
+    "walking": {
+      "poseTypes": ["WALK"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('batman_ashgreninja', 'ground_walk')"
+      ],
+	  "transformedParts": [
+      
+        ]
+    },
+    "float": {
+      "poseTypes": ["FLOAT"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('batman_ashgreninja', 'water_idle')"
+      ],
+	  "transformedParts": [
+      
+        ]
+    },
+    "swim": {
+      "poseTypes": ["SWIM"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('batman_ashgreninja', 'water_swim')"
+      ],
+	  "transformedParts": [
+      
+        ]
+    },
+	"sleep": {
+      "poseTypes": ["SLEEP"],
+      "animations": ["q.bedrock('batman_ashgreninja', 'sleep')"],
+	  "transformedParts": [
+      
+        ]
+    }
+  }
+
+}

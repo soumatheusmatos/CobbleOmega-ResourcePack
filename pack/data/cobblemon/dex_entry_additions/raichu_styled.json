@@ -1,0 +1,13 @@
+{
+  "entryId": "cobblemon:raichu",
+  "forms": [
+    {
+      "displayForm": "Yellowhat",
+      "unlockForms": [ "Yellowhat" ]
+    },
+    {
+        "displayForm": "Yellowhatalolan",
+        "unlockForms": [ "Yellowhatalolan" ]
+    }
+  ]
+}

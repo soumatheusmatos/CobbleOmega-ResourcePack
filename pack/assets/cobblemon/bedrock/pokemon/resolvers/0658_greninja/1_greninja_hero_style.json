@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:greninja",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["hero_style"],
+      "model": "cobblemon:hero_style_greninja.geo",
+      "texture": "cobblemon:textures/pokemon/0658_greninja/hero_style_greninja.png"
+    },
+    {
+      "aspects": ["shiny", "hero_style"],
+      "texture": "cobblemon:textures/pokemon/0658_greninja/hero_style_greninja_shiny.png"
+    }
+  ]
+}

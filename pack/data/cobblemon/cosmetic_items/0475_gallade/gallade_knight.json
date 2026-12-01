@@ -1,0 +1,21 @@
+{
+  "pokemon": ["gallade"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:iron_helmet",
+      "aspects": ["knight"]
+    },
+    {
+      "consumedItem": "minecraft:iron_chestplate",
+      "aspects": ["knight"]
+    },
+    {
+      "consumedItem": "minecraft:iron_leggings",
+      "aspects": ["knight"]
+    },
+    {
+      "consumedItem": "minecraft:iron_boots",
+      "aspects": ["knight"]
+    }
+  ]
+}

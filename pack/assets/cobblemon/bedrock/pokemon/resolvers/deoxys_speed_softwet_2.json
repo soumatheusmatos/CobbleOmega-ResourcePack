@@ -1,0 +1,88 @@
+{
+  "species": "cobblemon:deoxys",
+  "order": 7,
+  "variations": [
+    {
+      "aspects": [
+        "speed-forme",
+        "jojo"
+      ],
+      "poser": "cobblemon:softwet_deoxys_speed",
+      "model": "cobblemon:softwet_deoxys_speed.geo",
+      "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_speed.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_speed.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "speed-forme",
+        "jojo"
+      ],
+      "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_speed_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_speed_shiny.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "speed-forme",
+        "green-color",
+        "jojo"
+      ],
+      "poser": "cobblemon:softwet_deoxys_speed",
+      "model": "cobblemon:softwet_deoxys_speed.geo",
+      "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_speed.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_speed.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "speed-forme",
+        "green-color",
+        "jojo"
+      ],
+      "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_speed_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_speed_shiny.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "speed-forme",
+        "jojo"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/softwet_deoxys/softwet_deoxys_speed_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

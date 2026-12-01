@@ -1,0 +1,9 @@
+{
+  "pokemon": ["latios"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:blue_wool",
+      "aspects": ["sygna"]
+    }
+  ]
+}

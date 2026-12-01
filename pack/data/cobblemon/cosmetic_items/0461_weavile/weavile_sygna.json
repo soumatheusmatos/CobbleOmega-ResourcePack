@@ -1,0 +1,9 @@
+{
+  "pokemon": ["weavile"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:gray_wool",
+      "aspects": ["sygna"]
+    }
+  ]
+}

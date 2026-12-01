@@ -1,0 +1,8 @@
+{
+  "keys": [
+    "ocean_prince"
+  ],
+  "type": "flag",
+  "isAspect": true,
+  "default": false
+}

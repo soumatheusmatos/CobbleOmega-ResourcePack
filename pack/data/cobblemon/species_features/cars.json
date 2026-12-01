@@ -1,0 +1,6 @@
+{
+  "keys": [ "cars" ],
+  "type": "flag",
+  "isAspect": true,
+  "default": false
+}

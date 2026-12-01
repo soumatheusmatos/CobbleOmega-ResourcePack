@@ -1,0 +1,78 @@
+{
+  "species": "cobblemon:charizard",
+  "order": 50,
+  "variations": [
+    {
+      "aspects": [
+        "wargreymon"
+      ],
+      "model": "cobblemon:charizard_wargreymon.geo",
+      "texture": "cobblemon:textures/pokemon/0006_charizard/charizard_wargreymon.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "wargreymon"
+      ],
+      "texture": "cobblemon:textures/pokemon/0006_charizard/charizard_wargreymon_shiny.png"
+    },
+    {
+      "aspects": [
+        "wargreymon"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "flame",
+          "texture": {
+            "fps": 10,
+            "frames": [
+              "cobblemon:textures/pokemon/0006_charizard/charizard_wargreymon_layer_flame_base_1.png",
+              "cobblemon:textures/pokemon/0006_charizard/charizard_wargreymon_layer_flame_base_2.png",
+              "cobblemon:textures/pokemon/0006_charizard/charizard_wargreymon_layer_flame_base_3.png",
+              "cobblemon:textures/pokemon/0006_charizard/charizard_wargreymon_layer_flame_base_4.png"
+            ],
+            "loop": true
+          },
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "wargreymon"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "flame",
+          "texture": {
+            "fps": 10,
+            "frames": [
+              "cobblemon:textures/pokemon/0006_charizard/charizard_wargreymon_layer_flame_shiny_1.png",
+              "cobblemon:textures/pokemon/0006_charizard/charizard_wargreymon_layer_flame_shiny_2.png",
+              "cobblemon:textures/pokemon/0006_charizard/charizard_wargreymon_layer_flame_shiny_3.png",
+              "cobblemon:textures/pokemon/0006_charizard/charizard_wargreymon_layer_flame_shiny_4.png"
+            ],
+            "loop": true
+          },
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "wargreymon"
+      ],
+      "layers": [
+        {
+          "emissive": true,
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/0006_charizard/charizard_wargreymon_layer_alpha_eyes_alpha_eyes.png"
+        }
+      ]
+    }
+  ]
+}

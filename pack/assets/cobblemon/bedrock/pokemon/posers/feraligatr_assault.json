@@ -1,0 +1,139 @@
+{
+  "rootBone": "feraligatr",
+  "portraitScale": 1.3,
+  "portraitTranslation": [
+    -0.7,
+    1.1,
+    0
+  ],
+  "profileScale": 0.6,
+  "profileTranslation": [
+    0,
+    0.8,
+    0
+  ],
+  "animations": {
+    "cry": "q.bedrock_stateful('feraligatr_assault', 'cry')",
+    "faint": "bedrock('feraligatr_assault', 'faint')"
+  },
+  "poses": {
+    "water_sleep": {
+      "poseName": "water_sleep",
+      "poseTypes": [
+        "SLEEP"
+      ],
+      "isTouchingWater": true,
+      "animations": [
+        "q.bedrock('feraligatr_assault', 'water_sleep')"
+      ]
+    },
+    "sleep": {
+      "poseName": "sleep",
+      "poseTypes": [
+        "SLEEP"
+      ],
+      "isTouchingWater": false,
+      "animations": [
+        "q.bedrock('feraligatr_assault', 'sleep')"
+      ]
+    },
+    "standing": {
+      "poseName": "standing",
+      "poseTypes": [
+        "STAND",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('feraligatr_assault', 'ground_idle')"
+      ],
+      "transformTicks": 10,
+      "quirks": [
+        "q.bedrock_quirk('feraligatr_assault', 'blink')"
+      ]
+    },
+    "walking": {
+      "poseName": "walk",
+      "poseTypes": [
+        "WALK"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('feraligatr_assault', 'ground_walk')"
+      ],
+      "transformTicks": 10,
+      "quirks": [
+        "q.bedrock_quirk('feraligatr_assault', 'blink')"
+      ]
+    },
+    "float": {
+      "poseName": "float",
+      "poseTypes": [
+        "FLOAT"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('feraligatr_assault', 'water_idle')"
+      ],
+      "transformTicks": 10,
+      "quirks": [
+        "q.bedrock_quirk('feraligatr_assault', 'blink')"
+      ]
+    },
+    "swim": {
+      "poseName": "swim",
+      "poseTypes": [
+        "SWIM"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('feraligatr_assault', 'water_swim')"
+      ],
+      "transformTicks": 10,
+      "quirks": [
+        "q.bedrock_quirk('feraligatr_assault', 'blink')"
+      ]
+    },
+    "battle_idle": {
+      "poseName": "battle_idle",
+      "poseTypes": [
+        "STAND"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('feraligatr_assault', 'battle_idle')"
+      ],
+      "transformTicks": 10,
+      "quirks": [
+        "q.bedrock_quirk('feraligatr_assault', 'blink')"
+      ]
+    },
+    "surface_idle": {
+      "poseName": "surface_idle",
+      "poseTypes": [
+        "STAND"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('feraligatr_assault', 'watersurface_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('feraligatr_assault', 'blink')"
+      ]
+    },
+    "surface_swim": {
+      "poseName": "surface_swim",
+      "poseTypes": [
+        "WALK"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('feraligatr_assault', 'watersurface_swim')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('feraligatr_assault', 'blink')"
+      ]
+    }
+  }
+}

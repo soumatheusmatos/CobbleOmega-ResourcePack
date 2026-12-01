@@ -1,0 +1,9 @@
+{
+  "pokemon": ["inteleon","lopunny","indeedee", "mabosstiff"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:spyglass",
+      "aspects": ["sxf"]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "pokemon": ["meowscarada"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:red_card",
+      "aspects": ["persona"]
+    }
+  ]
+}

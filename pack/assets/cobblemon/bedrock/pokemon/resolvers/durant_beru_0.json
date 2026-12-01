@@ -1,0 +1,50 @@
+{
+  "species": "cobblemon:durant",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [
+        "sololeveling"
+      ],
+      "poser": "cobblemon:beru_durant",
+      "model": "cobblemon:beru_durant.geo",
+      "texture": "cobblemon:textures/pokemon/beru_durant/beru_durant.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/beru_durant/beru_durant.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "shiny",
+        "sololeveling"
+      ],
+      "texture": "cobblemon:textures/pokemon/beru_durant/beru_durant_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "texture": "cobblemon:textures/pokemon/beru_durant/beru_durant_shiny.png",
+          "emissive": true,
+          "translucent": false
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "sololeveling"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/beru_durant/beru_durant_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

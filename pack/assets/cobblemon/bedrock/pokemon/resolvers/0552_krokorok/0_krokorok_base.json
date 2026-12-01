@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:krokorok",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:krokorok",
+      "model": "cobblemon:krokorok.geo",
+      "texture": "cobblemon:textures/pokemon/0552_krokorok/krokorok.png",
+      "layers": []
+    },
+    {
+      "aspects": ["shiny"],
+      "texture": "cobblemon:textures/pokemon/0552_krokorok/krokorok_shiny.png"
+    },
+    {
+      "aspects": ["cosmetic_item-black_glasses"],
+      "texture": "cobblemon:textures/pokemon/0552_krokorok/krokorok_black_glasses.png",
+      "layers": [
+        {
+          "texture": "cobblemon:textures/pokemon/0552_krokorok/krokorok_sunglasses.png"
+        }
+      ]
+    },
+    {
+      "aspects": ["cosmetic_item-black_glasses", "shiny"],
+      "texture": "cobblemon:textures/pokemon/0552_krokorok/krokorok_black_glasses_shiny.png",
+      "layers": [
+        {
+          "texture": "cobblemon:textures/pokemon/0552_krokorok/krokorok_sunglasses.png"
+        }
+      ]
+    }
+  ]
+}

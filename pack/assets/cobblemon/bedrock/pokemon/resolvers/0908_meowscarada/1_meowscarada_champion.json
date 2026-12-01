@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:meowscarada",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["champion"],
+      "model": "cobblemon:meowscarada_champion.geo",
+      "texture": "cobblemon:textures/pokemon/0908_meowscarada/meowscarada_champion.png"
+    },
+    {
+      "aspects": ["shiny", "champion"],
+      "texture": "cobblemon:textures/pokemon/0908_meowscarada/meowscarada_champion_shiny.png"
+    }
+  ]
+}

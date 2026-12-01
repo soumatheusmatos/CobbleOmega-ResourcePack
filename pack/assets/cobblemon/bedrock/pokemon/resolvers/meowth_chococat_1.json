@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:meowth",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [
+        "sanrio"
+      ],
+      "poser": "cobblemon:meowth",
+      "model": "cobblemon:chococat_meowth.geo",
+      "texture": "cobblemon:textures/pokemon/chococat_meowth/chococat_meowth.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "sanrio"
+      ],
+      "texture": "cobblemon:textures/pokemon/chococat_meowth/chococat_meowth_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "sanrio"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/chococat_meowth/chococat_meowth_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

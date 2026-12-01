@@ -1,0 +1,9 @@
+{
+  "pokemon": ["espurr","rockruff","pikachu","buneary","piplup", "cinccino","froakie","snubbull","meowth","tandemaus","plusle","minun","ursaluna"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:white_apricorn",
+      "aspects": ["sanrio"]
+    }
+  ]
+}

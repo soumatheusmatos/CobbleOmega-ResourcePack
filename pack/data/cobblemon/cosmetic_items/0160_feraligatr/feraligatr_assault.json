@@ -1,0 +1,9 @@
+{
+  "pokemon": ["feraligatr"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:assault_vest",
+      "aspects": ["assault"]
+    }
+  ]
+}

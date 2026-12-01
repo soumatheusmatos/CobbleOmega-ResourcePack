@@ -1,0 +1,30 @@
+{
+  "species": "cobblemon:golett",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["fighter"],
+      "model": "cobblemon:golett_gud.geo",
+      "texture": "cobblemon:textures/pokemon/0622_golett/golett_gud.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0622_golett/golett_gud_emissive.png"
+        }
+            ]
+    },
+   {
+      "aspects": ["fighter","shiny"],
+      "texture": "cobblemon:textures/pokemon/0622_golett/golett_gud_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0622_golett/golett_gud_shiny_emissive.png"
+        }
+            ]
+    }
+  ]
+}
+ 

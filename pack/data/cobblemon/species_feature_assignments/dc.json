@@ -1,0 +1,14 @@
+{
+  "pokemon": [
+    "grookey",
+    "riolu",
+    "greninja",
+    "frogadier",
+    "lucario",
+    "meowscarada",
+    "tinkaton"
+  ],
+  "features": [
+    "dc"
+  ]
+}

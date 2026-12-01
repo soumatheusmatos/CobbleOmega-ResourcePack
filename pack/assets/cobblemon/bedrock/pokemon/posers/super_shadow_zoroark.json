@@ -1,0 +1,85 @@
+{
+  "head": "head",
+  "portraitScale": 1,
+  "portraitTranslation": [
+    0,
+    2.6,
+    0
+  ],
+  "profileScale": 0.3,
+  "profileTranslation": [
+    0,
+    1.75,
+    0
+  ],
+  "rootBone": "super_shadow_zoroark",
+  "animations": {
+    "cry": "q.bedrock_stateful('super_shadow_zoroark', 'cry')",
+    "physical": "q.bedrock_primary('super_shadow_zoroark', 'special', q.curve('symmetrical'))",
+    "special": "q.bedrock_primary('super_shadow_zoroark', 'special', q.curve('symmetrical_wide'))"
+  },
+"poses": {
+    "battle-idle": {
+      "poseName": "battle-idle",
+      "poseTypes": [
+        "STAND",
+        "PROFILE"
+      ],
+      "isBattle": true,
+      "animations": [
+        "look",
+        "bedrock(super_shadow_zoroark, battle_idle)"
+      ],
+      "quirks": [
+        {
+          "name": "blink",
+          "animations": [
+            "bedrock(super_shadow_zoroark, blink)"
+          ]
+        }
+      ]
+    },
+    "standing": {
+      "poseName": "standing",
+      "transformTicks": 10,
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "HOVER",
+        "FLY"
+      ],
+      "isBattle": false,
+      "animations": [
+        "look",
+        "q.bedrock(super_shadow_zoroark, ground_idle)"
+      ],
+      "quirks": [
+        {
+          "name": "blink",
+          "animations": [
+            "q.bedrock_quirk('super_shadow_zoroark', 'blink')"
+          ]
+        }
+      ]
+    },
+    "walking": {
+      "poseName": "walking",
+      "transformTicks": 10,
+      "poseTypes": [
+        "WALK"
+      ],
+      "animations": [
+        "q.bedrock('super_shadow_zoroark', 'ground_walk')"
+      ],
+      "quirks": [
+        {
+          "name": "blink",
+          "animations": [
+            "q.bedrock_quirk('super_shadow_zoroark', 'blink')"
+          ]
+        }
+      ]
+    }
+  }
+}

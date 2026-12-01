@@ -1,0 +1,24 @@
+{
+  "species": "cobblemon:sneasel",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["sygna"],
+      "model": "cobblemon:sneasel_sygna.geo",
+      "texture": "cobblemon:textures/pokemon/0215_sneasel/sneasel_sygna.png"
+    },
+    {
+      "aspects": ["shiny", "sygna"],
+      "texture": "cobblemon:textures/pokemon/0215_sneasel/sneasel_sygna_shiny.png"
+    },
+    {
+      "aspects": ["female", "sygna"],
+      "model": "cobblemon:sneasel_sygna_female.geo",
+      "texture": "cobblemon:textures/pokemon/0215_sneasel/sneasel_sygna.png"
+    },
+    {
+      "aspects": ["female", "shiny", "sygna"],
+      "texture": "cobblemon:textures/pokemon/0215_sneasel/sneasel_sygna_shiny.png"
+    }
+  ]
+}

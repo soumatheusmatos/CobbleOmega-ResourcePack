@@ -1,0 +1,40 @@
+{
+  "portraitScale": 1.9,
+  "portraitTranslation": [-1.0, 1.0, 0.0],
+  "profileScale": 0.46,
+  "profileTranslation": [0.0, 1.1, 0.0],
+  "rootBone": "franky_conkeldurr",
+  "animations": {
+    "cry": "q.bedrock_stateful('franky_conkeldurr', 'cry')",
+  "physical": "q.bedrock_primary('franky_conkeldurr', 'physical', q.curve('symmetrical_wide'))"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseName": "battle-standing",
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "animations": ["q.look('head')", "q.bedrock('franky_conkeldurr', 'battle_idle')"],
+      "quirks": ["q.bedrock_quirk('franky_conkeldurr', 'blink')"]
+    },
+	"standing": {
+      "poseTypes": ["STAND", "NONE", "FLOAT", "PORTRAIT", "PROFILE"],
+      "isBattle": false,
+      "animations": ["q.look('head')", "q.bedrock('franky_conkeldurr', 'ground_idle')"],
+      "quirks": ["q.bedrock_quirk('franky_conkeldurr', 'blink')"]
+    },
+    "walking": {
+      "poseTypes": ["WALK", "SWIM"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('franky_conkeldurr', 'ground_walk')"
+      ],
+      "quirks": ["q.bedrock_quirk('franky_conkeldurr', 'blink')"]
+    },
+	"sleeping": {
+      "poseTypes": ["SLEEP"],
+      "animations": [
+        "q.bedrock('franky_conkeldurr', 'sleep')"
+      ]
+    }
+  }
+}

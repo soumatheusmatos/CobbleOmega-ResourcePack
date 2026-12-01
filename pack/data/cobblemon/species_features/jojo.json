@@ -1,0 +1,6 @@
+{
+  "keys": [ "jojo" ],
+  "type": "flag",
+  "isAspect": true,
+  "default": false
+}

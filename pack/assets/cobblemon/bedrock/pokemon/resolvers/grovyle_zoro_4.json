@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:grovyle",
+  "order": 4,
+  "variations": [
+    {
+      "aspects": [
+        "op"
+      ],
+      "poser": "cobblemon:zoro_grovyle",
+      "model": "cobblemon:zoro_grovyle.geo",
+      "texture": "cobblemon:textures/pokemon/zoro_grovyle/zoro_grovyle.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "op"
+      ],
+      "texture": "cobblemon:textures/pokemon/zoro_grovyle/zoro_grovyle_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "op"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/zoro_grovyle/zoro_grovyle_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

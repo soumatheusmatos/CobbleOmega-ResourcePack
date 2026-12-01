@@ -1,0 +1,37 @@
+{
+  "species": "cobblemon:ambipom",
+  "order": 5,
+  "variations": [
+    {
+      "aspects": [
+        "op",
+        "gmax"
+      ],
+      "poser": "cobblemon:luffy_ambipom_gmax",
+      "model": "cobblemon:luffy_ambipom_gmax.geo",
+      "texture": "cobblemon:textures/pokemon/luffy_ambipom/luffy_ambipom_gmax.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "op",
+        "gmax"
+      ],
+      "texture": "cobblemon:textures/pokemon/luffy_ambipom/luffy_ambipom_gmax_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "op"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/luffy_ambipom/luffy_ambipom_gmax_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

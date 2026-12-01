@@ -1,0 +1,31 @@
+{
+  "species": "cobblemon:obstagoon",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["punk"],
+      "model": "cobblemon:obstagoon_punk.geo",
+      "texture": "cobblemon:textures/pokemon/0862_obstagoon/obstagoon_punk.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0862_obstagoon/obstagoon_punk_emissive.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": ["shiny", "punk"],
+      "texture": "cobblemon:textures/pokemon/0862_obstagoon/obstagoon_punk_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/0862_obstagoon/obstagoon_punk_emissive.png",
+          "translucent": true
+        }
+      ]
+    }
+  ]
+}

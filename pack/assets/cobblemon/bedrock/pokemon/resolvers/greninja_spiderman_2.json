@@ -1,0 +1,65 @@
+{
+  "species": "cobblemon:greninja",
+  "order": 4,
+  "variations": [
+    {
+      "aspects": [
+        "marvel"
+      ],
+      "poser": "cobblemon:spiderman_greninja",
+      "model": "cobblemon:spiderman_greninja.geo",
+      "texture": "cobblemon:textures/pokemon/spiderman_greninja/spiderman_greninja.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "marvel"
+      ],
+      "texture": "cobblemon:textures/pokemon/spiderman_greninja/spiderman_greninja_shiny.png"
+    },
+    {
+      "aspects": [
+        "ash",
+        "marvel"
+      ],
+      "poser": "cobblemon:spiderman_ash_greninja",
+      "model": "cobblemon:spiderman_ash_greninja.geo",
+      "texture": "cobblemon:textures/pokemon/spiderman_greninja/spiderman_ash_greninja.png",
+      "layers": [
+        {
+          "name": "backshuriken",
+          "texture": {
+            "frames": [
+              "cobblemon:textures/pokemon/spiderman_greninja/water_shuriken.png"
+            ],
+            "fps": 10,
+            "loop": true
+          },
+          "emissive": false,
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "ash",
+        "marvel",
+        "shiny"
+      ],
+      "texture": "cobblemon:textures/pokemon/spiderman_greninja/spiderman_ash_greninja_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "marvel"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/spiderman_greninja/spiderman_greninja_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

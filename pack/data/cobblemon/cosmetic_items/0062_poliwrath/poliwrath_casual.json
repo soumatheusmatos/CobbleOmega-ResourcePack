@@ -1,0 +1,9 @@
+{
+  "pokemon": ["poliwrath"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "minecraft:pink_wool",
+      "aspects": ["casual"]
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "keys": [
+    "lightning_assassin"
+  ],
+  "type": "flag",
+  "isAspect": true,
+  "default": false
+}

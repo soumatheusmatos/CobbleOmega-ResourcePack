@@ -1,0 +1,36 @@
+{
+  "species": "cobblemon:pheromosa",
+  "order": 3,
+  "variations": [
+    {
+      "aspects": [
+        "bunny"
+      ],
+      "poser": "cobblemon:bunny_pheromosa",
+      "model": "cobblemon:bunny_pheromosa.geo",
+      "texture": "cobblemon:textures/pokemon/bunny_pheromosa/bunny_pheromosa.png"
+    },
+    {
+      "aspects": [
+        "shiny",
+        "bunny"
+      ],
+      "poser": "cobblemon:bunny_pheromosa",
+      "texture": "cobblemon:textures/pokemon/bunny_pheromosa/bunny_pheromosa_shiny.png",
+      "model": "cobblemon:bunny_pheromosa.geo"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "bunny"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/bunny_pheromosa/bunny_pheromosa_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

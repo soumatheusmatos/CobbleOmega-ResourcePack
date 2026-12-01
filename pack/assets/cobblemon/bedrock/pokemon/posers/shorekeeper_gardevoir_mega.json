@@ -1,0 +1,70 @@
+{
+  "portraitScale": 1.84,
+  "portraitTranslation": [
+    0,
+    1.6,
+    0
+  ],
+  "profileScale": 0.6,
+  "profileTranslation": [
+    0.0,
+    0.7,
+    0
+  ],
+  "rootBone": "shorekeeper_gardevoir",
+  "animations": {
+    "cry": "q.bedrock_stateful('shorekeeper_gardevoir_mega', 'cry')"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": [
+        "STAND"
+      ],
+      "isBattle": true,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('shorekeeper_gardevoir_mega', 'battle_idle')"
+      ],
+      "namedAnimations": {},
+      "quirks": [
+        "q.bedrock_quirk('shorekeeper_gardevoir_mega', 'blink')"
+      ]
+    },
+    "standing": {
+      "poseTypes": [
+        "STAND",
+        "NONE",
+        "PORTRAIT",
+        "PROFILE"
+      ],
+      "isBattle": false,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('shorekeeper_gardevoir_mega', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('shorekeeper_gardevoir_mega', 'blink')"
+      ]
+    },
+    "walking": {
+      "poseTypes": [
+        "WALK"
+      ],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('shorekeeper_gardevoir_mega', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('shorekeeper_gardevoir_mega', 'blink')"
+      ]
+    },
+    "sleep": {
+      "poseTypes": [
+        "SLEEP"
+      ],
+      "animations": [
+        "q.bedrock('shorekeeper_gardevoir_mega', 'sleep')"
+      ]
+    }
+  }
+}

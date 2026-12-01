@@ -1,0 +1,35 @@
+{
+  "species": "cobblemon:plusle",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": [
+        "sanrio"
+      ],
+      "poser": "cobblemon:usahana_plusle",
+      "model": "cobblemon:usahana_plusle.geo",
+      "texture": "cobblemon:textures/pokemon/usahana_plusle/usahana_plusle.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "shiny",
+        "sanrio"
+      ],
+      "texture": "cobblemon:textures/pokemon/usahana_plusle/usahana_plusle_shiny.png"
+    },
+    {
+      "aspects": [
+        "alpha_eyes",
+        "sanrio"
+      ],
+      "layers": [
+        {
+          "name": "alpha_eyes",
+          "texture": "cobblemon:textures/pokemon/usahana_plusle/usahana_plusle_alpha.png",
+          "emissive": true
+        }
+      ]
+    }
+  ]
+}

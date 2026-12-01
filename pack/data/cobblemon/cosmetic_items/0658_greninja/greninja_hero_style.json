@@ -1,0 +1,9 @@
+{
+  "pokemon": ["greninja"],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:green_apricorn",
+      "aspects": ["hero_style"]
+    }
+  ]
+}

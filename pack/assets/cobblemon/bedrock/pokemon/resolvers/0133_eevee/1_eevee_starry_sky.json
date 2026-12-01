@@ -1,0 +1,24 @@
+{
+  "species": "cobblemon:eevee",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["starry_sky_style"],
+      "model": "cobblemon:eevee_starry_sky_male.geo",
+      "texture": "cobblemon:textures/pokemon/0133_eevee/eevee_starry_sky_male.png"
+    },
+    {
+      "aspects": ["shiny", "starry_sky_style"],
+      "texture": "cobblemon:textures/pokemon/0133_eevee/eevee_starry_sky_male_shiny.png"
+    },
+    {
+      "aspects": ["female", "starry_sky_style"],
+      "model": "cobblemon:eevee_starry_sky_female.geo",
+      "texture": "cobblemon:textures/pokemon/0133_eevee/eevee_starry_sky_female.png"
+    },
+    {
+      "aspects": ["female", "shiny", "starry_sky_style"],
+      "texture": "cobblemon:textures/pokemon/0133_eevee/eevee_starry_sky_female_shiny.png"
+    }
+  ]
+}

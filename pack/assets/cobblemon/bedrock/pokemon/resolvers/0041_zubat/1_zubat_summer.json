@@ -1,0 +1,15 @@
+{
+  "species": "cobblemon:zubat",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["summer"],
+      "model": "cobblemon:zubat_summer_male.geo",
+      "texture": "cobblemon:textures/pokemon/0041_zubat/zubat_summer_male.png"
+    },
+    {
+      "aspects": ["shiny", "summer"],
+      "texture": "cobblemon:textures/pokemon/0041_zubat/zubat_summer_male_shiny.png"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "pokemon": [
+    "armarouge"
+  ],
+  "cosmeticItems": [
+    {
+      "consumedItem": "cobblemon:cleanse_tag",
+      "aspects": [
+        "clean"
+      ]
+    }
+  ]
+}
