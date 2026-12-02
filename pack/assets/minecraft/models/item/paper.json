@@ -2043,6 +2043,30 @@
     "custom_model_data": 7300041
    },
    "model": "cobblecrates:item/crate_chest/default_lid"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7500001
+   },
+   "model": "cobbleomega:item/natal/presente_vermelho"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7500002
+   },
+   "model": "cobbleomega:item/natal/presente_verde"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7500003
+   },
+   "model": "cobbleomega:item/natal/presente_azul"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7500004
+   },
+   "model": "cobbleomega:item/natal/presente_dourado"
   }
  ]
 }

@@ -1,0 +1,338 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "cobbleomega:item/natal/vermelho_lado",
+  "lado": "cobbleomega:item/natal/vermelho_lado",
+  "topo": "cobbleomega:item/natal/vermelho_topo",
+  "tampa": "cobbleomega:item/natal/vermelho_tampa",
+  "laco": "cobbleomega:item/natal/vermelho_laco"
+ },
+ "elements": [
+  {
+   "name": "caixa",
+   "from": [
+    2,
+    0,
+    2
+   ],
+   "to": [
+    14,
+    9,
+    14
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      2,
+      7,
+      14,
+      16
+     ],
+     "texture": "#lado"
+    },
+    "south": {
+     "uv": [
+      2,
+      7,
+      14,
+      16
+     ],
+     "texture": "#lado"
+    },
+    "east": {
+     "uv": [
+      2,
+      7,
+      14,
+      16
+     ],
+     "texture": "#lado"
+    },
+    "west": {
+     "uv": [
+      2,
+      7,
+      14,
+      16
+     ],
+     "texture": "#lado"
+    },
+    "down": {
+     "uv": [
+      2,
+      2,
+      14,
+      14
+     ],
+     "texture": "#lado"
+    },
+    "up": {
+     "uv": [
+      2,
+      2,
+      14,
+      14
+     ],
+     "texture": "#topo"
+    }
+   }
+  },
+  {
+   "name": "tampa",
+   "from": [
+    1,
+    9,
+    1
+   ],
+   "to": [
+    15,
+    12,
+    15
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      1,
+      0,
+      15,
+      3
+     ],
+     "texture": "#tampa"
+    },
+    "south": {
+     "uv": [
+      1,
+      0,
+      15,
+      3
+     ],
+     "texture": "#tampa"
+    },
+    "east": {
+     "uv": [
+      1,
+      0,
+      15,
+      3
+     ],
+     "texture": "#tampa"
+    },
+    "west": {
+     "uv": [
+      1,
+      0,
+      15,
+      3
+     ],
+     "texture": "#tampa"
+    },
+    "down": {
+     "uv": [
+      1,
+      1,
+      15,
+      15
+     ],
+     "texture": "#tampa"
+    },
+    "up": {
+     "uv": [
+      1,
+      1,
+      15,
+      15
+     ],
+     "texture": "#topo"
+    }
+   }
+  },
+  {
+   "name": "laco1",
+   "from": [
+    2,
+    12,
+    8
+   ],
+   "to": [
+    14,
+    18,
+    8
+   ],
+   "rotation": {
+    "angle": 45,
+    "axis": "y",
+    "origin": [
+     8,
+     12,
+     8
+    ]
+   },
+   "faces": {
+    "north": {
+     "uv": [
+      2,
+      0,
+      14,
+      6
+     ],
+     "texture": "#laco"
+    },
+    "south": {
+     "uv": [
+      2,
+      0,
+      14,
+      6
+     ],
+     "texture": "#laco"
+    }
+   }
+  },
+  {
+   "name": "laco2",
+   "from": [
+    2,
+    12,
+    8
+   ],
+   "to": [
+    14,
+    18,
+    8
+   ],
+   "rotation": {
+    "angle": -45,
+    "axis": "y",
+    "origin": [
+     8,
+     12,
+     8
+    ]
+   },
+   "faces": {
+    "north": {
+     "uv": [
+      2,
+      0,
+      14,
+      6
+     ],
+     "texture": "#laco"
+    },
+    "south": {
+     "uv": [
+      2,
+      0,
+      14,
+      6
+     ],
+     "texture": "#laco"
+    }
+   }
+  }
+ ],
+ "display": {
+  "gui": {
+   "rotation": [
+    30,
+    225,
+    0
+   ],
+   "translation": [
+    0,
+    -1,
+    0
+   ],
+   "scale": [
+    0.68,
+    0.68,
+    0.68
+   ]
+  },
+  "ground": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    3,
+    0
+   ],
+   "scale": [
+    0.4,
+    0.4,
+    0.4
+   ]
+  },
+  "fixed": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  "head": {
+   "rotation": [
+    0,
+    0,
+    0
+   ],
+   "translation": [
+    0,
+    14,
+    0
+   ],
+   "scale": [
+    1,
+    1,
+    1
+   ]
+  },
+  "thirdperson_righthand": {
+   "rotation": [
+    75,
+    45,
+    0
+   ],
+   "translation": [
+    0,
+    2.5,
+    0
+   ],
+   "scale": [
+    0.375,
+    0.375,
+    0.375
+   ]
+  },
+  "firstperson_righthand": {
+   "rotation": [
+    0,
+    45,
+    0
+   ],
+   "translation": [
+    0,
+    0,
+    0
+   ],
+   "scale": [
+    0.4,
+    0.4,
+    0.4
+   ]
+  }
+ }
+}
