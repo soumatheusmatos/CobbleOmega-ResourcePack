@@ -2067,6 +2067,18 @@
     "custom_model_data": 7500004
    },
    "model": "cobbleomega:item/natal/presente_dourado"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7500005
+   },
+   "model": "cobbleomega:item/natal/moeda"
+  },
+  {
+   "predicate": {
+    "custom_model_data": 7500006
+   },
+   "model": "cobbleomega:item/natal/caixa"
   }
  ]
 }
