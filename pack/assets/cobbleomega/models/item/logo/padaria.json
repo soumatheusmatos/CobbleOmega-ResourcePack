@@ -1,0 +1,1 @@
+{"textures":{"0":"cobbleomega:item/logo/padaria","particle":"cobbleomega:item/logo/padaria"},"elements":[{"from":[-8.0,0,8],"to":[24.0,19.8,8],"shade":false,"faces":{"north":{"uv":[3.0,9.8125,13.0,16],"texture":"#0"},"south":{"uv":[3.0,9.8125,13.0,16],"texture":"#0"}}}]}

@@ -1,0 +1,1 @@
+{"textures":{"0":"cobbleomega:item/logo/adega","particle":"cobbleomega:item/logo/adega"},"elements":[{"from":[-4.0,0,8],"to":[20.0,21.8,8],"shade":false,"faces":{"north":{"uv":[4.25,9.1875,11.75,16],"texture":"#0"},"south":{"uv":[4.25,9.1875,11.75,16],"texture":"#0"}}}]}

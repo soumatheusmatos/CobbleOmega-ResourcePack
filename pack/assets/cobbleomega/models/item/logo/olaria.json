@@ -1,0 +1,1 @@
+{"textures":{"0":"cobbleomega:item/logo/olaria","particle":"cobbleomega:item/logo/olaria"},"elements":[{"from":[-5.6,0,8],"to":[21.6,22.8,8],"shade":false,"faces":{"north":{"uv":[3.75,8.875,12.25,16],"texture":"#0"},"south":{"uv":[3.75,8.875,12.25,16],"texture":"#0"}}}]}

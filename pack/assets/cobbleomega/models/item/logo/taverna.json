@@ -1,0 +1,1 @@
+{"textures":{"0":"cobbleomega:item/logo/taverna","particle":"cobbleomega:item/logo/taverna"},"elements":[{"from":[-8.8,0,8],"to":[24.8,21.8,8],"shade":false,"faces":{"north":{"uv":[2.75,9.1875,13.25,16],"texture":"#0"},"south":{"uv":[2.75,9.1875,13.25,16],"texture":"#0"}}}]}

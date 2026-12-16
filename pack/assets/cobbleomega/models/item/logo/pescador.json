@@ -1,0 +1,1 @@
+{"textures":{"0":"cobbleomega:item/logo/pescador","particle":"cobbleomega:item/logo/pescador"},"elements":[{"from":[-11.2,0,8],"to":[27.2,20.8,8],"shade":false,"faces":{"north":{"uv":[2.0,9.5,14.0,16],"texture":"#0"},"south":{"uv":[2.0,9.5,14.0,16],"texture":"#0"}}}]}

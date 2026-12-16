@@ -1,0 +1,1 @@
+{"textures":{"0":"cobbleomega:item/logo/ferraria","particle":"cobbleomega:item/logo/ferraria"},"elements":[{"from":[-10.4,0,8],"to":[26.4,23.8,8],"shade":false,"faces":{"north":{"uv":[2.25,8.5625,13.75,16],"texture":"#0"},"south":{"uv":[2.25,8.5625,13.75,16],"texture":"#0"}}}]}
