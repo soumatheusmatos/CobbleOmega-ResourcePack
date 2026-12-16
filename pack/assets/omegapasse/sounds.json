@@ -382,6 +382,209 @@
    }
   ]
  },
+ "fala.7861d3fc3323": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/7861d3fc3323"
+   }
+  ]
+ },
+ "fala.293646384ed9": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/293646384ed9"
+   }
+  ]
+ },
+ "fala.dc4584830b02": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/dc4584830b02"
+   }
+  ]
+ },
+ "fala.63a6a1253e1a": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/63a6a1253e1a"
+   }
+  ]
+ },
+ "fala.1f7d368f497f": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/1f7d368f497f"
+   }
+  ]
+ },
+ "fala.e38b538683cb": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/e38b538683cb"
+   }
+  ]
+ },
+ "fala.d6f55ef101ea": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/d6f55ef101ea"
+   }
+  ]
+ },
+ "fala.4b1d7ee1c9d0": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/4b1d7ee1c9d0"
+   }
+  ]
+ },
+ "fala.ad9d23683280": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/ad9d23683280"
+   }
+  ]
+ },
+ "fala.e67582f623f9": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/e67582f623f9"
+   }
+  ]
+ },
+ "fala.ed3c579b76c9": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/ed3c579b76c9"
+   }
+  ]
+ },
+ "fala.5a86ec7c5e9d": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/5a86ec7c5e9d"
+   }
+  ]
+ },
+ "fala.d875d407bd2b": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/d875d407bd2b"
+   }
+  ]
+ },
+ "fala.75fcad1625ff": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/75fcad1625ff"
+   }
+  ]
+ },
+ "fala.8807f4a6ac20": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/8807f4a6ac20"
+   }
+  ]
+ },
+ "fala.4bf598af7bf9": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/4bf598af7bf9"
+   }
+  ]
+ },
+ "fala.fefa2885921a": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/fefa2885921a"
+   }
+  ]
+ },
+ "fala.c1150f1aae9e": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/c1150f1aae9e"
+   }
+  ]
+ },
+ "fala.242af932a0ff": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/242af932a0ff"
+   }
+  ]
+ },
+ "fala.c384d70d44b1": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/c384d70d44b1"
+   }
+  ]
+ },
+ "fala.f2c7aafcc038": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/f2c7aafcc038"
+   }
+  ]
+ },
+ "fala.2cfa0d063b55": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/2cfa0d063b55"
+   }
+  ]
+ },
+ "fala.7c0d1a5720cf": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/7c0d1a5720cf"
+   }
+  ]
+ },
+ "fala.84f7ca3f997f": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/84f7ca3f997f"
+   }
+  ]
+ },
+ "expr.luna.riso": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/2a946454054a"
+   }
+  ]
+ },
+ "expr.luna.pergunta": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/0c44f90ba49b"
+   }
+  ]
+ },
+ "expr.luna.surpresa": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/f697136a74f3"
+   }
+  ]
+ },
+ "expr.luna.calma": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/378ad1ae2f05"
+   }
+  ]
+ },
+ "expr.luna.oi": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/2bfa16613718"
+   }
+  ]
+ },
  "fala.7b5f7ac62b3a": {
   "sounds": [
    {
@@ -407,6 +610,174 @@
   "sounds": [
    {
     "name": "omegapasse:falas/0343fee262d6"
+   }
+  ]
+ },
+ "fala.68a83379ac2b": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/68a83379ac2b"
+   }
+  ]
+ },
+ "fala.4b646329443e": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/4b646329443e"
+   }
+  ]
+ },
+ "expr.olga.riso": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/c207eb48f3df"
+   }
+  ]
+ },
+ "expr.olga.pergunta": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/6b59d5fcaab3"
+   }
+  ]
+ },
+ "expr.olga.surpresa": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/1ed19483a611"
+   }
+  ]
+ },
+ "fala.1e6963aa2dfa": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/1e6963aa2dfa"
+   }
+  ]
+ },
+ "fala.641ee0f63fd2": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/641ee0f63fd2"
+   }
+  ]
+ },
+ "fala.a8dc73bca926": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/a8dc73bca926"
+   }
+  ]
+ },
+ "fala.c699d91a573c": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/c699d91a573c"
+   }
+  ]
+ },
+ "fala.3bf87f1e9f6d": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/3bf87f1e9f6d"
+   }
+  ]
+ },
+ "fala.1e2f2c0209db": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/1e2f2c0209db"
+   }
+  ]
+ },
+ "fala.7f4f05d5b823": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/7f4f05d5b823"
+   }
+  ]
+ },
+ "fala.c860333c88df": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/c860333c88df"
+   }
+  ]
+ },
+ "fala.776fcfec5dfe": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/776fcfec5dfe"
+   }
+  ]
+ },
+ "fala.8a1a809b3d37": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/8a1a809b3d37"
+   }
+  ]
+ },
+ "fala.37b200553f94": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/37b200553f94"
+   }
+  ]
+ },
+ "fala.95d9b8309231": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/95d9b8309231"
+   }
+  ]
+ },
+ "fala.f1fd12c2b31f": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/f1fd12c2b31f"
+   }
+  ]
+ },
+ "fala.8b7b6aaa48e4": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/8b7b6aaa48e4"
+   }
+  ]
+ },
+ "fala.5d71fcf8ac38": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/5d71fcf8ac38"
+   }
+  ]
+ },
+ "fala.48193faec37b": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/48193faec37b"
+   }
+  ]
+ },
+ "fala.89ac246f588c": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/89ac246f588c"
+   }
+  ]
+ },
+ "fala.261438876723": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/261438876723"
+   }
+  ]
+ },
+ "fala.147e9fd7adc2": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/147e9fd7adc2"
    }
   ]
  },
