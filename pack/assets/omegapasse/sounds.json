@@ -7081,5 +7081,61 @@
     "name": "omegapasse:falas/a502486e946d"
    }
   ]
+ },
+ "pesca.fisgou": {
+  "sounds": [
+   {
+    "name": "omegapasse:pesca/fisgou"
+   }
+  ]
+ },
+ "pesca.puxa": {
+  "sounds": [
+   {
+    "name": "omegapasse:pesca/puxa"
+   }
+  ]
+ },
+ "pesca.misterio": {
+  "sounds": [
+   {
+    "name": "omegapasse:pesca/misterio"
+   }
+  ]
+ },
+ "pesca.escapou": {
+  "sounds": [
+   {
+    "name": "omegapasse:pesca/escapou"
+   }
+  ]
+ },
+ "pesca.salto": {
+  "sounds": [
+   {
+    "name": "omegapasse:pesca/salto"
+   }
+  ]
+ },
+ "pesca.batalha": {
+  "sounds": [
+   {
+    "name": "omegapasse:pesca/batalha"
+   }
+  ]
+ },
+ "pesca.errou": {
+  "sounds": [
+   {
+    "name": "omegapasse:pesca/errou"
+   }
+  ]
+ },
+ "pesca.perfeito": {
+  "sounds": [
+   {
+    "name": "omegapasse:pesca/perfeito"
+   }
+  ]
  }
 }
