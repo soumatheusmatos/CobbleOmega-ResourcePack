@@ -839,5 +839,21 @@
         "name": "cobbleomega:music/lobby/warm_electric_piano"
       }
     ]
+  },
+  "pesca1": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/pesca1",
+        "stream": true
+      }
+    ]
+  },
+  "pesca2": {
+    "sounds": [
+      {
+        "name": "cobbleomega:music/pesca2",
+        "stream": true
+      }
+    ]
   }
 }

@@ -1,0 +1,58 @@
+{
+ "cena.caixa": {
+  "sounds": [
+   {
+    "name": "omegapasse:cenas/caixa",
+    "stream": true
+   }
+  ]
+ },
+ "cena.entrada": {
+  "sounds": [
+   {
+    "name": "omegapasse:cenas/entrada",
+    "stream": true
+   }
+  ]
+ },
+ "cena.evolucao": {
+  "sounds": [
+   {
+    "name": "omegapasse:cenas/evolucao",
+    "stream": true
+   }
+  ]
+ },
+ "cena.fanfarra": {
+  "sounds": [
+   {
+    "name": "omegapasse:cenas/fanfarra",
+    "stream": true
+   }
+  ]
+ },
+ "cena.insignia": {
+  "sounds": [
+   {
+    "name": "omegapasse:cenas/insignia",
+    "stream": true
+   }
+  ]
+ },
+ "cena.lendario": {
+  "sounds": [
+   {
+    "name": "omegapasse:cenas/lendario",
+    "stream": true
+   }
+  ]
+ },
+ "cena.lider": {
+  "sounds": [
+   {
+    "name": "omegapasse:cenas/lider",
+    "stream": true
+   }
+  ]
+ }
+}
