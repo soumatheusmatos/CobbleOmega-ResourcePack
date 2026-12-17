@@ -18220,5 +18220,467 @@
     "name": "omegapasse:falas/aab5495a2cc7"
    }
   ]
+ },
+ "voz.tutorial.rufus.1": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/aa6ac7e199ac"
+   }
+  ]
+ },
+ "voz.tutorial.rufus.2": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/4ec1b96ff962"
+   }
+  ]
+ },
+ "voz.tutorial.rufus.3": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/e0e6f3ab5531"
+   }
+  ]
+ },
+ "voz.tutorial.olga.1": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/790b498a5d09"
+   }
+  ]
+ },
+ "voz.tutorial.olga.2": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/2c1bce04297a"
+   }
+  ]
+ },
+ "voz.tutorial.olga.3": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/dd1b71251bfb"
+   }
+  ]
+ },
+ "voz.tutorial.bram.1": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/378cca908a24"
+   }
+  ]
+ },
+ "voz.tutorial.bram.2": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/ab9b6c2ef51b"
+   }
+  ]
+ },
+ "voz.tutorial.bram.3": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/791f0061ba0d"
+   }
+  ]
+ },
+ "voz.tutorial.zeke.1": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/e1ea89cd982c"
+   }
+  ]
+ },
+ "voz.tutorial.zeke.2": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/e32c382f08a3"
+   }
+  ]
+ },
+ "voz.tutorial.zeke.3": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/99bd41f9bd36"
+   }
+  ]
+ },
+ "voz.tutorial.anselm.1": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/685b20bede53"
+   }
+  ]
+ },
+ "voz.tutorial.anselm.2": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/f9c551b9106c"
+   }
+  ]
+ },
+ "voz.tutorial.anselm.3": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/7fb0d90a4892"
+   }
+  ]
+ },
+ "voz.tutorial.lia.1": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/fd3e146ee97e"
+   }
+  ]
+ },
+ "voz.tutorial.lia.2": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/7f559caf123d"
+   }
+  ]
+ },
+ "voz.tutorial.lia.3": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/a0a7bdb32f6d"
+   }
+  ]
+ },
+ "voz.tutorial.vasco.1": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/c074b7496b22"
+   }
+  ]
+ },
+ "voz.tutorial.vasco.2": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/19138798ef1e"
+   }
+  ]
+ },
+ "voz.tutorial.vasco.3": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/f6b1ae941f23"
+   }
+  ]
+ },
+ "voz.tutorial.kael.1": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/1d02f2783cee"
+   }
+  ]
+ },
+ "voz.tutorial.kael.2": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/3168a1868a97"
+   }
+  ]
+ },
+ "voz.tutorial.kael.3": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/6b95720a4e96"
+   }
+  ]
+ },
+ "voz.tutorial.nina.1": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/b24e6c253bd8"
+   }
+  ]
+ },
+ "voz.tutorial.nina.2": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/e0e3067c36e3"
+   }
+  ]
+ },
+ "voz.tutorial.nina.3": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/97b17bd0a782"
+   }
+  ]
+ },
+ "voz.tutorial.orion.1": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/1635054022e4"
+   }
+  ]
+ },
+ "voz.tutorial.orion.2": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/7825ae2d09c6"
+   }
+  ]
+ },
+ "voz.tutorial.orion.3": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/641bf74d2fdb"
+   }
+  ]
+ },
+ "voz.tutorial.tomas.1": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/b26c1be52541"
+   }
+  ]
+ },
+ "voz.tutorial.tomas.2": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/9f4d86ac4d0e"
+   }
+  ]
+ },
+ "voz.tutorial.tomas.3": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/b42771336c20"
+   }
+  ]
+ },
+ "voz.tutorial.rurik.1": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/0d15141a16bc"
+   }
+  ]
+ },
+ "voz.tutorial.rurik.2": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/480aa5af0116"
+   }
+  ]
+ },
+ "voz.tutorial.rurik.3": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/3df911411340"
+   }
+  ]
+ },
+ "voz.tutorial.selma.1": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/f3612ded71e7"
+   }
+  ]
+ },
+ "voz.tutorial.selma.2": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/2405d89ade73"
+   }
+  ]
+ },
+ "voz.tutorial.selma.3": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/89bf0ea6ae31"
+   }
+  ]
+ },
+ "voz.tutorial.iris.1": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/a2bc49bdcc34"
+   }
+  ]
+ },
+ "voz.tutorial.iris.2": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/6ecb4ea0dfaa"
+   }
+  ]
+ },
+ "voz.tutorial.iris.3": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/acb30fc067d1"
+   }
+  ]
+ },
+ "voz.tutorial.otavio.1": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/2c400842b557"
+   }
+  ]
+ },
+ "voz.tutorial.otavio.2": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/0553de6dd4d5"
+   }
+  ]
+ },
+ "voz.tutorial.otavio.3": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/41a9bc080f2b"
+   }
+  ]
+ },
+ "voz.tutorial.elyon.1": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/560015b017e8"
+   }
+  ]
+ },
+ "voz.tutorial.elyon.2": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/aa7e8a96ce3a"
+   }
+  ]
+ },
+ "voz.tutorial.elyon.3": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/ce37dd365074"
+   }
+  ]
+ },
+ "voz.tutorial.kai.1": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/7c1e561c9f85"
+   }
+  ]
+ },
+ "voz.tutorial.kai.2": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/d9d408bc2295"
+   }
+  ]
+ },
+ "voz.tutorial.kai.3": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/0c8df63c8b06"
+   }
+  ]
+ },
+ "voz.tutorial.joy.1": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/3966a4c7ac76"
+   }
+  ]
+ },
+ "voz.tutorial.joy.2": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/5a5bd1cd961f"
+   }
+  ]
+ },
+ "voz.tutorial.joy.3": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/e004517ae9b7"
+   }
+  ]
+ },
+ "voz.tutorial.bento.1": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/16f93085d977"
+   }
+  ]
+ },
+ "voz.tutorial.bento.2": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/3de413a74b70"
+   }
+  ]
+ },
+ "voz.tutorial.bento.3": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/d4ab03ca0675"
+   }
+  ]
+ },
+ "voz.tutorial.marina.1": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/71c7930226b5"
+   }
+  ]
+ },
+ "voz.tutorial.marina.2": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/a11308141339"
+   }
+  ]
+ },
+ "voz.tutorial.marina.3": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/85601571b023"
+   }
+  ]
+ },
+ "voz.tutorial.capita.1": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/d73437020f2c"
+   }
+  ]
+ },
+ "voz.tutorial.capita.2": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/925fefdbf715"
+   }
+  ]
+ },
+ "voz.tutorial.capita.3": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/1e1f814fd309"
+   }
+  ]
+ },
+ "voz.tutorial.torneio.1": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/cfb1aae8e7bb"
+   }
+  ]
+ },
+ "voz.tutorial.torneio.2": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/14cdbacf6203"
+   }
+  ]
+ },
+ "voz.tutorial.torneio.3": {
+  "sounds": [
+   {
+    "name": "omegapasse:falas/2651ae538847"
+   }
+  ]
  }
 }
